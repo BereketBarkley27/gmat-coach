@@ -1,0 +1,1480 @@
+{
+ "name": "Starter bank",
+ "questions": [
+  {
+   "id": "ps-001",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Percents",
+   "difficulty": 1,
+   "kind": "mc",
+   "stem": "A jacket's price is increased by 20%, and then the new price is decreased by 20%. The final price is what percent of the original price?",
+   "choices": [
+    "80%",
+    "96%",
+    "100%",
+    "104%",
+    "120%"
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "q-pct",
+    "0": "q-pct"
+   },
+   "why": {
+    "2": "The 20% cut is taken from the larger, already-raised price, so the changes don't cancel.",
+    "0": "You applied a 20% drop to the original price and ignored the increase."
+   },
+   "explain": "Multiply the changes: 1.20 × 0.80 = 0.96, so the final price is 96% of the original."
+  },
+  {
+   "id": "ps-002",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Linear equations",
+   "difficulty": 1,
+   "kind": "mc",
+   "stem": "If 3x − 7 = 2x + 5, what is the value of 2x?",
+   "choices": [
+    "−2",
+    "6",
+    "12",
+    "17",
+    "24"
+   ],
+   "answer": 4,
+   "traps": {
+    "2": "q-ask"
+   },
+   "why": {
+    "2": "12 is x. The question asks for 2x."
+   },
+   "explain": "Subtract 2x and add 7: x = 12, so 2x = 24."
+  },
+  {
+   "id": "ps-003",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Number properties",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "If x² = 16, which of the following must be true?",
+   "choices": [
+    "x = 4",
+    "x = −4",
+    "x = 4 or x = −4",
+    "x > 0",
+    "x³ = 64"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-neg",
+    "3": "q-neg",
+    "4": "q-neg"
+   },
+   "why": {
+    "0": "x = −4 also gives x² = 16.",
+    "3": "x could be −4.",
+    "4": "If x = −4, x³ = −64."
+   },
+   "explain": "Both 4 and −4 square to 16, so the only statement that must hold is 'x = 4 or x = −4'."
+  },
+  {
+   "id": "ps-004",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Rates",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A car travels 60 miles at 30 miles per hour and then returns the same 60 miles at 60 miles per hour. What is its average speed, in miles per hour, for the whole trip?",
+   "choices": [
+    "40",
+    "42",
+    "45",
+    "48",
+    "50"
+   ],
+   "answer": 0,
+   "traps": {
+    "2": "q-avg"
+   },
+   "why": {
+    "2": "45 is the plain average of 30 and 60, but the car spends twice as long at 30 mph."
+   },
+   "explain": "Time out = 60/30 = 2 hours, time back = 60/60 = 1 hour. Average speed = 120 miles ÷ 3 hours = 40 mph."
+  },
+  {
+   "id": "ps-005",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Overlapping sets",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "In a class of 40 students, 24 take French, 18 take Spanish, and 7 take neither language. How many students take both French and Spanish?",
+   "choices": [
+    "2",
+    "9",
+    "15",
+    "33",
+    "42"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "q-overlap",
+    "3": "q-ask"
+   },
+   "why": {
+    "0": "24 + 18 − 40 = 2 forgets the 7 students who take neither.",
+    "3": "33 is how many take at least one language."
+   },
+   "explain": "40 − 7 = 33 take at least one. Both = 24 + 18 − 33 = 9."
+  },
+  {
+   "id": "ps-006",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Statistics",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "The average (arithmetic mean) of 5 numbers is 20. When one number is removed, the average of the remaining 4 numbers is 18. What number was removed?",
+   "choices": [
+    "2",
+    "20",
+    "22",
+    "28",
+    "38"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "q-avg"
+   },
+   "why": {
+    "0": "Subtracting the averages (20 − 18) skips the totals."
+   },
+   "explain": "Total of 5 = 100. Total of 4 = 72. Removed number = 100 − 72 = 28."
+  },
+  {
+   "id": "ps-007",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Counting",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "How many multiples of 7 are there between 100 and 300, inclusive?",
+   "choices": [
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "q-fence",
+    "3": "q-fence"
+   },
+   "why": {
+    "1": "42 − 15 = 27 forgets to count both the first and last multiple.",
+    "3": "Counted one multiple outside the range."
+   },
+   "explain": "The first multiple is 105 = 7 × 15 and the last is 294 = 7 × 42. Count = 42 − 15 + 1 = 28."
+  },
+  {
+   "id": "ps-008",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Percents",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "A company's profit rose from $40,000 to $50,000 in one year and fell back to $40,000 the next year. What was the percent decrease in the second year?",
+   "choices": [
+    "0%",
+    "10%",
+    "20%",
+    "22.5%",
+    "25%"
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "q-pct",
+    "1": "q-calc"
+   },
+   "why": {
+    "4": "25% uses $40,000 as the base. The decrease is measured from $50,000."
+   },
+   "explain": "Percent decrease = 10,000 ÷ 50,000 = 20%."
+  },
+  {
+   "id": "ps-009",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Inequalities",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "If −3 < x < 2 and −1 < y < 4, which of the following could be the value of xy?",
+   "choices": [
+    "−13",
+    "−12",
+    "−11",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "q-endpoint",
+    "3": "q-endpoint",
+    "0": "q-calc"
+   },
+   "why": {
+    "1": "−12 needs x = −3 and y = 4 exactly, but both bounds are excluded.",
+    "3": "8 needs x = 2 and y = 4 exactly, which are excluded."
+   },
+   "explain": "Check the corner products: (−3)(4) = −12 and (2)(4) = 8, so xy lies strictly between −12 and 8. Only −11 is in that range."
+  },
+  {
+   "id": "ps-010",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Remainders",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "When the positive integer n is divided by 6, the remainder is 4. What is the remainder when 2n is divided by 3?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "q-ask",
+    "4": "q-calc"
+   },
+   "why": {
+    "1": "1 is the remainder of n ÷ 3, not 2n ÷ 3.",
+    "4": "A remainder must be smaller than the divisor, 3."
+   },
+   "explain": "n = 6k + 4, so 2n = 12k + 8 = 3(4k + 2) + 2. The remainder is 2. (Check with n = 4: 2n = 8, 8 ÷ 3 leaves 2.)"
+  },
+  {
+   "id": "ps-011",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Probability",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "A bag holds 3 red marbles and 2 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are the same color?",
+   "choices": [
+    "3/10",
+    "2/5",
+    "1/2",
+    "13/25",
+    "3/5"
+   ],
+   "answer": 1,
+   "traps": {
+    "3": "q-replace",
+    "0": "q-cases"
+   },
+   "why": {
+    "3": "13/25 treats the draws as if the first marble were put back.",
+    "0": "3/10 counts only red-red and forgets blue-blue."
+   },
+   "explain": "P(red, red) = 3/5 × 2/4 = 3/10. P(blue, blue) = 2/5 × 1/4 = 1/10. Total = 4/10 = 2/5."
+  },
+  {
+   "id": "ps-012",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Exponents",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "If 2ˣ + 2ˣ + 2ˣ + 2ˣ = 2²⁰, what is the value of x?",
+   "choices": [
+    "5",
+    "16",
+    "18",
+    "20",
+    "80"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-exp",
+    "4": "q-exp",
+    "1": "q-exp"
+   },
+   "why": {
+    "0": "Dividing the exponent by 4 treats addition like taking a root.",
+    "4": "Multiplying exponents doesn't apply to a sum.",
+    "1": "Four copies of 2ˣ adds 2 to the exponent, not 4."
+   },
+   "explain": "2ˣ + 2ˣ + 2ˣ + 2ˣ = 4 · 2ˣ = 2² · 2ˣ = 2ˣ⁺². So x + 2 = 20 and x = 18."
+  },
+  {
+   "id": "ps-013",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Absolute value",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "How many integers x satisfy |x − 3| + |x + 2| ≤ 7?",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-cases",
+    "1": "q-fence"
+   },
+   "why": {
+    "0": "6 counts only −2 through 3 and misses the values just outside that stretch."
+   },
+   "explain": "For −2 ≤ x ≤ 3 the sum is always 5 (6 integers). For x > 3 the sum is 2x − 1 ≤ 7, so x = 4. For x < −2 the sum is 1 − 2x ≤ 7, so x = −3. That gives −3 through 4: 8 integers."
+  },
+  {
+   "id": "ps-014",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Work rates",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "Pipe A can fill a tank in 6 hours and pipe B can fill it in 3 hours. Drain C can empty the full tank in 4 hours. If the tank starts empty and all three are open, how many hours does it take to fill the tank?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "4⅓",
+    "5"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-cases"
+   },
+   "why": {
+    "0": "2 hours is A and B together. It leaves out the drain."
+   },
+   "explain": "Combined rate = 1/6 + 1/3 − 1/4 = 2/12 + 4/12 − 3/12 = 3/12 = 1/4 tank per hour, so 4 hours."
+  },
+  {
+   "id": "ps-015",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Number properties",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "If n is a positive integer and n³ is divisible by 72, what is the smallest possible value of n?",
+   "choices": [
+    "3",
+    "6",
+    "12",
+    "24",
+    "72"
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "q-exp",
+    "4": "q-ask",
+    "0": "q-cases"
+   },
+   "why": {
+    "2": "n doesn't need 2² itself: one factor of 2 in n gives 2³ in n³.",
+    "0": "3³ = 27 has no factor of 2."
+   },
+   "explain": "72 = 2³ · 3². n³ needs at least 2³ and 3², so n needs at least one 2 and one 3. The smallest such n is 6, and 6³ = 216 = 72 × 3."
+  },
+  {
+   "id": "ps-016",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Statistics",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "Set S = {2, 4, 6, 8, 10}. Which of the following changes would increase the standard deviation of S?",
+   "choices": [
+    "Adding the number 6 to S",
+    "Adding 1 to every number in S",
+    "Multiplying every number in S by 0.5",
+    "Replacing 10 with 12",
+    "Removing 2 and 10 from S"
+   ],
+   "answer": 3,
+   "traps": {
+    "1": "q-calc",
+    "0": "q-calc",
+    "4": "q-calc"
+   },
+   "why": {
+    "1": "Shifting every value by the same amount moves the set but doesn't change its spread.",
+    "0": "Adding a value equal to the mean pulls the spread down.",
+    "4": "Removing the extremes makes the set tighter."
+   },
+   "explain": "Standard deviation measures spread around the mean. Moving the largest value farther out (10 → 12) increases the spread; every other option keeps it the same or shrinks it."
+  },
+  {
+   "id": "ds-001",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "Is x > 0?",
+   "statements": [
+    "(1) x² > 0",
+    "(2) x³ > 0"
+   ],
+   "answer": 1,
+   "traps": {
+    "3": "q-neg",
+    "0": "q-neg",
+    "2": "ds-together"
+   },
+   "why": {
+    "3": "x² > 0 only says x ≠ 0; x could be negative.",
+    "0": "x² > 0 only says x ≠ 0; x could be negative."
+   },
+   "explain": "(1): x could be 1 or −1. Not sufficient. (2): a cube is positive only when x is positive. Sufficient. Answer B.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-002",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: algebra",
+   "difficulty": 1,
+   "kind": "mc",
+   "stem": "What is the value of x?",
+   "statements": [
+    "(1) 2x + y = 10",
+    "(2) y = 4"
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "ds-cases",
+    "0": "ds-value"
+   },
+   "why": {
+    "0": "One equation with two unknowns has many solutions.",
+    "4": "Together, y = 4 gives 2x = 6, so x = 3."
+   },
+   "explain": "(1) alone has two unknowns. (2) says nothing about x. Together: 2x + 4 = 10, x = 3. Answer C.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-003",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "If n is an integer, is n even?",
+   "statements": [
+    "(1) n² is even.",
+    "(2) 3n is even."
+   ],
+   "answer": 3,
+   "traps": {
+    "2": "ds-together",
+    "0": "ds-cases",
+    "1": "ds-cases"
+   },
+   "why": {
+    "2": "Each statement already settles it on its own."
+   },
+   "explain": "(1): if n were odd, n² would be odd, so n is even. Sufficient. (2): 3 is odd, so 3n is even only if n is even. Sufficient. Answer D.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-004",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: statistics",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "What is the average (arithmetic mean) of a, b, and c?",
+   "statements": [
+    "(1) a + b + c = 30",
+    "(2) a + c = 2b"
+   ],
+   "answer": 0,
+   "traps": {
+    "2": "ds-together",
+    "3": "ds-value"
+   },
+   "why": {
+    "3": "(2) gives a relationship: the mean equals b, but b is unknown."
+   },
+   "explain": "(1): mean = 30 ÷ 3 = 10. Sufficient. (2): a + b + c = 3b, so the mean is b, which could be anything. Not sufficient. Answer A.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-005",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "Is xy < 0?",
+   "statements": [
+    "(1) x/y < 0",
+    "(2) x > y"
+   ],
+   "answer": 0,
+   "traps": {
+    "3": "ds-cases",
+    "2": "ds-together"
+   },
+   "why": {
+    "3": "x > y allows both positive (3 > 1) or opposite signs (1 > −2)."
+   },
+   "explain": "(1): a negative quotient means x and y have opposite signs, so xy < 0. Sufficient. (2): x = 3, y = 1 gives no; x = 1, y = −2 gives yes. Not sufficient. Answer A.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-006",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "If n is an integer, is n a multiple of 4?",
+   "statements": [
+    "(1) n = 4k + 2 for some integer k.",
+    "(2) n is divisible by 8."
+   ],
+   "answer": 3,
+   "traps": {
+    "1": "ds-yesno",
+    "2": "ds-together",
+    "4": "ds-yesno"
+   },
+   "why": {
+    "1": "(1) always gives 'no', and a definite no is still a sufficient answer."
+   },
+   "explain": "(1): n leaves remainder 2 when divided by 4, so the answer is always no. Sufficient. (2): every multiple of 8 is a multiple of 4. Sufficient. Answer D.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-007",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "If x and y are positive integers, what is the value of x?",
+   "statements": [
+    "(1) xy = 7",
+    "(2) x > y"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "ds-cases",
+    "4": "q-int"
+   },
+   "why": {
+    "0": "7 = 1 × 7 = 7 × 1, so x could be 1 or 7.",
+    "4": "Because x and y are positive integers, (1) leaves only two pairs, and (2) picks one."
+   },
+   "explain": "(1): x = 1 or 7. (2): no value. Together: x > y means x = 7. Answer C.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-008",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: inequalities",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "Is k > 5?",
+   "statements": [
+    "(1) k² > 25",
+    "(2) k > −5"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-neg",
+    "4": "ds-cases"
+   },
+   "why": {
+    "0": "k² > 25 also allows k < −5."
+   },
+   "explain": "(1): k > 5 or k < −5. Not sufficient. (2): k could be 0 or 10. Not sufficient. Together, k > −5 rules out k < −5, so k > 5. Answer C.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-009",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "If x is a positive integer, is √x an integer?",
+   "statements": [
+    "(1) √(4x) is an integer.",
+    "(2) √(3x) is not an integer."
+   ],
+   "answer": 0,
+   "traps": {
+    "3": "ds-cases",
+    "2": "ds-together"
+   },
+   "why": {
+    "3": "x = 1 (√3 not an integer, √1 is) and x = 2 (√6 not an integer, √2 isn't) give different answers for (2)."
+   },
+   "explain": "(1): √(4x) = 2√x = m, an integer, so x = m²/4. For x to be an integer m must be even, so √x = m/2 is an integer. Sufficient. (2): x = 1 gives yes, x = 2 gives no. Not sufficient. Answer A.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ds-010",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: statistics",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "A list consists of the numbers 3, 7, 9, and x. Is the average (arithmetic mean) of the list greater than its median?",
+   "statements": [
+    "(1) x > 9",
+    "(2) x < 20"
+   ],
+   "answer": 4,
+   "traps": {
+    "2": "ds-cases",
+    "0": "ds-cases"
+   },
+   "why": {
+    "2": "Together 9 < x < 20 still allows x = 10 (no) and x = 14 (yes).",
+    "0": "A bigger x does pull the mean up, but only past 13."
+   },
+   "explain": "If x > 9 the median is 8 and the mean is (19 + x)/4, which exceeds 8 only when x > 13. With 9 < x < 20, x = 10 gives no and x = 14 gives yes. Answer E.",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ]
+  },
+  {
+   "id": "ta-001",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 3,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Employee",
+     "Department",
+     "Years",
+     "Projects",
+     "Rating"
+    ],
+    "rows": [
+     [
+      "Ana",
+      "Sales",
+      4,
+      12,
+      4.5
+     ],
+     [
+      "Ben",
+      "Engineering",
+      7,
+      9,
+      3.8
+     ],
+     [
+      "Cy",
+      "Engineering",
+      2,
+      15,
+      4.1
+     ],
+     [
+      "Dee",
+      "Sales",
+      9,
+      6,
+      3.2
+     ],
+     [
+      "Eli",
+      "Operations",
+      5,
+      10,
+      4.6
+     ]
+    ]
+   },
+   "stem": "For each statement, select Yes if it is true based on the table. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "The employee with the most projects also has the highest rating.",
+     "Every Engineering employee completed more than 8 projects.",
+     "The median number of years is 5."
+    ]
+   },
+   "answer": [
+    1,
+    0,
+    0
+   ],
+   "trap": "di-misread",
+   "explain": "Most projects: Cy (15), rating 4.1; highest rating is Eli (4.6), so No. Engineering: Ben 9, Cy 15, both over 8, so Yes. Years sorted: 2, 4, 5, 7, 9, median 5, so Yes."
+  },
+  {
+   "id": "ta-002",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 4,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Region",
+     "2025 revenue ($M)",
+     "2026 revenue ($M)"
+    ],
+    "rows": [
+     [
+      "North",
+      80,
+      92
+     ],
+     [
+      "South",
+      120,
+      126
+     ],
+     [
+      "East",
+      50,
+      60
+     ],
+     [
+      "West",
+      150,
+      150
+     ]
+    ]
+   },
+   "stem": "For each statement, select True if it is supported by the table. Otherwise, select False.",
+   "yesno": {
+    "labels": [
+     "True",
+     "False"
+    ],
+    "statements": [
+     "East had the largest percent increase in revenue from 2025 to 2026.",
+     "Total revenue rose by more than 10% from 2025 to 2026.",
+     "South's share of total revenue was higher in 2026 than in 2025."
+    ]
+   },
+   "answer": [
+    0,
+    1,
+    1
+   ],
+   "trap": "q-pct",
+   "traps": {
+    "p1:0": "q-pct",
+    "p2:0": "di-misread"
+   },
+   "explain": "Increases: East 20%, North 15%, South 5%, West 0%, so True. Totals 400 → 428 is a 7% rise, so False. South's share: 120/400 = 30% vs 126/428 ≈ 29.4%, so False. South grew, but more slowly than the total."
+  },
+  {
+   "id": "gi-001",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 3,
+   "kind": "dropdown",
+   "chart": {
+    "type": "bar",
+    "title": "Website visitors per month (thousands)",
+    "labels": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "values": [
+     40,
+     50,
+     45,
+     60,
+     75,
+     90
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "The greatest month-over-month percent increase occurred from",
+      "options": [
+       "January to February",
+       "March to April",
+       "April to May",
+       "May to June"
+      ],
+      "after": "."
+     },
+     {
+      "before": "June's visitors were approximately",
+      "options": [
+       "125%",
+       "150%",
+       "225%",
+       "250%"
+      ],
+      "after": "of January's visitors."
+     }
+    ]
+   },
+   "answer": [
+    1,
+    2
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p0:3": "di-misread",
+    "p0:0": "q-pct",
+    "p1:0": "q-pct"
+   },
+   "why": {
+    "p0:3": "May to June has the same 15k jump as March to April, but from a bigger base, so a smaller percent.",
+    "p1:0": "125% is how much June grew over January, not what percent of January it is."
+   },
+   "explain": "Jan→Feb +25%, Mar→Apr +33%, Apr→May +25%, May→Jun +20%. June ÷ January = 90 ÷ 40 = 225%."
+  },
+  {
+   "id": "gi-002",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 4,
+   "kind": "dropdown",
+   "chart": {
+    "type": "line",
+    "title": "Units sold per quarter, Product A vs Product B",
+    "labels": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "series": [
+     {
+      "name": "A",
+      "values": [
+       200,
+       260,
+       300,
+       320
+      ]
+     },
+     {
+      "name": "B",
+      "values": [
+       350,
+       320,
+       290,
+       280
+      ]
+     }
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "Product A first sold more units than Product B in",
+      "options": [
+       "Q2",
+       "Q3",
+       "Q4",
+       "none of the quarters shown"
+      ],
+      "after": "."
+     },
+     {
+      "before": "Across all four quarters, Product B's total sales exceeded Product A's by",
+      "options": [
+       "0 units",
+       "80 units",
+       "160 units",
+       "240 units"
+      ],
+      "after": "."
+     }
+    ]
+   },
+   "answer": [
+    1,
+    2
+   ],
+   "trap": "di-misread",
+   "explain": "Q3: A 300 vs B 290, the first quarter A leads. Totals: A = 1,080, B = 1,240, so B leads by 160."
+  },
+  {
+   "id": "tp-001",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 3,
+   "kind": "twopart",
+   "stem": "A shop sells pens for $2 each and notebooks for $5 each. Maria spent exactly $31 on 11 items, buying at least one of each. Select the number of pens and the number of notebooks she bought. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Pens",
+     "Notebooks"
+    ],
+    "options": [
+     "1",
+     "3",
+     "5",
+     "8",
+     "13"
+    ]
+   },
+   "answer": [
+    3,
+    1
+   ],
+   "trap": "di-pair",
+   "traps": {
+    "p0:4": "q-cases",
+    "p1:0": "q-cases"
+   },
+   "why": {
+    "p0:4": "13 pens and 1 notebook cost $31 but make 14 items, not 11."
+   },
+   "explain": "p + n = 11 and 2p + 5n = 31. Substitute p = 11 − n: 22 + 3n = 31, n = 3, p = 8."
+  },
+  {
+   "id": "tp-002",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 4,
+   "kind": "twopart",
+   "stem": "A retailer marks up an item's cost by p% to set its list price, then sells it at 10% off the list price. The selling price is 117% of the cost. Select the markup p and the profit as a percent of cost. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Markup p",
+     "Profit as % of cost"
+    ],
+    "options": [
+     "7%",
+     "13%",
+     "17%",
+     "27%",
+     "30%"
+    ]
+   },
+   "answer": [
+    4,
+    2
+   ],
+   "trap": "q-pct",
+   "traps": {
+    "p0:3": "q-pct"
+   },
+   "why": {
+    "p0:3": "27% adds 10% + 17%, but the discount is taken from the marked-up price, so percents don't add."
+   },
+   "explain": "(1 + p) × 0.9 = 1.17, so 1 + p = 1.3 and p = 30%. Profit = 117% − 100% = 17% of cost."
+  },
+  {
+   "id": "ms-001",
+   "section": "di",
+   "format": "Multi-Source Reasoning",
+   "skill": "Multi-source reasoning",
+   "difficulty": 4,
+   "kind": "yesno",
+   "sources": [
+    {
+     "tab": "Operations",
+     "text": "From the operations manager: Our warehouse currently ships about 1,200 orders per day. At the normal pace, each packer handles 80 orders per day. We have 14 packers on staff."
+    },
+    {
+     "tab": "Finance",
+     "text": "From finance: Starting in January, overtime will be capped so that no packer handles more than 90 orders per day. Hiring a new packer has a one-time cost of $3,000."
+    },
+    {
+     "tab": "Forecast",
+     "table": {
+      "headers": [
+       "Month",
+       "Expected orders per day"
+      ],
+      "rows": [
+       [
+        "January",
+        "1,200"
+       ],
+       [
+        "February",
+        "1,350"
+       ],
+       [
+        "March",
+        "1,500"
+       ]
+      ]
+     }
+    }
+   ],
+   "stem": "For each statement, select Yes if it can be inferred from the information provided. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "The current 14 packers can meet January's expected orders working at the normal pace.",
+     "Working at the overtime cap, 15 packers could meet February's expected orders.",
+     "Meeting March's expected orders at the overtime cap would require hiring at least 3 more packers."
+    ]
+   },
+   "answer": [
+    1,
+    0,
+    0
+   ],
+   "trap": "q-calc",
+   "explain": "14 × 80 = 1,120 < 1,200, so No. 15 × 90 = 1,350, exactly enough, so Yes. 1,500 ÷ 90 ≈ 16.7, so 17 packers are needed, 3 more than 14, so Yes."
+  },
+  {
+   "id": "cr-001",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: weaken",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Last year the town of Marlow installed brighter streetlights along Main Street. Since then, reported nighttime burglaries on Main Street have fallen by 30%. The town council concludes that the brighter lights caused the drop.",
+   "stem": "Which of the following, if true, most seriously weakens the council's conclusion?",
+   "choices": [
+    "Residents of Main Street say they feel safer walking at night.",
+    "Reported burglaries fell by about 30% last year across the entire town, including streets that got no new lights.",
+    "The new streetlights use less electricity than the old ones.",
+    "Brighter lighting has been followed by drops in crime in several other towns.",
+    "Some burglaries on Main Street still take place at night."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "cr-reverse",
+    "3": "cr-reverse",
+    "2": "cr-scope",
+    "4": "cr-premise"
+   },
+   "why": {
+    "3": "Evidence from other towns supports the lights theory instead of weakening it.",
+    "4": "Some remaining burglaries don't challenge what caused the drop."
+   },
+   "explain": "If burglaries dropped by the same amount where no lights changed, something town-wide likely caused it, not the lights."
+  },
+  {
+   "id": "cr-002",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: assumption",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Online course enrollment at Dalton College doubled this year. Therefore, Dalton will need to hire more online instructors next year.",
+   "stem": "The argument depends on which of the following assumptions?",
+   "choices": [
+    "Online courses are now more popular at Dalton than in-person courses.",
+    "Online enrollment at Dalton will double again next year.",
+    "Dalton's current online instructors cannot absorb the extra students without exceeding their teaching capacity.",
+    "All of Dalton's online instructors work full-time.",
+    "Students prefer online courses taught by experienced instructors."
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "cr-helps-not-needed",
+    "0": "cr-scope",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "1": "Another doubling would help the argument, but it isn't required: enrollment staying at the new level could still need more instructors."
+   },
+   "explain": "Negate it: if current instructors could easily take the extra students, no hiring is needed and the argument collapses."
+  },
+  {
+   "id": "cr-003",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: strengthen",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "A study found that people who drink green tea every day have lower rates of heart disease than people who do not. The researchers concluded that green tea helps protect against heart disease.",
+   "stem": "Which of the following, if true, most strengthens the researchers' conclusion?",
+   "choices": [
+    "Green tea contains caffeine.",
+    "Some people who never drink green tea have no heart disease.",
+    "The daily green-tea drinkers in the study did not exercise more or eat healthier diets than the other participants.",
+    "Daily green-tea drinkers tend to be wealthier and have better access to health care.",
+    "Black tea is more popular than green tea worldwide."
+   ],
+   "answer": 2,
+   "traps": {
+    "3": "cr-reverse",
+    "1": "cr-premise",
+    "0": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "3": "Wealth and health care are another explanation, which weakens the conclusion."
+   },
+   "explain": "Ruling out exercise and diet removes the most obvious alternative explanations for the difference."
+  },
+  {
+   "id": "cr-004",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: inference",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "Every employee at Firm Q who received a bonus this year exceeded their sales target. Some employees who exceeded their sales target were promoted.",
+   "stem": "If the statements above are true, which of the following must also be true?",
+   "choices": [
+    "Some employees who were promoted received a bonus.",
+    "Any employee who did not exceed their sales target did not receive a bonus.",
+    "All employees who exceeded their sales target received a bonus.",
+    "No employee was promoted without receiving a bonus.",
+    "Most promoted employees exceeded their sales target."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "cr-could-not-must",
+    "2": "cr-conditional",
+    "3": "cr-extreme",
+    "4": "cr-extreme"
+   },
+   "why": {
+    "0": "The promoted target-beaters might all be people without bonuses.",
+    "2": "This reverses 'bonus → exceeded target'."
+   },
+   "explain": "'Bonus → exceeded target' guarantees its contrapositive: didn't exceed target → no bonus."
+  },
+  {
+   "id": "cr-005",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: explain a discrepancy",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "After the city of Ardale raised its parking meter rates by 50%, the city's total revenue from parking meters went down.",
+   "stem": "Which of the following, if true, most helps to explain the drop in revenue?",
+   "choices": [
+    "Ardale had raised meter rates once before, ten years ago.",
+    "Parking meter revenue in Ardale is used to fund road repairs.",
+    "After the increase, many drivers switched to a newly opened private garage or to public transit.",
+    "The meters were upgraded to accept credit cards, making them easier to use.",
+    "Meter rates in neighboring cities are higher than Ardale's new rates."
+   ],
+   "answer": 2,
+   "traps": {
+    "3": "cr-reverse",
+    "4": "cr-reverse",
+    "0": "cr-scope",
+    "1": "cr-scope"
+   },
+   "why": {
+    "3": "Easier payment would push revenue up, the opposite of what needs explaining.",
+    "4": "Higher rates elsewhere would make Ardale's meters look cheaper, not explain fewer users."
+   },
+   "explain": "Revenue = rate × usage. If usage fell by more than a third, a 50% rate rise can still lower revenue."
+  },
+  {
+   "id": "cr-006",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: evaluate",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "A cafe chain plans to launch a mobile ordering app. Its managers argue that the app will increase sales, because customers who order ahead spend less time waiting in line.",
+   "stem": "Which of the following would be most useful to know in evaluating the managers' argument?",
+   "choices": [
+    "How much the app will cost to develop",
+    "Whether competing cafe chains already offer apps",
+    "Whether long lines currently cause customers to leave without buying or to visit less often",
+    "How many employees the chain has",
+    "Whether the app will work on both major phone platforms"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "cr-scope",
+    "1": "cr-scope",
+    "3": "cr-scope",
+    "4": "cr-premise"
+   },
+   "why": {
+    "0": "Cost matters for profit, but the claim is about sales."
+   },
+   "explain": "Shorter waits raise sales only if waiting is currently losing sales. If it is, the argument holds; if not, it falls apart."
+  },
+  {
+   "id": "cr-007",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: boldface",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Some economists predict that raising the minimum wage will reduce employment. [B1]However, in several regions where the minimum wage was raised, employment rose over the following year.[/B1] Even so, this does not settle the matter, since [B2]those regions were experiencing strong economic growth that may have masked any job losses.[/B2]",
+   "stem": "In the argument above, the two portions in boldface play which of the following roles?",
+   "choices": [
+    "The first is evidence against a prediction; the second gives a reason that evidence may not be conclusive.",
+    "The first is the argument's main conclusion; the second supports that conclusion.",
+    "The first supports the economists' prediction; the second challenges it.",
+    "The first is evidence for the argument's conclusion; the second is that conclusion.",
+    "Both are evidence that supports the argument's main conclusion."
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "cr-role",
+    "2": "cr-reverse",
+    "3": "cr-role",
+    "4": "cr-role"
+   },
+   "why": {
+    "2": "Rising employment cuts against a prediction of job losses."
+   },
+   "explain": "The conclusion is that the evidence 'does not settle the matter'. The first bold part is the evidence against the prediction; the second explains why that evidence may be misleading."
+  },
+  {
+   "id": "cr-008",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: weaken",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Hospital A has a higher death rate among its heart-surgery patients than Hospital B does. So patients who need heart surgery should choose Hospital B.",
+   "stem": "Which of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    "Hospital B employs more surgeons than Hospital A.",
+    "Both hospitals' death rates have fallen over the past decade.",
+    "Hospital A is a specialist center that receives the most severe heart cases, including many referred from Hospital B.",
+    "Hospital A is farther from the city center than Hospital B.",
+    "Some of Hospital B's heart-surgery patients also died after surgery."
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "cr-compare",
+    "4": "cr-premise",
+    "0": "cr-scope",
+    "3": "cr-scope"
+   },
+   "why": {
+    "1": "Both falling doesn't change the gap between the two hospitals."
+   },
+   "explain": "If Hospital A treats far sicker patients, its higher death rate doesn't show worse care, so the comparison is unfair."
+  },
+  {
+   "id": "cr-009",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: assumption",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Larson Corp. will save money by switching its delivery fleet from gas vans to electric vans, because the electricity to run an electric van costs much less per mile than the gas for a gas van.",
+   "stem": "The argument relies on which of the following assumptions?",
+   "choices": [
+    "Electric vans are better for the environment than gas vans.",
+    "Electric vans never need maintenance.",
+    "The fuel savings will not be outweighed by other added costs of electric vans, such as their purchase price or maintenance.",
+    "All of Larson's competitors have already switched to electric vans.",
+    "Electricity prices will fall over the next decade."
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "cr-extreme",
+    "4": "cr-helps-not-needed",
+    "0": "cr-scope",
+    "3": "cr-scope"
+   },
+   "why": {
+    "1": "The argument needs costs not to swamp the savings, not zero maintenance.",
+    "4": "Falling prices would help, but savings exist even if prices stay flat."
+   },
+   "explain": "Negate it: if other costs exceed the fuel savings, Larson won't save money, so the argument needs this."
+  },
+  {
+   "id": "cr-010",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: inference",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "In Country Y last year, the number of people employed in manufacturing rose, but manufacturing's share of total employment fell.",
+   "stem": "If the statements above are true, which of the following must also be true?",
+   "choices": [
+    "Total employment in Country Y rose last year.",
+    "Unemployment in Country Y fell last year.",
+    "Manufacturing output in Country Y fell last year.",
+    "More people in Country Y work in services than in manufacturing.",
+    "Manufacturing wages in Country Y fell last year."
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "cr-could-not-must",
+    "2": "cr-scope",
+    "3": "rc-outside",
+    "4": "cr-scope"
+   },
+   "why": {
+    "1": "The workforce could have grown, so unemployment might not have fallen."
+   },
+   "explain": "If the part grew but its share shrank, the whole must have grown even faster, so total employment rose."
+  },
+  {
+   "id": "rc-001",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: main idea",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "For decades, ecologists assumed that cities were poor habitats for wild bees, since paved surfaces leave little room for flowers or nesting sites. Recent surveys complicate this view. In several European cities, researchers found more bee species in community gardens and vacant lots than in nearby farmland, where large fields of a single crop bloom for only a few weeks and pesticides are common. The cities' advantage seems to lie in variety: gardens planted with many species flower in succession from spring to autumn, giving bees food for most of the year.\n\nStill, the researchers caution against concluding that cities are good for all bees. Species that nest in the ground were scarce in the most heavily paved districts, and the surveys counted species, not the size of each population.",
+   "stem": "The passage is primarily concerned with",
+   "choices": [
+    "presenting findings that challenge an earlier assumption about cities as bee habitats, while noting the findings' limits",
+    "arguing that farmland should be converted into community gardens",
+    "explaining how ground-nesting bees build their nests",
+    "proving that cities are better for bees than any other habitat",
+    "describing the decline of bee populations across Europe"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-distortion",
+    "2": "rc-narrow",
+    "3": "rc-extreme",
+    "4": "rc-outside"
+   },
+   "why": {
+    "3": "The researchers explicitly caution against this broad conclusion."
+   },
+   "explain": "Paragraph 1 challenges the old assumption with new surveys; paragraph 2 limits what the surveys show."
+  },
+  {
+   "id": "rc-002",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "For decades, ecologists assumed that cities were poor habitats for wild bees, since paved surfaces leave little room for flowers or nesting sites. Recent surveys complicate this view. In several European cities, researchers found more bee species in community gardens and vacant lots than in nearby farmland, where large fields of a single crop bloom for only a few weeks and pesticides are common. The cities' advantage seems to lie in variety: gardens planted with many species flower in succession from spring to autumn, giving bees food for most of the year.\n\nStill, the researchers caution against concluding that cities are good for all bees. Species that nest in the ground were scarce in the most heavily paved districts, and the surveys counted species, not the size of each population.",
+   "stem": "The passage suggests that farmland is a poorer habitat for many bee species partly because",
+   "choices": [
+    "farmland offers fewer nesting sites than paved districts",
+    "the flowers available there bloom for only a short part of the year",
+    "bees avoid fields planted with a single crop of any kind",
+    "farmers routinely destroy ground nests",
+    "farmland is colder than nearby cities"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "rc-distortion",
+    "2": "rc-extreme",
+    "3": "rc-outside",
+    "4": "rc-outside"
+   },
+   "explain": "Farmland crops 'bloom for only a few weeks', in contrast with city gardens that flower from spring to autumn."
+  },
+  {
+   "id": "rc-003",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: purpose of a detail",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "For decades, ecologists assumed that cities were poor habitats for wild bees, since paved surfaces leave little room for flowers or nesting sites. Recent surveys complicate this view. In several European cities, researchers found more bee species in community gardens and vacant lots than in nearby farmland, where large fields of a single crop bloom for only a few weeks and pesticides are common. The cities' advantage seems to lie in variety: gardens planted with many species flower in succession from spring to autumn, giving bees food for most of the year.\n\nStill, the researchers caution against concluding that cities are good for all bees. Species that nest in the ground were scarce in the most heavily paved districts, and the surveys counted species, not the size of each population.",
+   "stem": "The author mentions that the surveys 'counted species, not the size of each population' most likely in order to",
+   "choices": [
+    "point out that the findings do not show whether bee populations in cities are large",
+    "suggest that farmland supports larger bee populations than cities do",
+    "criticize earlier ecologists for counting bees incorrectly",
+    "show that ground-nesting bees are rare everywhere",
+    "argue that species counts are useless to ecologists"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-distortion",
+    "2": "rc-distortion",
+    "3": "rc-extreme",
+    "4": "rc-extreme"
+   },
+   "why": {
+    "1": "The passage says nothing about which habitat has bigger populations, only that the surveys didn't measure it."
+   },
+   "explain": "It's a caution: many species doesn't mean many bees."
+  }
+ ]
+}

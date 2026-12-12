@@ -366,6 +366,8 @@ async function finish() {
   const result = await send({ type: "examFinish", sessionId: set.sessionId });
   if (!result.ok) return showMessage("Something went wrong", result.error, [reloadButton("Start over")]);
   const right = result.review.filter((r) => r.correct).length;
+  // The iPhone app listens for this to open a covered app after a correct answer.
+  window.dispatchEvent(new CustomEvent("gmat:finished", { detail: { mode: MODE, passed: result.passed, right, total: result.review.length, sessionId: set.sessionId } }));
   const body = el("div", { class: "xreview" });
   const buttons = [];
 

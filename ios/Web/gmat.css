@@ -1,0 +1,119 @@
+/* Shared by study.html (the page blocked sites land on) and gmat.html (the study plan). */
+:root {
+  --bg: #121212;
+  --card: #1c1c1c;
+  --line: #2e2e2e;
+  --text: #f2f2f2;
+  --muted: #9a9a9a;
+  --faint: #666666;
+  --blue: #3b6fd8;
+  --blue-soft: #1d2a45;
+  --green: #7ddc8e;
+  --amber: #ffb366;
+  --red: #ff6b6b;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+h1 { font-size: 24px; margin: 0 0 4px; }
+h2 { font-size: 15px; margin: 0 0 12px; }
+p { margin: 0; }
+
+.muted { color: var(--muted); }
+.faint { color: var(--faint); font-size: 12px; }
+.error { color: var(--red); font-size: 12px; min-height: 16px; margin-top: 8px; }
+.ok { color: var(--green); font-size: 12px; min-height: 16px; margin-top: 8px; }
+.notice { color: var(--amber); font-size: 12px; margin-top: 8px; }
+.error:empty, .ok:empty { display: none; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+  margin-top: 16px;
+}
+
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+
+input, textarea, select {
+  background: #262626;
+  border: 1px solid #3a3a3a;
+  color: var(--text);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font: inherit;
+}
+
+input:focus, textarea:focus { outline: none; border-color: var(--blue); }
+
+textarea { width: 100%; resize: vertical; font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+
+button, .button {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  color: var(--text);
+  border-radius: 6px;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, .button:hover { border-color: #666; }
+button.primary { background: var(--blue); border-color: var(--blue); }
+button.primary:hover { background: #4a7ee6; }
+button.link { background: none; border: none; color: var(--muted); padding: 4px; }
+button.link:hover { color: var(--text); }
+
+/* Progress bar toward the daily goal */
+.bar { height: 8px; background: #2a2a2a; border-radius: 4px; overflow: hidden; }
+.bar > div { height: 100%; background: var(--blue); width: 0; transition: width 0.3s; }
+.bar.done > div { background: var(--green); }
+
+.stats { display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 14px; }
+.stat b { display: block; font-size: 22px; }
+.stat span { color: var(--muted); font-size: 12px; }
+
+/* 14-day chart */
+.chart { display: flex; align-items: flex-end; gap: 6px; height: 120px; margin-top: 8px; position: relative; }
+.chart .col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 4px; }
+.chart .col div { width: 100%; background: var(--blue); border-radius: 3px 3px 0 0; min-height: 2px; }
+.chart .col.met div { background: var(--green); }
+.chart .col span { font-size: 10px; color: var(--faint); }
+.chart .goal { position: absolute; left: 0; right: 0; border-top: 1px dashed #555; pointer-events: none; }
+
+/* Schedule editor */
+.block { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.days { display: flex; gap: 4px; }
+.days label {
+  width: 30px; height: 30px; border-radius: 50%; border: 1px solid #444; display: flex;
+  align-items: center; justify-content: center; font-size: 12px; cursor: pointer; user-select: none;
+}
+.days input { display: none; }
+.days label:has(input:checked) { background: var(--blue); border-color: var(--blue); }
+.block input[type="time"] { width: 120px; }
+
+/* Blocked-site page */
+.study { text-align: center; padding-top: 12vh; }
+.timer { font-size: 64px; font-weight: 700; letter-spacing: -1px; margin: 16px 0 4px; font-variant-numeric: tabular-nums; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+.parked { text-align: left; margin: 10px 0 0; padding: 0; list-style: none; }
+.parked li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.parked li span { color: var(--faint); font-size: 12px; margin-left: 6px; }

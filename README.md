@@ -35,7 +35,13 @@ questions or `15` for fewer.
 **3. Optional home screen icon.** Open the site in Safari → Share → **Add to Home Screen**, and
 turn **off** "Open as Web App" so it uses the same Safari storage as the pop-ups.
 
+## iPhone app (Xcode)
+
+`ios/GMATCoach.xcodeproj` is a native app with the same questions, plus Apple Screen Time: chosen
+apps stay covered until you answer a question right, then open for 5–30 minutes. See
+[ios/APP_STORE.md](ios/APP_STORE.md) for putting it on your phone and submitting it.
+
 ## Updating
 
-`./sync.sh` copies the shared code and question packs from `../locked-blocker`, then commit and
-push. GitHub Pages republishes in about a minute.
+`./sync.sh` copies the shared code and question packs from `../locked-blocker` into the web app and
+`ios/Web`, then commit and push. GitHub Pages republishes in about a minute.
