@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="GMAT" />
+  <meta name="theme-color" content="#1e3a5f" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>GMAT progress</title>
+  <link rel="stylesheet" href="gmat.css" />
+  <style>
+    table.grid { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.grid th, table.grid td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.grid th { color: var(--muted); font-weight: normal; }
+    .pill { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; border: 1px solid #444; white-space: nowrap; }
+    .pill.bad { color: var(--red); border-color: #6b2c2c; }
+    .pill.mid { color: var(--amber); border-color: #6b4a2c; }
+    .pill.good { color: var(--green); border-color: #2c6b3a; }
+    .dots span { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 2px; background: #444; }
+    .dots span.y { background: var(--green); }
+    .dots span.n { background: var(--red); }
+    .trapgroup h3 { font-size: 13px; color: var(--muted); margin: 16px 0 6px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .trap { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .trap b { font-size: 14px; }
+    .trap .desc { grid-column: 1; color: var(--muted); font-size: 12px; }
+    .mistake { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .mistake .top { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--muted); }
+    .mistake .stem { margin: 6px 0; }
+    .mistake .row2 { font-size: 13px; }
+    .mistake .row2 span { color: var(--muted); }
+    .notes p { margin: 0 0 8px; }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .filters select { padding: 5px 8px; }
+    #sitesCard { display: none; }
+    @media (max-width: 700px) {
+      main { padding: calc(16px + env(safe-area-inset-top)) 14px 32px; }
+      table.grid { font-size: 12px; }
+      table.grid { display: block; overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="row" style="justify-content: space-between">
+      <h1>GMAT progress</h1>
+      <div class="row">
+        <a class="button" href="index.html">One question</a>
+        <a class="button primary" href="exam.html?mode=practice">Practice a set</a>
+        <button id="exportBtn">Save data for Claude</button>
+      </div>
+    </div>
+    <p class="muted">Every question you answer on this phone lands here. Your Chrome progress is kept separately.</p>
+    <p class="ok" id="exportMsg"></p>
+
+    <section class="card">
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="card notes" id="notesCard">
+      <h2>Coach notes from Claude</h2>
+      <div id="notes"></div>
+    </section>
+
+    <section class="card">
+      <h2>Question types</h2>
+      <p class="faint">Weakest first. Level comes from a rating that rises when you get harder questions right. Mastered means 90%+ on your last 8 at a high level.</p>
+      <table class="grid" id="skills"></table>
+    </section>
+
+    <section class="card">
+      <h2>The GMAT's traps</h2>
+      <p class="faint">Every wrong answer choice is built around one of these. "Beaten" means you've faced it at least 3 times and dodged it the last 3.</p>
+      <div id="traps"></div>
+    </section>
+
+    <section class="card">
+      <h2>Mistake log</h2>
+      <div class="filters">
+        <select id="fSection"><option value="">All sections</option><option value="quant">Quant</option><option value="verbal">Verbal</option><option value="di">Data Insights</option></select>
+        <select id="fTrap"><option value="">All traps</option></select>
+      </div>
+      <div id="mistakes"></div>
+    </section>
+
+    <section class="card" id="sitesCard">
+      <h2>Which sites ask questions</h2>
+      <p class="faint">No-question sites are free. Fun sites ask 3 hard questions (all must be right) and open for 20 minutes. Every other site asks 1 question and opens for an hour. Always-blocked sites stay blocked no matter what.</p>
+      <div class="row" style="align-items: flex-start; margin-top: 10px">
+        <div style="flex: 1; min-width: 240px">
+          <h2 style="font-size: 13px">Fun sites (3 hard questions)</h2>
+          <textarea id="funList" rows="10" spellcheck="false"></textarea>
+        </div>
+        <div style="flex: 1; min-width: 240px">
+          <h2 style="font-size: 13px">No-question sites (school, work, tools)</h2>
+          <textarea id="schoolList" rows="10" spellcheck="false"></textarea>
+        </div>
+      </div>
+      <p class="faint" style="margin-top: 8px">Your GMAT study sites are always question-free. Adding a fun site or removing a no-question site applies right away; the reverse waits until tomorrow.</p>
+      <div class="row" style="margin-top: 8px"><button class="primary" id="saveLists">Save site lists</button></div>
+      <p class="notice" id="listsPending" hidden></p>
+      <p class="error" id="listsError"></p>
+      <p class="ok" id="listsMsg"></p>
+    </section>
+  </main>
+  <script src="shim.js"></script>
+  <script src="coach-engine.js"></script>
+  <script src="coach-page.js"></script>
+</body>
+</html>
