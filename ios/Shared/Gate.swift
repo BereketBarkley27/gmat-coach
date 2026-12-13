@@ -21,7 +21,12 @@ enum Gate {
         static let minutes = "unlockMinutes"
         static let unlocks = "unlocks"
         static let pending = "pending"
+        static let loosen = "loosen"
     }
+
+    /// Changes that make apps easier to open wait this long, then can be confirmed until `loosenExpiry`.
+    static let loosenWait: TimeInterval = 15 * 60
+    static let loosenExpiry: TimeInterval = 60 * 60
 
     /// One app or website opened for a while after a correct answer.
     struct Unlock: Codable {
@@ -35,6 +40,31 @@ enum Gate {
         var app: ApplicationToken?
         var domain: WebDomainToken?
         var at: Date
+    }
+
+    /// A requested change that makes apps easier to open: turning asking off, removing apps, or a
+    /// longer unlock. It applies only when confirmed 15–60 minutes after it was asked for.
+    struct Loosen: Codable, Equatable {
+        var selection: FamilyActivitySelection?
+        var disable: Bool = false
+        var minutes: Int?
+        var requestedAt: Date
+        /// Time since boot when asked, so moving the clock forward doesn't skip the wait.
+        var uptime: TimeInterval
+
+        var isEmpty: Bool { selection == nil && !disable && minutes == nil }
+
+        func readyIn(now: Date = Date(), uptimeNow: TimeInterval = ProcessInfo.processInfo.systemUptime) -> TimeInterval {
+            var waited = now.timeIntervalSince(requestedAt)
+            // No restart since asking: boot time can't be moved, so trust the smaller of the two.
+            if uptimeNow >= uptime { waited = min(waited, uptimeNow - uptime) }
+            return max(0, Gate.loosenWait - waited)
+        }
+
+        func expired(now: Date = Date()) -> Bool {
+            let age = now.timeIntervalSince(requestedAt)
+            return age > Gate.loosenExpiry || age < -60
+        }
     }
 
     // MARK: Stored settings
@@ -62,6 +92,29 @@ enum Gate {
     static var pending: Pending? {
         get { decode(Pending.self, Key.pending) }
         set { if let newValue { encode(newValue, Key.pending) } else { defaults.removeObject(forKey: Key.pending) } }
+    }
+
+    static var loosen: Loosen? {
+        get {
+            guard let l = decode(Loosen.self, Key.loosen) else { return nil }
+            if l.expired() { defaults.removeObject(forKey: Key.loosen); return nil }
+            return l
+        }
+        set { if let newValue, !newValue.isEmpty { encode(newValue, Key.loosen) } else { defaults.removeObject(forKey: Key.loosen) } }
+    }
+
+    static func isSuperset(_ a: FamilyActivitySelection, of b: FamilyActivitySelection) -> Bool {
+        a.applicationTokens.isSuperset(of: b.applicationTokens)
+            && a.categoryTokens.isSuperset(of: b.categoryTokens)
+            && a.webDomainTokens.isSuperset(of: b.webDomainTokens)
+    }
+
+    static func union(_ a: FamilyActivitySelection, _ b: FamilyActivitySelection) -> FamilyActivitySelection {
+        var s = a
+        s.applicationTokens.formUnion(b.applicationTokens)
+        s.categoryTokens.formUnion(b.categoryTokens)
+        s.webDomainTokens.formUnion(b.webDomainTokens)
+        return s
     }
 
     static var gatedCount: Int {
