@@ -1,1 +1,1 @@
-{ "packs": ["bank.json"] }
+{ "packs": ["bank.json", "quant-2.json", "di-2.json", "verbal-2.json"] }

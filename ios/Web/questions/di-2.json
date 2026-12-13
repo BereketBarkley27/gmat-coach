@@ -1,0 +1,2386 @@
+{
+ "name": "Data Insights pack 2",
+ "questions": [
+  {
+   "id": "ds-101",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: algebra",
+   "difficulty": 2,
+   "kind": "mc",
+   "statements": [
+    "(1) 3x + 2y = 12",
+    "(2) y = 3"
+   ],
+   "stem": "What is the value of x?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "ds-value"
+   },
+   "why": {
+    "0": "One equation with two unknowns allows many pairs, like x = 0, y = 6 or x = 2, y = 3."
+   },
+   "explain": "(1) has two unknowns. (2) says nothing about x. Together, 3x + 6 = 12, so x = 2. Answer C."
+  },
+  {
+   "id": "ds-102",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: algebra",
+   "difficulty": 3,
+   "kind": "mc",
+   "statements": [
+    "(1) 2x + 2y = 10",
+    "(2) x − y = 1"
+   ],
+   "stem": "What is the value of x + y?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 0,
+   "traps": {
+    "2": "ds-together"
+   },
+   "why": {
+    "2": "You don't need x and y separately. Dividing (1) by 2 gives x + y = 5."
+   },
+   "explain": "(1): x + y = 5. Sufficient. (2) gives only the difference. Answer A."
+  },
+  {
+   "id": "ds-103",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 3,
+   "kind": "mc",
+   "statements": [
+    "(1) n² + n is even.",
+    "(2) 3n is even."
+   ],
+   "stem": "If n is an integer, is n even?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "ds-cases",
+    "2": "ds-together"
+   },
+   "why": {
+    "0": "n² + n = n(n + 1) is even for every integer, odd or even."
+   },
+   "explain": "(1) is true for every integer, so it tells you nothing. (2): 3n is even only if n is even. Answer B."
+  },
+  {
+   "id": "ds-104",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) x + y > 0",
+    "(2) x/y > 0"
+   ],
+   "stem": "Is xy > 0?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "ds-cases",
+    "2": "ds-together"
+   },
+   "why": {
+    "0": "x + y > 0 allows x = 3, y = −1, where xy < 0."
+   },
+   "explain": "(1): x = 1, y = 1 gives yes; x = 3, y = −1 gives no. (2): a positive quotient means x and y have the same sign, so xy > 0. Sufficient. Answer B."
+  },
+  {
+   "id": "ds-105",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) When n is divided by 12, the remainder is 8.",
+    "(2) When n is divided by 18, the remainder is 14."
+   ],
+   "stem": "If n is a positive integer, what is the remainder when n is divided by 6?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 3,
+   "traps": {
+    "2": "ds-together",
+    "0": "ds-cases"
+   },
+   "why": {
+    "2": "Each statement alone fixes the remainder by 6, because 6 divides both 12 and 18."
+   },
+   "explain": "(1): n = 12k + 8 = 6(2k + 1) + 2, remainder 2. (2): n = 18k + 14 = 6(3k + 2) + 2, remainder 2. Each alone works. Answer D."
+  },
+  {
+   "id": "ds-106",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: inequalities",
+   "difficulty": 5,
+   "kind": "mc",
+   "statements": [
+    "(1) x² > y²",
+    "(2) x > 0"
+   ],
+   "stem": "Is x > y?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-neg",
+    "4": "ds-cases"
+   },
+   "why": {
+    "0": "x = −3, y = 1 satisfies x² > y² but x < y.",
+    "4": "With x positive, x² > y² means x > |y|, which is at least y."
+   },
+   "explain": "(1): x = 3, y = 1 yes; x = −3, y = 1 no. (2) says nothing about y. Together, x > 0 and x² > y² give x > |y| ≥ y. Answer C."
+  },
+  {
+   "id": "ds-107",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: word problems",
+   "difficulty": 3,
+   "kind": "mc",
+   "statements": [
+    "(1) 40% of the shirts sold were blue.",
+    "(2) The store sold 24 more red shirts than blue shirts."
+   ],
+   "stem": "A store sold 120 shirts last week, each either red or blue. How many red shirts did it sell?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 3,
+   "traps": {
+    "2": "ds-together"
+   },
+   "why": {
+    "2": "Each statement alone, combined with the total of 120, pins down the count."
+   },
+   "explain": "(1): blue = 48, so red = 72. (2): r − b = 24 and r + b = 120 give r = 72. Each alone is sufficient. Answer D."
+  },
+  {
+   "id": "ds-108",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: algebra",
+   "difficulty": 3,
+   "kind": "mc",
+   "statements": [
+    "(1) x + y = 16",
+    "(2) 3x = 5y"
+   ],
+   "stem": "If x and y are positive, what is the ratio of x to y?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "ds-together"
+   },
+   "why": {
+    "2": "A ratio doesn't need actual values. (2) already gives x/y = 5/3."
+   },
+   "explain": "(1): many pairs with different ratios. (2): x/y = 5/3. Sufficient. Answer B."
+  },
+  {
+   "id": "ds-109",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) x = yz, where y and z are integers greater than 1.",
+    "(2) x is odd."
+   ],
+   "stem": "Is the positive integer x a prime number?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 0,
+   "traps": {
+    "4": "ds-yesno",
+    "1": "ds-yesno",
+    "2": "ds-yesno"
+   },
+   "why": {
+    "4": "(1) gives a definite No: x has a factor other than 1 and itself. A sure No is sufficient.",
+    "1": "(1) gives a definite No, which is sufficient."
+   },
+   "explain": "(1): x has factors other than 1 and itself, so x is definitely not prime. Sufficient. (2): 3 is prime, 9 isn't. Answer A."
+  },
+  {
+   "id": "ds-110",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: statistics",
+   "difficulty": 3,
+   "kind": "mc",
+   "statements": [
+    "(1) a + b = 2c",
+    "(2) a − b = 4"
+   ],
+   "stem": "What is the average (arithmetic mean) of a, b and c?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 4,
+   "traps": {
+    "2": "ds-together",
+    "0": "ds-value"
+   },
+   "why": {
+    "2": "Together you still don't know c, and the average equals c.",
+    "0": "(1) shows the average equals c, but c could be anything."
+   },
+   "explain": "(1): a + b + c = 3c, so the average is c, which is unknown. (2) gives only a difference. Together a = c + 2 and b = c − 2, and c is still free. Answer E."
+  },
+  {
+   "id": "ds-111",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: statistics",
+   "difficulty": 2,
+   "kind": "mc",
+   "statements": [
+    "(1) a = b",
+    "(2) b = c"
+   ],
+   "stem": "Is the standard deviation of the numbers a, b and c equal to 0?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "ds-cases"
+   },
+   "why": {
+    "0": "a = b = 1 and c = 5 has a nonzero standard deviation."
+   },
+   "explain": "The standard deviation is 0 only if all three are equal. Each statement links two of them; together all three are equal. Answer C."
+  },
+  {
+   "id": "ds-112",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: statistics",
+   "difficulty": 5,
+   "kind": "mc",
+   "statements": [
+    "(1) The median of the five integers is 7.",
+    "(2) The four smallest integers are consecutive."
+   ],
+   "stem": "Five different positive integers have an average (arithmetic mean) of 10. What is the largest of the five integers?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "ds-cases",
+    "1": "ds-cases"
+   },
+   "why": {
+    "0": "With median 7, the list could be 1, 2, 7, 8, 32 or 5, 6, 7, 8, 24.",
+    "1": "The smallest could start at 1 (1, 2, 3, 4, 40) or at 8 (8, 9, 10, 11, 12)."
+   },
+   "explain": "The five integers sum to 50. (1) leaves many lists. (2): n, n+1, n+2, n+3 and e with e = 44 − 4n, also many. Together n + 2 = 7, so n = 5 and e = 24. Answer C."
+  },
+  {
+   "id": "ds-113",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: inequalities",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) x > −4",
+    "(2) x² > 9"
+   ],
+   "stem": "Is x > 3?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 4,
+   "traps": {
+    "2": "ds-together"
+   },
+   "why": {
+    "2": "x = −3.5 satisfies both statements, and it isn't greater than 3."
+   },
+   "explain": "(1): x = 0 no, x = 5 yes. (2): x > 3 or x < −3. Together x could be 4 (yes) or −3.5 (no). Answer E."
+  },
+  {
+   "id": "ds-114",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: algebra",
+   "difficulty": 2,
+   "kind": "mc",
+   "statements": [
+    "(1) |x − 2| = 5",
+    "(2) x + 3 = 0"
+   ],
+   "stem": "What is the value of x?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "q-cases",
+    "2": "ds-together"
+   },
+   "why": {
+    "0": "|x − 2| = 5 has two solutions, 7 and −3.",
+    "2": "(2) alone gives x = −3."
+   },
+   "explain": "(1): x = 7 or x = −3. (2): x = −3. Answer B."
+  },
+  {
+   "id": "ds-115",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: word problems",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) Ben alone would take 10 hours.",
+    "(2) Ann paints 1.5 times as fast as Ben."
+   ],
+   "stem": "Working together at their constant rates, Ann and Ben paint a fence in 6 hours. How many hours would Ann take to paint the fence alone?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 3,
+   "traps": {
+    "2": "ds-together",
+    "0": "ds-cases"
+   },
+   "why": {
+    "2": "Either fact, with the 6-hour combined time, is enough.",
+    "0": "(2) gives the split of the combined rate: Ann does 3/5 of the work."
+   },
+   "explain": "(1): 1/6 − 1/10 = 1/15, so 15 hours. (2): Ann's rate is 3/5 of 1/6 = 1/10, so 10 hours. Each alone works. Answer D."
+  },
+  {
+   "id": "ds-116",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: word problems",
+   "difficulty": 3,
+   "kind": "mc",
+   "statements": [
+    "(1) The price rose 10% from January 2022 to January 2023.",
+    "(2) The price rose 20% from January 2023 to January 2024."
+   ],
+   "stem": "By what percent did the price of a share change from January 2022 to January 2024?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "ds-need-more"
+   },
+   "why": {
+    "4": "Percent changes chain without dollar amounts: 1.10 × 1.20 = 1.32."
+   },
+   "explain": "Neither alone covers both years. Together: 1.10 × 1.20 = 1.32, a 32% increase. No prices needed. Answer C."
+  },
+  {
+   "id": "ds-117",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 5,
+   "kind": "mc",
+   "statements": [
+    "(1) n is odd.",
+    "(2) n is a multiple of 3."
+   ],
+   "stem": "If n is a positive integer, is n² − 1 divisible by 8?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 0,
+   "traps": {
+    "4": "ds-cases",
+    "2": "ds-together"
+   },
+   "why": {
+    "4": "For every odd n, n² − 1 = (n − 1)(n + 1) is a product of consecutive even numbers, one of them a multiple of 4."
+   },
+   "explain": "(1): (n − 1)(n + 1) are consecutive even numbers, one divisible by 4, so the product is divisible by 8. Always yes. (2): n = 3 gives 8, yes; n = 6 gives 35, no. Answer A."
+  },
+  {
+   "id": "ds-118",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: word problems",
+   "difficulty": 3,
+   "kind": "mc",
+   "statements": [
+    "(1) Exactly 15 of the French speakers don't speak Spanish.",
+    "(2) 25 people in the group speak Spanish, and 10 speak neither language."
+   ],
+   "stem": "In a group of 50 people, 30 speak French. How many people in the group speak both French and Spanish?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 3,
+   "traps": {
+    "2": "ds-together",
+    "0": "q-overlap"
+   },
+   "why": {
+    "2": "Each statement alone pins down the overlap.",
+    "0": "With 25 Spanish speakers and 10 who speak neither, 40 speak at least one language, so both = 30 + 25 − 40 = 15."
+   },
+   "explain": "(1): 30 − 15 = 15 speak both. (2): 50 − 10 = 40 speak at least one, so both = 30 + 25 − 40 = 15. Each alone works. Answer D."
+  },
+  {
+   "id": "ds-119",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: inequalities",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) a > b",
+    "(2) b > 0"
+   ],
+   "stem": "If a and b are nonzero, is a/b > 1?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-neg"
+   },
+   "why": {
+    "0": "a = −1, b = −2 satisfies a > b, but a/b = 0.5."
+   },
+   "explain": "(1): a = 2, b = 1 yes; a = −1, b = −2 no. (2) says nothing about a. Together, divide a > b by positive b: a/b > 1. Answer C."
+  },
+  {
+   "id": "ds-120",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: inequalities",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) k² < 10",
+    "(2) k³ > 4"
+   ],
+   "stem": "If k is an integer, what is the value of k?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 4,
+   "traps": {
+    "2": "ds-together"
+   },
+   "why": {
+    "2": "Together k could still be 2 or 3."
+   },
+   "explain": "(1): k is −3 to 3. (2): k ≥ 2. Together k = 2 or 3. Answer E."
+  },
+  {
+   "id": "ds-121",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: algebra",
+   "difficulty": 2,
+   "kind": "mc",
+   "statements": [
+    "(1) x + 3y = 7",
+    "(2) y = 2"
+   ],
+   "stem": "What is the value of 2x + 6y?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 0,
+   "traps": {
+    "2": "ds-together"
+   },
+   "why": {
+    "2": "2x + 6y is just 2(x + 3y), so (1) is enough."
+   },
+   "explain": "2x + 6y = 2(x + 3y) = 14. (1) is sufficient; (2) gives no x. Answer A."
+  },
+  {
+   "id": "ds-122",
+   "section": "di",
+   "format": "Data Sufficiency",
+   "skill": "DS: number properties",
+   "difficulty": 4,
+   "kind": "mc",
+   "statements": [
+    "(1) xy is even.",
+    "(2) x − y is odd."
+   ],
+   "stem": "If x and y are integers, is x + y odd?",
+   "choices": [
+    "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+    "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+    "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+    "EACH statement ALONE is sufficient.",
+    "Statements (1) and (2) TOGETHER are NOT sufficient."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "ds-cases",
+    "4": "ds-cases"
+   },
+   "why": {
+    "0": "xy even allows 2 + 4 (even) and 2 + 3 (odd)."
+   },
+   "explain": "x + y and x − y differ by 2y, an even number, so they're both odd or both even. (2) is sufficient. (1) is not. Answer B."
+  },
+  {
+   "id": "ta-101",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 2,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Shop",
+     "City",
+     "Monthly revenue ($ thousands)",
+     "Customers (thousands)",
+     "Staff"
+    ],
+    "rows": [
+     [
+      "Alder",
+      "Denver",
+      84,
+      12.0,
+      9
+     ],
+     [
+      "Birch",
+      "Austin",
+      120,
+      15.0,
+      14
+     ],
+     [
+      "Cedar",
+      "Denver",
+      66,
+      11.0,
+      7
+     ],
+     [
+      "Dogwood",
+      "Austin",
+      95,
+      9.5,
+      10
+     ],
+     [
+      "Elm",
+      "Boise",
+      72,
+      8.0,
+      6
+     ],
+     [
+      "Fir",
+      "Boise",
+      108,
+      13.5,
+      12
+     ]
+    ]
+   },
+   "stem": "For each statement, select Yes if it is true based on the table. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "The shop with the highest revenue per customer is in Austin.",
+     "Every Denver shop has fewer staff than every Austin shop.",
+     "The median monthly revenue of the six shops is greater than $90 thousand."
+    ]
+   },
+   "answer": [
+    0,
+    0,
+    1
+   ],
+   "trap": "di-misread",
+   "explain": "Revenue per customer: Dogwood 95 ÷ 9.5 = 10, the highest, and it's in Austin: Yes. Denver staff 9 and 7 vs Austin 14 and 10: Yes. Revenues sorted 66, 72, 84, 95, 108, 120; median (84 + 95) ÷ 2 = 89.5: No."
+  },
+  {
+   "id": "ta-102",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 3,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Category",
+     "Units sold",
+     "Units returned",
+     "Average price ($)"
+    ],
+    "rows": [
+     [
+      "Shoes",
+      4200,
+      336,
+      85
+     ],
+     [
+      "Jackets",
+      1500,
+      165,
+      140
+     ],
+     [
+      "Shirts",
+      6000,
+      300,
+      30
+     ],
+     [
+      "Bags",
+      2400,
+      96,
+      60
+     ],
+     [
+      "Hats",
+      3000,
+      210,
+      20
+     ]
+    ]
+   },
+   "stem": "For each statement, select Yes if it is true based on the table. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "The category with the most units returned also has the highest return rate (units returned ÷ units sold).",
+     "More than half of the categories have a return rate below 7.5%.",
+     "Sales revenue (units sold × average price) for Shoes was greater than for Jackets and Bags combined."
+    ]
+   },
+   "answer": [
+    1,
+    0,
+    0
+   ],
+   "trap": "di-misread",
+   "explain": "Most returned: Shoes (336), but the highest rate is Jackets at 11% (Shoes 8%): No. Rates below 7.5%: Shirts 5%, Bags 4%, Hats 7%, three of five: Yes. Shoes $357,000 vs $210,000 + $144,000 = $354,000: Yes."
+  },
+  {
+   "id": "ta-103",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 4,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Region",
+     "Q1 sales ($ millions)",
+     "Q2 sales ($ millions)",
+     "Stores"
+    ],
+    "rows": [
+     [
+      "North",
+      12.0,
+      13.8,
+      30
+     ],
+     [
+      "South",
+      9.0,
+      9.9,
+      25
+     ],
+     [
+      "East",
+      15.0,
+      15.0,
+      40
+     ],
+     [
+      "West",
+      6.0,
+      8.1,
+      15
+     ],
+     [
+      "Central",
+      8.0,
+      7.2,
+      20
+     ]
+    ]
+   },
+   "stem": "For each statement, select Yes if it is true based on the table. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "West had the greatest percent increase in sales from Q1 to Q2.",
+     "In Q2, North accounted for more than 30% of the five regions' combined sales.",
+     "In Q2, East had the highest sales per store."
+    ]
+   },
+   "answer": [
+    0,
+    1,
+    1
+   ],
+   "trap": "di-misread",
+   "explain": "Changes: North +15%, South +10%, East 0%, West +35%, Central −10%: Yes. Q2 total 54.0; 13.8 ÷ 54 ≈ 25.6%, not over 30%: No. Per store: West 8.1 ÷ 15 = 0.54 beats East 15 ÷ 40 = 0.375: No."
+  },
+  {
+   "id": "ta-104",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 3,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Airline",
+     "Flights",
+     "On-time (%)",
+     "Average delay (min)",
+     "Cancelled flights"
+    ],
+    "rows": [
+     [
+      "Skyway",
+      1200,
+      82,
+      14,
+      18
+     ],
+     [
+      "Bluejet",
+      950,
+      88,
+      9,
+      7
+     ],
+     [
+      "Northair",
+      1600,
+      76,
+      21,
+      40
+     ],
+     [
+      "Pacifica",
+      700,
+      91,
+      7,
+      3
+     ],
+     [
+      "Coastal",
+      1100,
+      85,
+      12,
+      22
+     ]
+    ]
+   },
+   "stem": "For each statement, select Yes if it is true based on the table. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "The airline with the most flights also had the most on-time flights.",
+     "Every airline with an on-time rate above 85% cancelled fewer than 1% of its flights.",
+     "Northair's cancellation rate was more than 1.5 times Skyway's."
+    ]
+   },
+   "answer": [
+    0,
+    0,
+    0
+   ],
+   "trap": "di-misread",
+   "explain": "On-time flights: Northair 1,600 × 0.76 = 1,216, the most despite the lowest rate: Yes. Above 85%: Bluejet 7 ÷ 950 ≈ 0.7% and Pacifica 3 ÷ 700 ≈ 0.4%: Yes. Northair 2.5% vs Skyway 1.5%; 1.5 times Skyway is 2.25%: Yes."
+  },
+  {
+   "id": "ta-105",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 4,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Student",
+     "Math",
+     "Reading",
+     "Science",
+     "Hours studied"
+    ],
+    "rows": [
+     [
+      "Ava",
+      78,
+      85,
+      80,
+      10
+     ],
+     [
+      "Ben",
+      92,
+      70,
+      88,
+      14
+     ],
+     [
+      "Cara",
+      85,
+      90,
+      79,
+      12
+     ],
+     [
+      "Dev",
+      66,
+      75,
+      70,
+      6
+     ],
+     [
+      "Eva",
+      88,
+      82,
+      91,
+      15
+     ],
+     [
+      "Finn",
+      74,
+      95,
+      77,
+      9
+     ]
+    ]
+   },
+   "stem": "For each statement, select True if it is true based on the table. Otherwise, select False.",
+   "yesno": {
+    "labels": [
+     "True",
+     "False"
+    ],
+    "statements": [
+     "The student who studied the most hours had the highest average of the three scores.",
+     "Every student who scored above 80 in Math also scored above 80 in Science.",
+     "The range of Reading scores is greater than the range of Math scores."
+    ]
+   },
+   "answer": [
+    0,
+    1,
+    1
+   ],
+   "trap": "di-misread",
+   "explain": "Eva studied most (15 hours) and her average, 87, is the highest: True. Cara scored 85 in Math but 79 in Science: False. Reading range 95 − 70 = 25; Math range 92 − 66 = 26: False."
+  },
+  {
+   "id": "ta-106",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 5,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Unit",
+     "Neighborhood",
+     "Size (sq ft)",
+     "Monthly rent ($)",
+     "Distance to transit (miles)"
+    ],
+    "rows": [
+     [
+      "U1",
+      "Harbor",
+      650,
+      1950,
+      0.3
+     ],
+     [
+      "U2",
+      "Harbor",
+      900,
+      2520,
+      0.8
+     ],
+     [
+      "U3",
+      "Midtown",
+      500,
+      1800,
+      0.2
+     ],
+     [
+      "U4",
+      "Midtown",
+      750,
+      2400,
+      0.5
+     ],
+     [
+      "U5",
+      "Westside",
+      1100,
+      2750,
+      1.4
+     ],
+     [
+      "U6",
+      "Westside",
+      800,
+      2160,
+      1.0
+     ],
+     [
+      "U7",
+      "Harbor",
+      1000,
+      2700,
+      0.6
+     ]
+    ]
+   },
+   "stem": "For each statement, select Yes if it is true based on the table. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "Every unit within 0.5 mile of transit rents for more than $3.00 per square foot per month.",
+     "The median rent of the Harbor units is higher than the median rent of all seven units.",
+     "If the Westside units were removed, the average size of the remaining units would be less than 760 square feet."
+    ]
+   },
+   "answer": [
+    1,
+    0,
+    1
+   ],
+   "trap": "di-misread",
+   "explain": "Within 0.5 mile: U3 $3.60 and U4 $3.20, but U1 is exactly $3.00, not more: No. Harbor median $2,520 vs overall median $2,400: Yes. Remaining sizes total 3,800 over 5 units = exactly 760, not less: No."
+  },
+  {
+   "id": "ta-107",
+   "section": "di",
+   "format": "Table Analysis",
+   "skill": "Table analysis",
+   "difficulty": 3,
+   "kind": "yesno",
+   "table": {
+    "headers": [
+     "Building",
+     "Floors",
+     "Area (thousand sq ft)",
+     "Annual energy use (MWh)",
+     "Year built"
+    ],
+    "rows": [
+     [
+      "Atlas",
+      10,
+      200,
+      3000,
+      1998
+     ],
+     [
+      "Beacon",
+      6,
+      90,
+      1620,
+      2005
+     ],
+     [
+      "Crown",
+      15,
+      300,
+      3900,
+      2012
+     ],
+     [
+      "Delta",
+      4,
+      60,
+      1260,
+      1985
+     ],
+     [
+      "Echo",
+      8,
+      150,
+      2100,
+      2018
+     ]
+    ]
+   },
+   "stem": "For each statement, select Yes if it is true based on the table. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "The newest building has the lowest energy use per square foot.",
+     "The buildings built before 2000 used an average of more than 2,000 MWh.",
+     "Energy use per square foot decreases with each newer building."
+    ]
+   },
+   "answer": [
+    1,
+    0,
+    1
+   ],
+   "trap": "di-misread",
+   "explain": "Per thousand sq ft: Atlas 15, Beacon 18, Crown 13, Delta 21, Echo 14. Echo (2018) is newest but Crown is lowest: No. Atlas and Delta average (3,000 + 1,260) ÷ 2 = 2,130: Yes. By year: 21, 15, 18, 13, 14, which rises twice: No."
+  },
+  {
+   "id": "gi-101",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 2,
+   "kind": "dropdown",
+   "chart": {
+    "type": "bar",
+    "title": "Books sold per month (hundreds)",
+    "labels": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "values": [
+     30,
+     45,
+     40,
+     60,
+     55,
+     75
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "Sales were higher than in the previous month in",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "after": "of the five months from February to June."
+     },
+     {
+      "before": "June's sales were",
+      "options": [
+       "1.5 times",
+       "2 times",
+       "2.5 times",
+       "3 times"
+      ],
+      "after": "January's sales."
+     }
+    ]
+   },
+   "answer": [
+    1,
+    2
+   ],
+   "trap": "di-misread",
+   "explain": "Increases: Feb, Apr and Jun, so 3 months. 75 ÷ 30 = 2.5."
+  },
+  {
+   "id": "gi-102",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 3,
+   "kind": "dropdown",
+   "chart": {
+    "type": "line",
+    "title": "Average monthly temperature (°F)",
+    "labels": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "series": [
+     {
+      "name": "A",
+      "label": "City A",
+      "values": [
+       30,
+       34,
+       45,
+       56,
+       66,
+       75
+      ]
+     },
+     {
+      "name": "B",
+      "label": "City B",
+      "values": [
+       50,
+       52,
+       55,
+       60,
+       64,
+       68
+      ]
+     }
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "City A was warmer than City B in",
+      "options": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "after": "of the six months."
+     },
+     {
+      "before": "City A's largest rise from one month to the next was",
+      "options": [
+       "10",
+       "11",
+       "12",
+       "15"
+      ],
+      "after": "degrees."
+     }
+    ]
+   },
+   "answer": [
+    2,
+    1
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p0:3": "di-misread"
+   },
+   "why": {
+    "p0:3": "April is close (56 vs 60) but City B is still warmer."
+   },
+   "explain": "City A is warmer only in May (66 vs 64) and June (75 vs 68). City A's rises: 4, 11, 11, 10, 9, so the largest is 11."
+  },
+  {
+   "id": "gi-103",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 3,
+   "kind": "dropdown",
+   "chart": {
+    "type": "bar",
+    "title": "Customer support tickets by day",
+    "labels": [
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu",
+     "Fri"
+    ],
+    "values": [
+     120,
+     90,
+     80,
+     85,
+     125
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "Monday and Friday together account for about",
+      "options": [
+       "40%",
+       "50%",
+       "60%",
+       "75%"
+      ],
+      "after": "of the week's tickets."
+     },
+     {
+      "before": "The median number of tickets per day was",
+      "options": [
+       "90",
+       "100",
+       "110",
+       "120"
+      ],
+      "after": "."
+     }
+    ]
+   },
+   "answer": [
+    1,
+    0
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p1:1": "q-ask"
+   },
+   "why": {
+    "p1:1": "100 is the mean, not the median."
+   },
+   "explain": "Total 500; Monday + Friday = 245, about 49%, closest to 50%. Sorted: 80, 85, 90, 120, 125, median 90."
+  },
+  {
+   "id": "gi-104",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 4,
+   "kind": "dropdown",
+   "chart": {
+    "type": "line",
+    "title": "Revenue and cost ($ thousands)",
+    "labels": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "name": "R",
+      "label": "Revenue",
+      "values": [
+       400,
+       450,
+       420,
+       500,
+       560,
+       600
+      ]
+     },
+     {
+      "name": "C",
+      "label": "Cost",
+      "values": [
+       350,
+       380,
+       400,
+       420,
+       450,
+       510
+      ]
+     }
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "Profit (revenue minus cost) was greatest in",
+      "options": [
+       "2021",
+       "2022",
+       "2023",
+       "2024"
+      ],
+      "after": "."
+     },
+     {
+      "before": "From 2019 to 2024, cost grew by about",
+      "options": [
+       "33%",
+       "46%",
+       "60%",
+       "75%"
+      ],
+      "after": "."
+     }
+    ]
+   },
+   "answer": [
+    2,
+    1
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p0:3": "di-misread",
+    "p1:0": "q-pct"
+   },
+   "why": {
+    "p0:3": "2024 has the highest revenue, but cost jumped too, so profit fell to 90.",
+    "p1:0": "33% divides the increase by the 2024 cost (160 ÷ 510 ≈ 31%). Divide by the starting 2019 cost."
+   },
+   "explain": "Profits: 50, 70, 20, 80, 110, 90, highest in 2023. Cost: 510 ÷ 350 ≈ 1.46, about 46% growth."
+  },
+  {
+   "id": "gi-105",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 4,
+   "kind": "dropdown",
+   "chart": {
+    "type": "bar",
+    "title": "Main way to commute (% of 2,500 respondents)",
+    "labels": [
+     "Car",
+     "Bus",
+     "Train",
+     "Bike",
+     "Walk"
+    ],
+    "values": [
+     44,
+     18,
+     16,
+     12,
+     10
+    ]
+   },
+   "stem": "The graph shows how 2,500 survey respondents commute. Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "About",
+      "options": [
+       "340",
+       "850",
+       "1,100",
+       "1,700"
+      ],
+      "after": "respondents commute mainly by bus or train."
+     },
+     {
+      "before": "The ratio of respondents who drive to those who bike or walk is about",
+      "options": [
+       "2 to 1",
+       "5 to 2",
+       "3 to 1",
+       "4 to 1"
+      ],
+      "after": "."
+     }
+    ]
+   },
+   "answer": [
+    1,
+    0
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p0:0": "q-ask"
+   },
+   "why": {
+    "p0:0": "340 forgets that the chart is in percent of 2,500 people."
+   },
+   "explain": "Bus + train = 34% of 2,500 = 850. Car 44% vs bike + walk 22%: 2 to 1."
+  },
+  {
+   "id": "gi-106",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 5,
+   "kind": "dropdown",
+   "chart": {
+    "type": "line",
+    "title": "Active users (thousands) by week",
+    "labels": [
+     "W1",
+     "W2",
+     "W3",
+     "W4",
+     "W5",
+     "W6",
+     "W7",
+     "W8"
+    ],
+    "values": [
+     20,
+     24,
+     30,
+     27,
+     36,
+     45,
+     42,
+     54
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "The greatest percent increase from one week to the next occurred from week",
+      "options": [
+       "4 to 5",
+       "5 to 6",
+       "6 to 7",
+       "7 to 8"
+      ],
+      "after": "."
+     },
+     {
+      "before": "Active users in week 8 were about",
+      "options": [
+       "1.5 times",
+       "2 times",
+       "2.5 times",
+       "3 times"
+      ],
+      "after": "the average of weeks 1 through 4."
+     }
+    ]
+   },
+   "answer": [
+    0,
+    1
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p0:3": "di-misread"
+   },
+   "why": {
+    "p0:3": "Week 7→8 has the biggest jump in users (+12), but from a larger base: 12 ÷ 42 ≈ 29% vs 9 ÷ 27 ≈ 33%."
+   },
+   "explain": "Increases: 1→2 20%, 2→3 25%, 4→5 33%, 5→6 25%, 7→8 29%; the largest is 4→5. Weeks 1–4 average 101 ÷ 4 ≈ 25.3; 54 ÷ 25.3 ≈ 2.1, about 2 times."
+  },
+  {
+   "id": "gi-107",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 3,
+   "kind": "dropdown",
+   "chart": {
+    "type": "bar",
+    "title": "Median home price ($ thousands)",
+    "labels": [
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "values": [
+     250,
+     262,
+     280,
+     320,
+     336,
+     330
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "The price fell from the previous year in",
+      "options": [
+       "2019",
+       "2021",
+       "2022",
+       "2023"
+      ],
+      "after": "."
+     },
+     {
+      "before": "From 2020 to 2021, the price rose by about",
+      "options": [
+       "8%",
+       "12.5%",
+       "14%",
+       "40%"
+      ],
+      "after": "."
+     }
+    ]
+   },
+   "answer": [
+    3,
+    2
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p1:1": "q-pct",
+    "p1:3": "di-misread"
+   },
+   "why": {
+    "p1:1": "40 ÷ 320 = 12.5% uses the new price as the base. Percent change divides by the starting value.",
+    "p1:3": "40 is the increase in thousands of dollars, not a percent."
+   },
+   "explain": "Only 2023 (330 < 336) fell. 2020→2021: 40 ÷ 280 ≈ 14%."
+  },
+  {
+   "id": "gi-108",
+   "section": "di",
+   "format": "Graphics Interpretation",
+   "skill": "Graphics interpretation",
+   "difficulty": 4,
+   "kind": "dropdown",
+   "chart": {
+    "type": "line",
+    "title": "Job openings (hundreds)",
+    "labels": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q6"
+    ],
+    "series": [
+     {
+      "name": "X",
+      "label": "Region X",
+      "values": [
+       52,
+       50,
+       46,
+       44,
+       48,
+       54
+      ]
+     },
+     {
+      "name": "Y",
+      "label": "Region Y",
+      "values": [
+       60,
+       56,
+       50,
+       46,
+       44,
+       42
+      ]
+     }
+    ]
+   },
+   "stem": "Use the drop-down menus to complete each statement based on the graph.",
+   "dropdown": {
+    "blanks": [
+     {
+      "before": "Region X first had more openings than Region Y in",
+      "options": [
+       "Q2",
+       "Q3",
+       "Q4",
+       "Q5"
+      ],
+      "after": "."
+     },
+     {
+      "before": "From Q1 to Q6, Region Y's openings fell by",
+      "options": [
+       "18%",
+       "30%",
+       "43%",
+       "70%"
+      ],
+      "after": "."
+     }
+    ]
+   },
+   "answer": [
+    3,
+    1
+   ],
+   "trap": "di-misread",
+   "traps": {
+    "p1:2": "q-pct",
+    "p1:0": "di-misread",
+    "p0:2": "di-misread"
+   },
+   "why": {
+    "p1:2": "18 ÷ 42 uses the ending value as the base.",
+    "p1:0": "18 is the drop in hundreds of openings, not a percent.",
+    "p0:2": "In Q4, Region X (44) is still below Region Y (46)."
+   },
+   "explain": "Q4: 44 vs 46, still behind; Q5: 48 vs 44, first time ahead. Region Y: (60 − 42) ÷ 60 = 30%."
+  },
+  {
+   "id": "tp-101",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 3,
+   "kind": "twopart",
+   "stem": "A caterer charges a fixed fee plus a price per guest. A party of 40 guests costs $1,300, and a party of 60 guests costs $1,800. Select the fixed fee and the price per guest, in dollars. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Fixed fee",
+     "Price per guest"
+    ],
+    "options": [
+     "25",
+     "30",
+     "300",
+     "500",
+     "1,000"
+    ]
+   },
+   "answer": [
+    2,
+    0
+   ],
+   "trap": "di-pair",
+   "explain": "20 more guests cost $500 more, so each guest is $25. Fee: 1,300 − 40 × 25 = $300."
+  },
+  {
+   "id": "tp-102",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 4,
+   "kind": "twopart",
+   "stem": "x and y are positive integers with x > y, x² − y² = 33 and x + y < 20. Select the value of x and the value of y. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "x",
+     "y"
+    ],
+    "options": [
+     "3",
+     "4",
+     "7",
+     "11",
+     "16",
+     "17"
+    ]
+   },
+   "answer": [
+    2,
+    1
+   ],
+   "trap": "di-pair",
+   "traps": {
+    "p0:5": "q-cases",
+    "p1:4": "q-cases"
+   },
+   "why": {
+    "p0:5": "17 and 16 work for x² − y² = 33 but break x + y < 20."
+   },
+   "explain": "(x − y)(x + y) = 33 = 1 × 33 or 3 × 11. x + y < 20 rules out 33, so x + y = 11 and x − y = 3: x = 7, y = 4."
+  },
+  {
+   "id": "tp-103",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 4,
+   "kind": "twopart",
+   "stem": "Working together, machines A and B finish a job in 4 hours. Alone, machine A takes 6 hours less than machine B. Select the number of hours A takes alone and the number of hours B takes alone. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Machine A",
+     "Machine B"
+    ],
+    "options": [
+     "4",
+     "6",
+     "8",
+     "10",
+     "12"
+    ]
+   },
+   "answer": [
+    1,
+    4
+   ],
+   "trap": "di-pair",
+   "traps": {
+    "p0:2": "q-avg",
+    "p1:2": "q-avg"
+   },
+   "why": {
+    "p0:2": "Two machines finishing in 4 hours doesn't mean each alone takes about 8."
+   },
+   "explain": "1/a + 1/(a + 6) = 1/4 gives a² − 2a − 24 = 0, so a = 6 and B takes 12. Check: 1/6 + 1/12 = 1/4."
+  },
+  {
+   "id": "tp-104",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 3,
+   "kind": "twopart",
+   "stem": "City officials plan to cut downtown traffic by raising fees at city-owned parking meters. Select the statement that would most strengthen the case that the plan will succeed and the statement that would most weaken it. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Strengthens",
+     "Weakens"
+    ],
+    "options": [
+     "Most downtown drivers park in privately owned garages, whose prices the city doesn't control.",
+     "A new express bus line from the suburbs to downtown starts running next month.",
+     "Downtown retailers support the fee increase.",
+     "Parking fees in nearby cities are already higher.",
+     "Money from the higher fees will pay for road repairs outside downtown."
+    ]
+   },
+   "answer": [
+    1,
+    0
+   ],
+   "trap": "cr-scope",
+   "traps": {
+    "p0:2": "cr-scope",
+    "p0:3": "cr-scope",
+    "p1:4": "cr-scope"
+   },
+   "why": {
+    "p0:2": "Retailers' support doesn't show drivers will change behavior.",
+    "p1:4": "Where the money goes doesn't affect whether drivers keep coming downtown."
+   },
+   "explain": "A new bus line gives drivers a way to get downtown without a car, so higher fees can actually move them off the road. If most drivers use private garages, the higher meter fees barely touch them."
+  },
+  {
+   "id": "tp-105",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 4,
+   "kind": "twopart",
+   "stem": "Columnist: Teenagers who eat breakfast every day earn higher grades than those who don't. So schools should serve free breakfast to raise students' grades. Select the assumption the columnist's argument requires and the statement that would most weaken the argument. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Required assumption",
+     "Weakens"
+    ],
+    "options": [
+     "Eating breakfast helps cause better grades, rather than both resulting from something else, like steady family routines.",
+     "Breakfast served at school is healthier than breakfast eaten at home.",
+     "Some teenagers prefer to skip breakfast.",
+     "At schools that started serving free breakfast, more students ate breakfast but grades did not change.",
+     "Grades are the best measure of what students learn."
+    ]
+   },
+   "answer": [
+    0,
+    3
+   ],
+   "trap": "cr-premise",
+   "traps": {
+    "p0:1": "cr-helps-not-needed",
+    "p0:4": "cr-helps-not-needed"
+   },
+   "why": {
+    "p0:1": "Healthier school food might help, but the argument works even if it's no healthier.",
+    "p0:4": "The argument is about grades whether or not they're the best measure."
+   },
+   "explain": "The argument jumps from a link between breakfast and grades to breakfast causing grades, so it needs that causal step. Schools where breakfast rose but grades didn't directly undercut it."
+  },
+  {
+   "id": "tp-106",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 3,
+   "kind": "twopart",
+   "stem": "A stock's price rose 20% on Monday and then fell 25% on Tuesday, closing Tuesday at $36. Select Monday's opening price and Monday's closing price, in dollars. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Monday open",
+     "Monday close"
+    ],
+    "options": [
+     "30",
+     "36",
+     "40",
+     "45",
+     "48"
+    ]
+   },
+   "answer": [
+    2,
+    4
+   ],
+   "trap": "q-pct",
+   "traps": {
+    "p0:3": "q-pct",
+    "p1:3": "q-pct"
+   },
+   "why": {
+    "p0:3": "45 treats the moves as a net 5% drop, but they apply to different bases."
+   },
+   "explain": "Tuesday's close is 75% of Monday's close: 36 ÷ 0.75 = 48. Monday's close is 120% of the open: 48 ÷ 1.2 = 40."
+  },
+  {
+   "id": "tp-107",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 5,
+   "kind": "twopart",
+   "stem": "A positive integer n is less than 15, has exactly 2 different prime factors and has exactly 6 positive divisors. Select the value of n and the sum of all positive divisors of n. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "n",
+     "Sum of divisors of n"
+    ],
+    "options": [
+     "6",
+     "12",
+     "18",
+     "28",
+     "36"
+    ]
+   },
+   "answer": [
+    1,
+    3
+   ],
+   "trap": "q-cases",
+   "traps": {
+    "p0:0": "q-cases",
+    "p0:2": "q-endpoint"
+   },
+   "why": {
+    "p0:0": "6 = 2 × 3 has only 4 divisors.",
+    "p0:2": "18 also has 6 divisors and 2 primes, but it isn't less than 15."
+   },
+   "explain": "6 divisors with 2 primes means n = p²q. Under 15 only 12 = 2² × 3 works. Its divisors 1, 2, 3, 4, 6, 12 add to 28."
+  },
+  {
+   "id": "tp-108",
+   "section": "di",
+   "format": "Two-Part Analysis",
+   "skill": "Two-part analysis",
+   "difficulty": 4,
+   "kind": "twopart",
+   "stem": "At a firm, every senior engineer has worked on the Atlas project. No one who has worked on the Atlas project is eligible for the new mentorship program. Some junior engineers have also worked on the Atlas project. No one is both a senior and a junior engineer. Select the statement that must be true and the statement that could be true but need not be. Make only one selection in each column.",
+   "twopart": {
+    "columns": [
+     "Must be true",
+     "Could be true, need not be"
+    ],
+    "options": [
+     "No senior engineer is eligible for the mentorship program.",
+     "Every junior engineer is eligible for the mentorship program.",
+     "Some junior engineers are eligible for the mentorship program.",
+     "Some senior engineers are eligible for the mentorship program.",
+     "Everyone who has worked on the Atlas project is a senior engineer."
+    ]
+   },
+   "answer": [
+    0,
+    2
+   ],
+   "trap": "cr-could-not-must",
+   "traps": {
+    "p1:1": "cr-could-not-must",
+    "p1:3": "cr-conditional",
+    "p1:4": "cr-conditional"
+   },
+   "why": {
+    "p1:1": "Some juniors worked on Atlas, so they can't be eligible.",
+    "p1:4": "Some juniors worked on Atlas too, so not every Atlas worker is a senior."
+   },
+   "explain": "Seniors all worked on Atlas, and Atlas workers aren't eligible, so no senior is eligible. Juniors who skipped Atlas might be eligible, so 'some juniors are eligible' could be true. Options 2, 4 and 5 are impossible."
+  },
+  {
+   "id": "ms-101",
+   "section": "di",
+   "format": "Multi-Source Reasoning",
+   "skill": "Multi-source reasoning",
+   "difficulty": 4,
+   "kind": "yesno",
+   "sources": [
+    {
+     "tab": "Owner",
+     "text": "From the owner: We bake 900 loaves a day in two identical ovens, each running 9 hours a day. A third identical oven would cost $24,000. I want it to pay for itself within 12 months."
+    },
+    {
+     "tab": "Products",
+     "table": {
+      "headers": [
+       "Product",
+       "Price ($)",
+       "Ingredient cost per unit ($)",
+       "Units sold per day"
+      ],
+      "rows": [
+       [
+        "Loaf",
+        "6.00",
+        "1.50",
+        "900"
+       ],
+       [
+        "Baguette",
+        "4.00",
+        "0.80",
+        "400"
+       ],
+       [
+        "Muffin",
+        "3.00",
+        "0.60",
+        "600"
+       ]
+      ]
+     }
+    },
+    {
+     "tab": "Accountant",
+     "text": "From the accountant: Each oven-hour costs $12 in energy and labor. If we could bake them, we would sell 1,300 loaves a day; demand for the other products wouldn't change. We're open 300 days a year."
+    }
+   ],
+   "stem": "For each statement, select Yes if it can be inferred from the information provided. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "A third oven running 7 hours a day could bake enough extra loaves to meet the full demand of 1,300 loaves a day.",
+     "Each day, loaves earn more above ingredient cost than baguettes and muffins combined.",
+     "Each oven bakes more than 60 loaves per hour."
+    ]
+   },
+   "answer": [
+    1,
+    0,
+    1
+   ],
+   "trap": "q-calc",
+   "explain": "Each oven bakes 900 ÷ 18 = 50 loaves an hour, so 7 hours add 350 loaves: 1,250, short of 1,300: No. Loaves: 900 × $4.50 = $4,050; baguettes $1,280 + muffins $1,440 = $2,720: Yes. 50 per hour is not more than 60: No."
+  },
+  {
+   "id": "ms-102",
+   "section": "di",
+   "format": "Multi-Source Reasoning",
+   "skill": "Multi-source reasoning",
+   "difficulty": 5,
+   "kind": "mc",
+   "sources": [
+    {
+     "tab": "Owner",
+     "text": "From the owner: We bake 900 loaves a day in two identical ovens, each running 9 hours a day. A third identical oven would cost $24,000. I want it to pay for itself within 12 months."
+    },
+    {
+     "tab": "Products",
+     "table": {
+      "headers": [
+       "Product",
+       "Price ($)",
+       "Ingredient cost per unit ($)",
+       "Units sold per day"
+      ],
+      "rows": [
+       [
+        "Loaf",
+        "6.00",
+        "1.50",
+        "900"
+       ],
+       [
+        "Baguette",
+        "4.00",
+        "0.80",
+        "400"
+       ],
+       [
+        "Muffin",
+        "3.00",
+        "0.60",
+        "600"
+       ]
+      ]
+     }
+    },
+    {
+     "tab": "Accountant",
+     "text": "From the accountant: Each oven-hour costs $12 in energy and labor. If we could bake them, we would sell 1,300 loaves a day; demand for the other products wouldn't change. We're open 300 days a year."
+    }
+   ],
+   "stem": "Suppose the third oven runs only as many hours each day as needed to bake the 400 extra loaves that would sell. What is the fewest whole days of operation after which the extra loaves' profit, after ingredient and oven-hour costs, would cover the oven's price?",
+   "choices": [
+    "6",
+    "14",
+    "15",
+    "18",
+    "27"
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "q-calc",
+    "0": "q-ask"
+   },
+   "why": {
+    "1": "14 days ignores the $96 a day in oven-hour costs.",
+    "0": "6 days counts the profit on all 900 loaves, but only the 400 extra loaves come from the new oven."
+   },
+   "explain": "400 loaves take 400 ÷ 50 = 8 oven-hours, costing $96. Profit: 400 × $4.50 − $96 = $1,704 a day. 24,000 ÷ 1,704 ≈ 14.1, so 15 full days."
+  },
+  {
+   "id": "ms-103",
+   "section": "di",
+   "format": "Multi-Source Reasoning",
+   "skill": "Multi-source reasoning",
+   "difficulty": 3,
+   "kind": "yesno",
+   "sources": [
+    {
+     "tab": "Owner",
+     "text": "From the owner: We bake 900 loaves a day in two identical ovens, each running 9 hours a day. A third identical oven would cost $24,000. I want it to pay for itself within 12 months."
+    },
+    {
+     "tab": "Products",
+     "table": {
+      "headers": [
+       "Product",
+       "Price ($)",
+       "Ingredient cost per unit ($)",
+       "Units sold per day"
+      ],
+      "rows": [
+       [
+        "Loaf",
+        "6.00",
+        "1.50",
+        "900"
+       ],
+       [
+        "Baguette",
+        "4.00",
+        "0.80",
+        "400"
+       ],
+       [
+        "Muffin",
+        "3.00",
+        "0.60",
+        "600"
+       ]
+      ]
+     }
+    },
+    {
+     "tab": "Accountant",
+     "text": "From the accountant: Each oven-hour costs $12 in energy and labor. If we could bake them, we would sell 1,300 loaves a day; demand for the other products wouldn't change. We're open 300 days a year."
+    }
+   ],
+   "stem": "For each statement, select Yes if it can be inferred from the information provided. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "The bakery currently spends more than $200 a day on oven-hours.",
+     "The owner's 12-month goal could be met even if the third oven baked only 15 extra loaves a day.",
+     "Of the three products, baguettes have the highest ingredient cost as a share of price."
+    ]
+   },
+   "answer": [
+    0,
+    1,
+    1
+   ],
+   "trap": "q-calc",
+   "explain": "18 oven-hours × $12 = $216: Yes. 15 loaves earn 15 × $4.50 − 0.3 hours × $12 = $63.90 a day, $19,170 over 300 days, short of $24,000: No. Shares: loaf 25%, baguette 20%, muffin 20%: No."
+  },
+  {
+   "id": "ms-104",
+   "section": "di",
+   "format": "Multi-Source Reasoning",
+   "skill": "Multi-source reasoning",
+   "difficulty": 5,
+   "kind": "mc",
+   "sources": [
+    {
+     "tab": "Planner",
+     "text": "From the event planner: We expect 180 to 220 attendees. The venue must seat everyone in one room for the keynote and have at least 4 breakout rooms. Our venue budget for the two-day event is $36,000."
+    },
+    {
+     "tab": "Venues",
+     "table": {
+      "headers": [
+       "Venue",
+       "Keynote seats",
+       "Breakout rooms",
+       "Daily rate ($)",
+       "Catering per person per day ($)"
+      ],
+      "rows": [
+       [
+        "Harbor Hall",
+        "250",
+        "3",
+        "9,000",
+        "40"
+       ],
+       [
+        "Lakeside Center",
+        "200",
+        "6",
+        "7,500",
+        "45"
+       ],
+       [
+        "Grand Union",
+        "300",
+        "5",
+        "11,000",
+        "30"
+       ],
+       [
+        "Pine Lodge",
+        "240",
+        "4",
+        "6,000",
+        "60"
+       ]
+      ]
+     }
+    },
+    {
+     "tab": "Finance",
+     "text": "From finance: The venue budget must cover the daily rate and catering for both days. Plan seating and catering for the high end of the attendance estimate."
+    }
+   ],
+   "stem": "Which venue meets all of the planner's and finance's requirements?",
+   "choices": [
+    "Harbor Hall",
+    "Lakeside Center",
+    "Grand Union",
+    "Pine Lodge",
+    "None of the four venues"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "di-misread",
+    "1": "di-misread",
+    "3": "q-calc"
+   },
+   "why": {
+    "0": "Harbor Hall has only 3 breakout rooms.",
+    "1": "Lakeside seats 200, but finance says to plan for 220.",
+    "3": "Pine Lodge's catering makes it 2 × 6,000 + 2 × 220 × 60 = $38,400, over budget."
+   },
+   "explain": "For 220 people over two days: Harbor $35,600 (only 3 breakout rooms), Lakeside $34,800 (seats 200), Grand Union $35,200 (fits everything), Pine Lodge $38,400 (over budget)."
+  },
+  {
+   "id": "ms-105",
+   "section": "di",
+   "format": "Multi-Source Reasoning",
+   "skill": "Multi-source reasoning",
+   "difficulty": 4,
+   "kind": "yesno",
+   "sources": [
+    {
+     "tab": "Planner",
+     "text": "From the event planner: We expect 180 to 220 attendees. The venue must seat everyone in one room for the keynote and have at least 4 breakout rooms. Our venue budget for the two-day event is $36,000."
+    },
+    {
+     "tab": "Venues",
+     "table": {
+      "headers": [
+       "Venue",
+       "Keynote seats",
+       "Breakout rooms",
+       "Daily rate ($)",
+       "Catering per person per day ($)"
+      ],
+      "rows": [
+       [
+        "Harbor Hall",
+        "250",
+        "3",
+        "9,000",
+        "40"
+       ],
+       [
+        "Lakeside Center",
+        "200",
+        "6",
+        "7,500",
+        "45"
+       ],
+       [
+        "Grand Union",
+        "300",
+        "5",
+        "11,000",
+        "30"
+       ],
+       [
+        "Pine Lodge",
+        "240",
+        "4",
+        "6,000",
+        "60"
+       ]
+      ]
+     }
+    },
+    {
+     "tab": "Finance",
+     "text": "From finance: The venue budget must cover the daily rate and catering for both days. Plan seating and catering for the high end of the attendance estimate."
+    }
+   ],
+   "stem": "For each statement, select Yes if it can be inferred from the information provided. Otherwise, select No.",
+   "yesno": {
+    "labels": [
+     "Yes",
+     "No"
+    ],
+    "statements": [
+     "If finance told the planner to plan for 180 attendees instead of 220, Lakeside Center would meet every requirement.",
+     "For 220 attendees, Pine Lodge's two-day cost is more than $2,000 over budget.",
+     "For 220 attendees, catering makes up more of Harbor Hall's two-day cost than the daily rate does."
+    ]
+   },
+   "answer": [
+    0,
+    0,
+    1
+   ],
+   "trap": "q-calc",
+   "explain": "Lakeside for 180: seats 200, 6 rooms, $15,000 + $16,200 = $31,200: Yes. Pine Lodge: $38,400, which is $2,400 over: Yes. Harbor: catering $17,600 vs rate $18,000: No."
+  }
+ ]
+}

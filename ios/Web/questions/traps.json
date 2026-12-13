@@ -30,5 +30,6 @@
   "rc-extreme": { "section": "verbal", "name": "Goes further than the passage", "desc": "The passage hedges ('seems', 'caution') but the choice states it as proven or universal.", "beat": "Match the passage's level of certainty." },
   "rc-distortion": { "section": "verbal", "name": "Distorts the passage", "desc": "Uses words from the passage but connects them in a way the author never did.", "beat": "Find the exact sentence the answer relies on and compare meaning, not words." },
   "rc-narrow": { "section": "verbal", "name": "Too narrow for main idea", "desc": "The choice is a detail from one part of the passage, not what the whole passage does.", "beat": "The main idea has to cover the start and the end of the passage." },
-  "rc-outside": { "section": "verbal", "name": "Outside information", "desc": "Plausible in real life, but the passage never says it.", "beat": "If you can't point to the line that supports it, it's out." }
+  "rc-outside": { "section": "verbal", "name": "Outside information", "desc": "Plausible in real life, but the passage never says it.", "beat": "If you can't point to the line that supports it, it's out." },
+  "ds-need-more": { "section": "di", "name": "Thought you needed more", "desc": "You picked C or E when less was enough. Ratios, percents and rates can often be answered without the actual amounts.", "beat": "Write down exactly what the question needs, often a ratio or a change, not the raw numbers, before judging each statement." }
 }

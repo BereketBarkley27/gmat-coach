@@ -1,0 +1,1236 @@
+{
+ "name": "Quant pack 2",
+ "questions": [
+  {
+   "id": "ps-101",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Ratios",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "The ratio of boys to girls in a class of 40 students is 3 to 5. How many more girls than boys are in the class?",
+   "choices": [
+    "5",
+    "8",
+    "10",
+    "15",
+    "25"
+   ],
+   "answer": 2,
+   "traps": {
+    "3": "q-ask",
+    "4": "q-ask"
+   },
+   "why": {
+    "3": "15 is the number of boys, not the difference.",
+    "4": "25 is the number of girls, not the difference."
+   },
+   "explain": "Each ratio part is 40 ÷ 8 = 5 students: 15 boys and 25 girls, a difference of 10."
+  },
+  {
+   "id": "ps-102",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Ratios",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A jar holds red and blue marbles in the ratio 2 to 3. After 10 red marbles are added, the ratio of red to blue becomes 4 to 5. How many blue marbles are in the jar?",
+   "choices": [
+    "25",
+    "50",
+    "60",
+    "75",
+    "100"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "q-ask",
+    "1": "q-ask"
+   },
+   "why": {
+    "0": "25 is the size of one ratio part, not the number of blue marbles.",
+    "1": "50 is the original number of red marbles."
+   },
+   "explain": "Let red = 2k and blue = 3k. (2k + 10)/3k = 4/5 gives 10k + 50 = 12k, so k = 25 and blue = 75."
+  },
+  {
+   "id": "ps-103",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Mixtures",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A 20-liter solution is 30% acid. How many liters of water must be added so that the solution is 20% acid?",
+   "choices": [
+    "5",
+    "8",
+    "10",
+    "12",
+    "15"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-pct"
+   },
+   "why": {
+    "0": "Adding 5 liters makes 6 ÷ 25 = 24% acid. The acid amount stays 6 liters; only the total grows."
+   },
+   "explain": "The acid stays at 0.3 × 20 = 6 liters. 6 ÷ (20 + w) = 0.2 gives 20 + w = 30, so w = 10."
+  },
+  {
+   "id": "ps-104",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Mixtures",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "How many liters of a 60% alcohol solution must be mixed with 10 liters of a 20% alcohol solution to produce a 30% alcohol solution?",
+   "choices": [
+    "2",
+    "10/3",
+    "5",
+    "20/3",
+    "10"
+   ],
+   "answer": 1,
+   "traps": {
+    "4": "q-avg"
+   },
+   "why": {
+    "4": "Equal amounts would give 40%, the simple average. You need much less of the strong solution to land at 30%."
+   },
+   "explain": "0.6x + 0.2(10) = 0.3(x + 10) gives 0.3x = 1, so x = 10/3 liters."
+  },
+  {
+   "id": "ps-105",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Interest",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "Dana invests $5,000 at 4% annual interest, compounded annually. How much interest has the account earned after 2 years?",
+   "choices": [
+    "$400",
+    "$404",
+    "$408",
+    "$416",
+    "$5,408"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-pct",
+    "4": "q-ask"
+   },
+   "why": {
+    "0": "$400 is simple interest. In year 2 the 4% is earned on $5,200, not $5,000.",
+    "4": "$5,408 is the account balance, not the interest earned."
+   },
+   "explain": "5,000 × 1.04² = 5,408, so the interest is $408."
+  },
+  {
+   "id": "ps-106",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Profit and loss",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "A store buys a lamp for $80, marks it up 25% over cost, and then sells it at 10% off the marked price. What is the store's profit on the lamp?",
+   "choices": [
+    "$8",
+    "$10",
+    "$12",
+    "$15",
+    "$20"
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "q-pct",
+    "4": "q-ask"
+   },
+   "why": {
+    "2": "Subtracting 25% − 10% = 15% of cost ignores that the 10% comes off the larger marked price.",
+    "4": "$20 is the markup before the discount."
+   },
+   "explain": "Marked price: 80 × 1.25 = $100. Sale price: 100 × 0.9 = $90. Profit: 90 − 80 = $10."
+  },
+  {
+   "id": "ps-107",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Percents",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "A town's population rose 25% in one year and fell 20% the next year. Over the two years, the population",
+   "choices": [
+    "decreased by 5%",
+    "decreased by 1%",
+    "did not change",
+    "increased by 1%",
+    "increased by 5%"
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "q-pct"
+   },
+   "why": {
+    "4": "Percent changes don't add. The 20% drop is taken from the larger population."
+   },
+   "explain": "1.25 × 0.80 = 1.00, so the population ended where it started."
+  },
+  {
+   "id": "ps-108",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Percents",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "If x is 40% of y, and y is 25% greater than z, then x is what percent of z?",
+   "choices": [
+    "15%",
+    "32%",
+    "50%",
+    "65%",
+    "160%"
+   ],
+   "answer": 2,
+   "traps": {
+    "3": "q-pct",
+    "0": "q-pct"
+   },
+   "why": {
+    "3": "Percents chained this way multiply; they don't add.",
+    "0": "Subtracting the percents doesn't describe either relationship."
+   },
+   "explain": "x = 0.4y and y = 1.25z, so x = 0.4 × 1.25z = 0.5z, which is 50% of z."
+  },
+  {
+   "id": "ps-109",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Percents",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "A stock's price fell by p percent and then rose by p percent, ending 4% below its original price. What is the value of p?",
+   "choices": [
+    "2",
+    "4",
+    "10",
+    "20",
+    "40"
+   ],
+   "answer": 3,
+   "traps": {
+    "1": "q-pct",
+    "0": "q-pct"
+   },
+   "why": {
+    "1": "A p% drop then a p% rise doesn't lose p%. It loses (p²/100)%.",
+    "0": "Halving the 4% treats the two changes as if they added."
+   },
+   "explain": "(1 − p/100)(1 + p/100) = 1 − (p/100)² = 0.96, so (p/100)² = 0.04 and p = 20."
+  },
+  {
+   "id": "ps-110",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Weighted averages",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "Class A has 20 students with an average score of 70. Class B has 30 students with an average score of 80. What is the average score of all 50 students?",
+   "choices": [
+    "72",
+    "73",
+    "74",
+    "75",
+    "76"
+   ],
+   "answer": 4,
+   "traps": {
+    "3": "q-avg"
+   },
+   "why": {
+    "3": "75 averages the two averages, but class B has more students, so it pulls the result toward 80."
+   },
+   "explain": "Total points: 20 × 70 + 30 × 80 = 3,800. 3,800 ÷ 50 = 76."
+  },
+  {
+   "id": "ps-111",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Statistics",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "The average of 5 numbers is 12. After one of the numbers is removed, the average of the remaining 4 numbers is 10. What number was removed?",
+   "choices": [
+    "2",
+    "10",
+    "12",
+    "18",
+    "20"
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "q-avg",
+    "2": "q-avg"
+   },
+   "why": {
+    "0": "2 is the change in the average, not the removed number.",
+    "2": "Removing a number equal to the average would leave the average at 12."
+   },
+   "explain": "Sum before: 5 × 12 = 60. Sum after: 4 × 10 = 40. The removed number is 60 − 40 = 20."
+  },
+  {
+   "id": "ps-112",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Statistics",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "The list 3, 7, 7, 9, x has a mean equal to its median. If x is an integer, what is x?",
+   "choices": [
+    "−1",
+    "4",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": 3,
+   "traps": {
+    "2": "q-cases"
+   },
+   "why": {
+    "2": "With x = 7 the mean is 33 ÷ 5 = 6.6, not the median 7."
+   },
+   "explain": "Wherever x falls, the middle value of the five is 7, so the median is 7. The mean is (26 + x) ÷ 5 = 7, so x = 9."
+  },
+  {
+   "id": "ps-113",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Statistics",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "Each set below has a mean of 10. Which set has the greatest standard deviation?",
+   "choices": [
+    "{10, 10, 10, 10}",
+    "{8, 9, 11, 12}",
+    "{7, 10, 10, 13}",
+    "{5, 10, 10, 15}",
+    "{6, 8, 12, 14}"
+   ],
+   "answer": 3,
+   "traps": {
+    "4": "q-calc"
+   },
+   "why": {
+    "4": "{6, 8, 12, 14} looks wider in the middle, but its squared distances (16 + 4 + 4 + 16 = 40) are smaller than {5, 10, 10, 15}'s (25 + 0 + 0 + 25 = 50)."
+   },
+   "explain": "Compare the sums of squared distances from 10: 0, 10, 18, 50 and 40. The largest, 50, belongs to {5, 10, 10, 15}."
+  },
+  {
+   "id": "ps-114",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Statistics",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "What is the median of the numbers 12, 5, 9, 20, 7 and 15?",
+   "choices": [
+    "9",
+    "10.5",
+    "11 1/3",
+    "12",
+    "14.5"
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "q-ask",
+    "4": "q-calc"
+   },
+   "why": {
+    "2": "11⅓ is the mean, not the median.",
+    "4": "14.5 averages the middle two numbers as listed. Sort the list first."
+   },
+   "explain": "Sorted: 5, 7, 9, 12, 15, 20. With six numbers, the median is the average of 9 and 12, which is 10.5."
+  },
+  {
+   "id": "ps-115",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Rates",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "A driver travels 150 miles to a city at 50 miles per hour and returns along the same road at 75 miles per hour. What is the average speed for the round trip, in miles per hour?",
+   "choices": [
+    "55",
+    "60",
+    "62.5",
+    "65",
+    "70"
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "q-avg"
+   },
+   "why": {
+    "2": "62.5 averages the two speeds, but the driver spends longer at the slower speed."
+   },
+   "explain": "Time: 150 ÷ 50 = 3 hours out and 150 ÷ 75 = 2 hours back. Average speed = 300 miles ÷ 5 hours = 60 mph."
+  },
+  {
+   "id": "ps-116",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Rates",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "Two trains start 300 miles apart and travel toward each other on parallel tracks, one at 70 miles per hour and the other at 80 miles per hour. How far from its starting point is the slower train when they meet?",
+   "choices": [
+    "140 miles",
+    "150 miles",
+    "160 miles",
+    "180 miles",
+    "210 miles"
+   ],
+   "answer": 0,
+   "traps": {
+    "2": "q-ask",
+    "1": "q-calc"
+   },
+   "why": {
+    "2": "160 miles is how far the faster train goes.",
+    "1": "They meet halfway only if their speeds are equal."
+   },
+   "explain": "Closing speed is 150 mph, so they meet after 300 ÷ 150 = 2 hours. The slower train has gone 70 × 2 = 140 miles."
+  },
+  {
+   "id": "ps-117",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Rates",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A jogger running at 6 miles per hour leaves a trailhead. Thirty minutes later, a cyclist leaves the same trailhead on the same route at 15 miles per hour. How many minutes after the cyclist starts does she catch up to the jogger?",
+   "choices": [
+    "12 min",
+    "20 min",
+    "30 min",
+    "50 min",
+    "60 min"
+   ],
+   "answer": 1,
+   "traps": {
+    "3": "q-ask",
+    "0": "q-calc"
+   },
+   "why": {
+    "3": "50 minutes is measured from when the jogger started.",
+    "0": "12 minutes divides the 3-mile head start by the cyclist's full speed. She only gains 9 mph on the jogger."
+   },
+   "explain": "The jogger's head start is 6 × 0.5 = 3 miles. The cyclist gains 15 − 6 = 9 mph, so she needs 3 ÷ 9 = 1/3 hour = 20 minutes."
+  },
+  {
+   "id": "ps-118",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Work rates",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "Pipe A can fill a tank in 6 hours and pipe B can fill it in 3 hours. Working together, how many hours do the pipes take to fill the empty tank?",
+   "choices": [
+    "2",
+    "2.5",
+    "3",
+    "4.5",
+    "9"
+   ],
+   "answer": 0,
+   "traps": {
+    "3": "q-avg"
+   },
+   "why": {
+    "3": "4.5 averages the times. Two pipes together must be faster than the faster pipe alone."
+   },
+   "explain": "Rates add: 1/6 + 1/3 = 1/2 tank per hour, so the tank fills in 2 hours."
+  },
+  {
+   "id": "ps-119",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Work rates",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "A faucet can fill a tub in 4 hours. An open drain can empty the full tub in 6 hours. If the faucet and drain are both open, how many hours does it take to fill the empty tub?",
+   "choices": [
+    "2.4",
+    "5",
+    "10",
+    "12",
+    "24"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "q-calc"
+   },
+   "why": {
+    "0": "2.4 hours treats the drain as a second faucet. Its rate must be subtracted."
+   },
+   "explain": "Net rate: 1/4 − 1/6 = 1/12 tub per hour, so filling takes 12 hours."
+  },
+  {
+   "id": "ps-120",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Work rates",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "Running at the same constant rate, 8 printers print 1,200 pages in 5 minutes. At this rate, how many pages would 6 printers print in 12 minutes?",
+   "choices": [
+    "1,440",
+    "1,800",
+    "2,160",
+    "2,400",
+    "2,880"
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "q-calc"
+   },
+   "why": {
+    "4": "2,880 keeps 8 printers. Scale both the number of printers and the time."
+   },
+   "explain": "One printer prints 1,200 ÷ (8 × 5) = 30 pages per minute. 6 printers × 12 minutes × 30 = 2,160."
+  },
+  {
+   "id": "ps-121",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Linear equations",
+   "difficulty": 1,
+   "kind": "mc",
+   "stem": "If 3x − 7 = 2x + 5, what is the value of x?",
+   "choices": [
+    "−12",
+    "−2",
+    "2",
+    "5",
+    "12"
+   ],
+   "answer": 4,
+   "traps": {
+    "1": "q-calc"
+   },
+   "why": {
+    "1": "Moving −7 to the other side makes it +7: x = 5 + 7."
+   },
+   "explain": "Subtract 2x from both sides: x − 7 = 5, so x = 12."
+  },
+  {
+   "id": "ps-122",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Linear equations",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A theater sold 50 tickets for a total of $480. Adult tickets cost $12 and child tickets cost $7. How many adult tickets were sold?",
+   "choices": [
+    "20",
+    "24",
+    "26",
+    "28",
+    "30"
+   ],
+   "answer": 2,
+   "traps": {
+    "1": "q-ask"
+   },
+   "why": {
+    "1": "24 is the number of child tickets."
+   },
+   "explain": "12a + 7(50 − a) = 480 gives 350 + 5a = 480, so a = 26."
+  },
+  {
+   "id": "ps-123",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Linear equations",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "If 2x + 3y = 17 and 3x + 2y = 18, what is the value of x + y?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "7",
+    "35"
+   ],
+   "answer": 3,
+   "traps": {
+    "1": "q-ask",
+    "4": "q-ask"
+   },
+   "why": {
+    "1": "4 is x alone.",
+    "4": "Adding the equations gives 5x + 5y = 35. Divide by 5."
+   },
+   "explain": "Add the equations: 5x + 5y = 35, so x + y = 7. (x = 4, y = 3.)"
+  },
+  {
+   "id": "ps-124",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Quadratics",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "What is the sum of all values of x that satisfy x² − 5x + 6 = 0?",
+   "choices": [
+    "5",
+    "6",
+    "7",
+    "10",
+    "13"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "q-ask"
+   },
+   "why": {
+    "1": "6 is the product of the roots."
+   },
+   "explain": "x² − 5x + 6 = (x − 2)(x − 3), so x = 2 or 3. The sum is 5."
+  },
+  {
+   "id": "ps-125",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Quadratics",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "If (x − 3)² = 49 and x < 0, what is the value of x²?",
+   "choices": [
+    "4",
+    "9",
+    "16",
+    "49",
+    "100"
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "q-cases",
+    "3": "q-ask"
+   },
+   "why": {
+    "4": "x = 10 also solves the equation, but the question says x < 0.",
+    "3": "49 is (x − 3)², not x²."
+   },
+   "explain": "x − 3 = 7 or −7, so x = 10 or −4. Since x < 0, x = −4 and x² = 16."
+  },
+  {
+   "id": "ps-126",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Quadratics",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+   "choices": [
+    "10",
+    "23",
+    "24",
+    "25",
+    "27"
+   ],
+   "answer": 1,
+   "traps": {
+    "3": "q-exp"
+   },
+   "why": {
+    "3": "(x + 1/x)² isn't x² + 1/x². It also has the middle term 2 · x · (1/x) = 2."
+   },
+   "explain": "Square both sides: x² + 2 + 1/x² = 25, so x² + 1/x² = 23."
+  },
+  {
+   "id": "ps-127",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Functions",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "If f(x) = 2x² − 3x, what is f(−2)?",
+   "choices": [
+    "−14",
+    "−2",
+    "2",
+    "10",
+    "14"
+   ],
+   "answer": 4,
+   "traps": {
+    "2": "q-neg",
+    "0": "q-neg"
+   },
+   "why": {
+    "2": "−3 × (−2) is +6, not −6.",
+    "0": "(−2)² is +4, so 2x² is +8."
+   },
+   "explain": "f(−2) = 2(4) − 3(−2) = 8 + 6 = 14."
+  },
+  {
+   "id": "ps-128",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Functions",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "If f(x) = 3x + k for some constant k, and f(f(1)) = 29, what is the value of k?",
+   "choices": [
+    "4",
+    "5",
+    "20/3",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "q-calc"
+   },
+   "why": {
+    "2": "That forgets to add k the second time: f(f(1)) = 3(3 + k) + k."
+   },
+   "explain": "f(1) = 3 + k. f(3 + k) = 3(3 + k) + k = 9 + 4k = 29, so k = 5."
+  },
+  {
+   "id": "ps-129",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Sequences",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "In an arithmetic sequence, the 3rd term is 14 and the 8th term is 39. What is the 20th term?",
+   "choices": [
+    "94",
+    "99",
+    "100",
+    "104",
+    "109"
+   ],
+   "answer": 1,
+   "traps": {
+    "3": "q-fence"
+   },
+   "why": {
+    "3": "The 20th term is 19 steps after the first, not 20."
+   },
+   "explain": "Five steps add 25, so the common difference is 5. The first term is 14 − 10 = 4, and the 20th is 4 + 19 × 5 = 99."
+  },
+  {
+   "id": "ps-130",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Sequences",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A sequence starts with a₁ = 1 and a₂ = 3, and each term after that is aₙ = aₙ₋₁ + 2aₙ₋₂. What is a₆?",
+   "choices": [
+    "21",
+    "33",
+    "43",
+    "45",
+    "85"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-fence"
+   },
+   "why": {
+    "0": "21 is a₅. One more step: 21 + 2 × 11 = 43."
+   },
+   "explain": "a₃ = 3 + 2 = 5, a₄ = 5 + 6 = 11, a₅ = 11 + 10 = 21, a₆ = 21 + 22 = 43."
+  },
+  {
+   "id": "ps-131",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Sequences",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "What is the sum of all even integers from 20 to 60, inclusive?",
+   "choices": [
+    "780",
+    "800",
+    "820",
+    "830",
+    "840"
+   ],
+   "answer": 4,
+   "traps": {
+    "1": "q-fence"
+   },
+   "why": {
+    "1": "There are 21 even numbers from 20 to 60, not 20: (60 − 20) ÷ 2 + 1."
+   },
+   "explain": "Count: (60 − 20) ÷ 2 + 1 = 21 terms. Average: (20 + 60) ÷ 2 = 40. Sum: 21 × 40 = 840."
+  },
+  {
+   "id": "ps-132",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Counting",
+   "difficulty": 1,
+   "kind": "mc",
+   "stem": "A menu offers 4 appetizers, 5 main courses and 3 desserts. How many different meals consisting of one appetizer, one main course and one dessert are possible?",
+   "choices": [
+    "12",
+    "20",
+    "35",
+    "60",
+    "120"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "q-calc"
+   },
+   "why": {
+    "0": "Adding the options counts single dishes. Independent choices multiply."
+   },
+   "explain": "4 × 5 × 3 = 60."
+  },
+  {
+   "id": "ps-133",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Counting",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "In how many ways can 6 people sit in a row of 6 chairs if two of them, Ann and Bo, must sit next to each other?",
+   "choices": [
+    "120",
+    "240",
+    "360",
+    "480",
+    "720"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "q-cases",
+    "4": "q-cases"
+   },
+   "why": {
+    "0": "Treating Ann and Bo as one block gives 5! = 120, but they can sit in either order.",
+    "4": "720 ignores the restriction."
+   },
+   "explain": "Glue Ann and Bo into one block: 5! = 120 arrangements, times 2 for their order = 240."
+  },
+  {
+   "id": "ps-134",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Counting",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "A committee of 3 is chosen from 5 men and 4 women. How many different committees include at least one woman?",
+   "choices": [
+    "40",
+    "60",
+    "64",
+    "74",
+    "84"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "q-cases",
+    "4": "q-ask"
+   },
+   "why": {
+    "0": "40 counts committees with exactly one woman. Two or three women also count.",
+    "4": "84 is every possible committee, including the 10 with no women."
+   },
+   "explain": "All committees: C(9,3) = 84. All-men committees: C(5,3) = 10. 84 − 10 = 74."
+  },
+  {
+   "id": "ps-135",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Counting",
+   "difficulty": 5,
+   "kind": "mc",
+   "stem": "How many positive integers less than 1,000 have digits that add up to 5?",
+   "choices": [
+    "15",
+    "18",
+    "21",
+    "24",
+    "35"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "q-cases"
+   },
+   "why": {
+    "0": "15 counts only three-digit numbers. One- and two-digit numbers like 5, 14 and 50 count too."
+   },
+   "explain": "Write every number as three digits with leading zeros (5 = 005). Then you need nonnegative digits a + b + c = 5: C(7,2) = 21 ways, and none of them is 000."
+  },
+  {
+   "id": "ps-136",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Probability",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "Two fair six-sided dice are rolled. What is the probability that the sum is 8?",
+   "choices": [
+    "1/12",
+    "5/36",
+    "1/6",
+    "7/36",
+    "2/9"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "q-cases"
+   },
+   "why": {
+    "0": "1/12 counts 2+6, 3+5 and 4+4 once each. 6+2 and 5+3 are different outcomes."
+   },
+   "explain": "Outcomes summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2), which is 5 of 36."
+  },
+  {
+   "id": "ps-137",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Probability",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A bag holds 4 red and 6 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are red?",
+   "choices": [
+    "2/15",
+    "4/25",
+    "1/5",
+    "6/25",
+    "2/5"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "q-replace"
+   },
+   "why": {
+    "1": "4/25 = (4/10)² assumes the first marble goes back in."
+   },
+   "explain": "4/10 × 3/9 = 12/90 = 2/15."
+  },
+  {
+   "id": "ps-138",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Probability",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "A fair coin is flipped 4 times. What is the probability of getting at least one head?",
+   "choices": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "7/8",
+    "15/16"
+   ],
+   "answer": 4,
+   "traps": {
+    "3": "q-cases"
+   },
+   "why": {
+    "3": "7/8 is the answer for 3 flips."
+   },
+   "explain": "The only way to miss is four tails: (1/2)⁴ = 1/16. So 1 − 1/16 = 15/16."
+  },
+  {
+   "id": "ps-139",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Probability",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "An integer is chosen at random from 1 to 100, inclusive. What is the probability that it is divisible by 4 or by 6?",
+   "choices": [
+    "8/25",
+    "33/100",
+    "1/3",
+    "41/100",
+    "49/100"
+   ],
+   "answer": 1,
+   "traps": {
+    "3": "q-overlap"
+   },
+   "why": {
+    "3": "41 counts multiples of 12 twice. They're multiples of both 4 and 6."
+   },
+   "explain": "Multiples of 4: 25. Multiples of 6: 16. Multiples of 12 (both): 8. 25 + 16 − 8 = 33, so 33/100."
+  },
+  {
+   "id": "ps-140",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Number properties",
+   "difficulty": 2,
+   "kind": "mc",
+   "stem": "What is the sum of all prime numbers between 20 and 40?",
+   "choices": [
+    "97",
+    "120",
+    "139",
+    "159",
+    "180"
+   ],
+   "answer": 1,
+   "traps": {
+    "2": "q-endpoint",
+    "3": "q-calc"
+   },
+   "why": {
+    "2": "139 adds 19, which isn't between 20 and 40.",
+    "3": "159 adds 39, which is 3 × 13."
+   },
+   "explain": "The primes are 23, 29, 31 and 37. Their sum is 120."
+  },
+  {
+   "id": "ps-141",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Divisibility",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "How many positive divisors does 72 have?",
+   "choices": [
+    "6",
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "q-exp"
+   },
+   "why": {
+    "0": "Multiply (exponent + 1) for each prime: (3 + 1)(2 + 1), not 3 × 2."
+   },
+   "explain": "72 = 2³ × 3², so it has (3 + 1)(2 + 1) = 12 divisors."
+  },
+  {
+   "id": "ps-142",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Divisibility",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "What is the smallest positive integer that is divisible by 6, 8 and 15?",
+   "choices": [
+    "30",
+    "60",
+    "120",
+    "240",
+    "720"
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "q-calc",
+    "1": "q-calc"
+   },
+   "why": {
+    "4": "720 is the product, a common multiple but not the least one.",
+    "1": "60 isn't divisible by 8."
+   },
+   "explain": "6 = 2·3, 8 = 2³, 15 = 3·5. Take the highest power of each prime: 2³ × 3 × 5 = 120."
+  },
+  {
+   "id": "ps-143",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Remainders",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "When the positive integer n is divided by 7, the remainder is 4. What is the remainder when 3n is divided by 7?",
+   "choices": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 4,
+   "traps": {
+    "3": "q-calc"
+   },
+   "why": {
+    "3": "Tripling n triples the remainder too: 3 × 4 = 12, and 12 leaves 5 when divided by 7."
+   },
+   "explain": "Try n = 4: 3n = 12 = 7 + 5. Remainder 5."
+  },
+  {
+   "id": "ps-144",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Remainders",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "What is the remainder when 3⁴⁷ is divided by 10?",
+   "choices": [
+    "0",
+    "1",
+    "3",
+    "7",
+    "9"
+   ],
+   "answer": 3,
+   "traps": {
+    "4": "q-fence"
+   },
+   "why": {
+    "4": "47 = 4 × 11 + 3, so use the 3rd number in the cycle 3, 9, 7, 1, not the 2nd."
+   },
+   "explain": "Units digits of powers of 3 repeat 3, 9, 7, 1. 47 leaves remainder 3 when divided by 4, so the units digit is 7."
+  },
+  {
+   "id": "ps-145",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Exponents",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "If 2^(x + 3) = 32^(x − 1), what is the value of x?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "32 = 2⁵, so 32^(x − 1) = 2^(5x − 5). Set the exponents equal: x + 3 = 5x − 5, so x = 2.",
+   "trap": "q-exp"
+  },
+  {
+   "id": "ps-146",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Exponents",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "What is the value of (4⁵ + 4⁵ + 4⁵ + 4⁵) ÷ 2⁸?",
+   "choices": [
+    "4",
+    "8",
+    "16",
+    "64",
+    "256"
+   ],
+   "answer": 2,
+   "traps": {
+    "4": "q-exp",
+    "0": "q-exp"
+   },
+   "why": {
+    "4": "Four copies of 4⁵ make 4⁶, not 4²⁰ or 16⁵.",
+    "0": "4⁶ = 2¹², and 2¹² ÷ 2⁸ = 2⁴."
+   },
+   "explain": "4 × 4⁵ = 4⁶ = 2¹². Dividing by 2⁸ leaves 2⁴ = 16."
+  },
+  {
+   "id": "ps-147",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Roots",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "√50 + √18 =",
+   "choices": [
+    "√68",
+    "8√2",
+    "9√2",
+    "15√2",
+    "34"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "q-exp"
+   },
+   "why": {
+    "0": "Square roots don't add: √a + √b isn't √(a + b)."
+   },
+   "explain": "√50 = 5√2 and √18 = 3√2, so the sum is 8√2."
+  },
+  {
+   "id": "ps-148",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Inequalities",
+   "difficulty": 4,
+   "kind": "mc",
+   "stem": "If −3 < x < 5 and −2 < y < 4, which of the following describes all possible values of x − y?",
+   "choices": [
+    "−7 < x − y < 7",
+    "−1 < x − y < 1",
+    "−5 < x − y < 9",
+    "−3 < x − y < 3",
+    "1 < x − y < 9"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "q-calc"
+   },
+   "why": {
+    "1": "Subtracting lower from lower and upper from upper doesn't work. x − y is smallest when x is small and y is large."
+   },
+   "explain": "Smallest: x near −3, y near 4, so x − y is near −7. Largest: x near 5, y near −2, so x − y is near 7."
+  },
+  {
+   "id": "ps-149",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Absolute value",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "How many integers x satisfy |x − 4| ≤ 3?",
+   "choices": [
+    "7",
+    "8",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "q-fence"
+   },
+   "why": {
+    "1": "From 1 to 7 there are 7 integers, not 8: 7 − 1 + 1."
+   },
+   "explain": "|x − 4| ≤ 3 means 1 ≤ x ≤ 7, which is 7 integers."
+  },
+  {
+   "id": "ps-150",
+   "section": "quant",
+   "format": "Problem Solving",
+   "skill": "Absolute value",
+   "difficulty": 3,
+   "kind": "mc",
+   "stem": "What is the sum of all solutions to |2x − 5| = 9?",
+   "choices": [
+    "−2",
+    "2",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": 2,
+   "traps": {
+    "3": "q-cases"
+   },
+   "why": {
+    "3": "7 solves 2x − 5 = 9, but 2x − 5 = −9 also works, giving x = −2."
+   },
+   "explain": "2x − 5 = 9 gives x = 7. 2x − 5 = −9 gives x = −2. The sum is 5."
+  }
+ ]
+}

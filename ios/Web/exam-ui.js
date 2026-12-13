@@ -126,6 +126,7 @@ function tableEl(table, { sortable = false } = {}) {
 function chartEl(chart) {
   const W = 560, H = 280, L = 48, R = 16, T = 30, B = 40;
   const series = chart.series || [{ name: "", values: chart.values }];
+  const showValues = chart.showValues !== false;
   const all = series.flatMap((s) => s.values);
   const max = Math.ceil(Math.max(...all) * 1.1 / 10) * 10 || 10;
   const plotW = W - L - R, plotH = H - T - B;
@@ -154,16 +155,23 @@ function chartEl(chart) {
   const colors = ["#1e3a5f", "#d07a2a"];
   if (chart.type === "bar") {
     const bw = (plotW / chart.labels.length) * 0.55;
-    series[0].values.forEach((v, i) => add("rect", { x: x(i) - bw / 2, y: y(v), width: bw, height: y(0) - y(v), fill: colors[0] }));
+    series[0].values.forEach((v, i) => {
+      add("rect", { x: x(i) - bw / 2, y: y(v), width: bw, height: y(0) - y(v), fill: colors[0] });
+      if (showValues) add("text", { x: x(i), y: y(v) - 5, "text-anchor": "middle", "font-size": 11, fill: "#1e2a36" }, v);
+    });
   } else {
     series.forEach((s, si) => {
       add("polyline", { points: s.values.map((v, i) => `${x(i)},${y(v)}`).join(" "), fill: "none", stroke: colors[si], "stroke-width": 2.5 });
-      s.values.forEach((v, i) => add("circle", { cx: x(i), cy: y(v), r: 4, fill: colors[si] }));
+      s.values.forEach((v, i) => {
+        add("circle", { cx: x(i), cy: y(v), r: 4, fill: colors[si] });
+        // Second series labels go below its points so two lines don't collide.
+        if (showValues) add("text", { x: x(i), y: si === 0 ? y(v) - 8 : y(v) + 16, "text-anchor": "middle", "font-size": 11, fill: colors[si] }, v);
+      });
     });
     if (series.length > 1) {
       series.forEach((s, si) => {
         add("rect", { x: L + 10 + si * 110, y: T - 4, width: 12, height: 4, fill: colors[si] });
-        add("text", { x: L + 28 + si * 110, y: T, "font-size": 12 }, `Product ${s.name}`);
+        add("text", { x: L + 28 + si * 110, y: T, "font-size": 12 }, s.label || `Product ${s.name}`);
       });
     }
   }

@@ -1,0 +1,1334 @@
+{
+ "name": "Verbal pack 2",
+ "questions": [
+  {
+   "id": "cr-101",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: weaken",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Ridgeway Gym began giving a free smoothie to members who check in before 7 a.m. In the following month, early-morning check-ins rose 40%. The manager concludes that the smoothie offer drew more members to early workouts.",
+   "stem": "Which of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    "Members who check in early say they enjoy the smoothies.",
+    "Each smoothie costs the gym less than $1 to make.",
+    "That same month, the gym started opening at 5 a.m. instead of 6 a.m.",
+    "Some members who check in early don't take the free smoothie.",
+    "Other gyms in the area give free coffee to early members."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "cr-reverse",
+    "1": "cr-scope",
+    "3": "cr-premise",
+    "4": "cr-scope"
+   },
+   "why": {
+    "0": "If anything, this supports the manager.",
+    "3": "A few non-takers don't explain away a 40% jump."
+   },
+   "explain": "An extra hour of early opening is another reason check-ins before 7 a.m. could rise, without the smoothies."
+  },
+  {
+   "id": "cr-102",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: weaken",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Hollis County now requires restaurants to post calorie counts on their menus. Since the rule took effect, the average calorie count of meals ordered at Hollis restaurants has dropped 8%. County officials conclude that seeing calorie counts leads diners to choose lower-calorie meals.",
+   "stem": "Which of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    "Orders in a neighboring county without the rule have not changed.",
+    "Some diners say they never look at the calorie counts.",
+    "When the rule took effect, many restaurants dropped their highest-calorie dishes rather than post the counts.",
+    "Restaurants had to pay labs to measure their dishes' calories.",
+    "Lower-calorie dishes at Hollis restaurants tend to cost more."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "cr-reverse",
+    "1": "cr-premise",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "0": "This rules out a regional trend, so it supports the officials."
+   },
+   "explain": "If the menus themselves changed, the average could fall without any diner choosing differently."
+  },
+  {
+   "id": "cr-103",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: weaken",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "A study found that employees at companies with unlimited vacation took fewer vacation days, on average, than employees at companies with a fixed allowance. The study's authors conclude that unlimited vacation policies discourage employees from taking time off.",
+   "stem": "Which of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    "Most employees surveyed said they value flexible vacation policies.",
+    "Companies that offer unlimited vacation tend to be startups whose employees already took fewer vacation days than average before the policy existed.",
+    "Some companies with unlimited vacation require a manager to approve time off.",
+    "The average number of vacation days taken has fallen nationwide over the past decade.",
+    "Employees with unlimited vacation report feeling unsure how much time off is acceptable."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "cr-scope",
+    "2": "cr-premise",
+    "3": "cr-scope",
+    "4": "cr-reverse"
+   },
+   "why": {
+    "3": "A nationwide drop affects both groups, so it doesn't explain the gap between them.",
+    "4": "That's a mechanism by which the policy discourages time off, so it supports the authors."
+   },
+   "explain": "If the gap existed before the policy, the policy didn't cause it."
+  },
+  {
+   "id": "cr-104",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: weaken",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "To reduce the number of deer struck by cars on Route 9, the state will put up warning signs at the ten spots where most collisions happen. Officials expect collisions at these spots to fall sharply.",
+   "stem": "Which of the following, if true, most strongly suggests that the plan will not succeed?",
+   "choices": [
+    "The signs will cost far less than fencing the road.",
+    "Drivers who use a road regularly tend to ignore its warning signs after a few weeks, and most Route 9 traffic is regular commuters.",
+    "Similar signs cut deer collisions on a rural road used mainly by tourists.",
+    "Most deer collisions on Route 9 happen at dawn and dusk.",
+    "Some collisions on Route 9 happen away from the ten spots."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "cr-scope",
+    "2": "cr-reverse",
+    "3": "cr-scope",
+    "4": "cr-premise"
+   },
+   "why": {
+    "2": "This seems to support the plan, though Route 9's drivers differ.",
+    "4": "The plan only promises fewer collisions at the ten spots."
+   },
+   "explain": "If the main drivers stop noticing the signs, the signs won't change their behavior for long."
+  },
+  {
+   "id": "cr-105",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: strengthen",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Mira's Bakery switched from plastic to paper bags for its bread. In the next two months, weekly bread sales rose 15%. Mira believes that many customers prefer to shop at a store that avoids plastic.",
+   "stem": "Which of the following, if true, most strengthens the argument?",
+   "choices": [
+    "Paper bags cost Mira slightly more than plastic bags.",
+    "During the same two months, a competing bakery nearby closed.",
+    "A survey of Mira's customers found that many had noticed the switch and said it made them more likely to shop there.",
+    "Some customers bring their own reusable bags.",
+    "Other stores in the city still use plastic bags."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "cr-scope",
+    "1": "cr-reverse",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "1": "A competitor closing is another reason sales could rise, so it weakens Mira's explanation."
+   },
+   "explain": "Customers saying the switch drew them in links the sales rise to the bags."
+  },
+  {
+   "id": "cr-106",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: strengthen",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "People who regularly play strategy board games score higher on tests of planning skill than people who don't. Researchers conclude that playing strategy games improves planning skill.",
+   "stem": "Which of the following, if true, most strengthens the argument?",
+   "choices": [
+    "People with strong planning skills are more likely to enjoy strategy games.",
+    "Strategy board games have grown more popular over the past decade.",
+    "Volunteers randomly assigned to play strategy games for six months improved their planning scores more than volunteers assigned not to play.",
+    "Some people who play strategy games also play video games.",
+    "Planning skill is useful in many careers."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "cr-reverse",
+    "1": "cr-scope",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "0": "This suggests the skill leads to the games, not the reverse."
+   },
+   "explain": "Random assignment rules out the possibility that good planners simply choose these games."
+  },
+  {
+   "id": "cr-107",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: strengthen",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "Eastport's council says the new light-rail line has reduced traffic on Harbor Avenue, which runs alongside the line. Since the line opened, daily car counts on Harbor Avenue have fallen 12%.",
+   "stem": "Which of the following, if true, most strengthens the argument?",
+   "choices": [
+    "Traffic also fell about 12% on roads nowhere near the line.",
+    "The line cost more to build than planned.",
+    "Harbor Avenue was repaved shortly before the line opened.",
+    "Some of the line's riders used to take the bus.",
+    "Surveys show that many of the line's riders used to drive along Harbor Avenue."
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "cr-reverse",
+    "1": "cr-scope",
+    "2": "cr-scope",
+    "3": "cr-scope"
+   },
+   "why": {
+    "0": "A citywide drop points to some other cause.",
+    "3": "Former bus riders weren't adding cars to Harbor Avenue."
+   },
+   "explain": "Former Harbor Avenue drivers now riding the train connects the line to the drop."
+  },
+  {
+   "id": "cr-108",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: strengthen",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Archaeologist: Charred barley grains from a site in the valley are about 9,000 years old. Barley that old is usually wild, but these grains are plump, like modern farmed barley. So people in the valley were probably farming barley 9,000 years ago.",
+   "stem": "Which of the following, if true, most strengthens the argument?",
+   "choices": [
+    "Barley is one of the oldest crops people have farmed.",
+    "Charring can make grains swell and look plump.",
+    "Some grains at the site were too damaged to measure.",
+    "The valley's climate 9,000 years ago was similar to today's.",
+    "Wild barley doesn't produce plump grains in nature; plumpness develops only after generations of deliberate planting."
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "cr-scope",
+    "1": "cr-reverse",
+    "2": "cr-premise",
+    "3": "cr-scope"
+   },
+   "why": {
+    "1": "This gives another reason the grains look plump."
+   },
+   "explain": "If only farming makes grains plump, plump grains are evidence of farming."
+  },
+  {
+   "id": "cr-109",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: assumption",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Jonas was late to work only twice this year, both times because of train delays. He has moved to an apartment within walking distance of his office. So Jonas will not be late to work at all next year.",
+   "stem": "The argument depends on which of the following assumptions?",
+   "choices": [
+    "Jonas enjoys walking.",
+    "Nothing other than train delays will make Jonas late next year.",
+    "Train delays will be more common next year.",
+    "Jonas will walk to work every single day next year.",
+    "Jonas's employer won't change his start time."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "cr-scope",
+    "2": "cr-scope",
+    "3": "cr-helps-not-needed",
+    "4": "cr-scope"
+   },
+   "why": {
+    "3": "He could drive or bike some days and still avoid train delays."
+   },
+   "explain": "Negate it: if something else could make him late, the conclusion collapses. So the argument needs it."
+  },
+  {
+   "id": "cr-110",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: assumption",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Brightline Software plans to raise the price of its basic plan by 20%. Few customers canceled after past increases of 5% and 10%, so the company expects to keep nearly all its basic-plan customers after this increase.",
+   "stem": "The argument depends on which of the following assumptions?",
+   "choices": [
+    "Brightline's competitors will also raise their prices.",
+    "Most basic-plan customers are satisfied with the product.",
+    "The increase will raise Brightline's total revenue.",
+    "Customers won't be much more likely to cancel after a 20% increase than after the earlier, smaller ones.",
+    "Brightline has raised its prices more than twice before."
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "cr-helps-not-needed",
+    "1": "cr-helps-not-needed",
+    "2": "cr-scope",
+    "4": "cr-scope"
+   },
+   "explain": "The evidence comes from small increases. The argument only works if a bigger one behaves similarly."
+  },
+  {
+   "id": "cr-111",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: assumption",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "A new antibiotic kills 99% of a certain bacterium in laboratory dishes. Doctors therefore expect it to cure infections that this bacterium causes in patients.",
+   "stem": "The argument depends on which of the following assumptions?",
+   "choices": [
+    "The antibiotic has no side effects.",
+    "The antibiotic kills more bacteria than any existing drug.",
+    "Infections caused by this bacterium are common.",
+    "The antibiotic can reach infected tissue in the body at concentrations like those used in the laboratory.",
+    "Laboratory tests cost less than tests in patients."
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "cr-extreme",
+    "1": "cr-helps-not-needed",
+    "2": "cr-scope",
+    "4": "cr-scope"
+   },
+   "explain": "Lab results only predict cures if the drug can do in the body what it did in the dish."
+  },
+  {
+   "id": "cr-112",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: assumption",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Since 2015 the number of bookstores in Pellham has fallen by half, while online book orders shipped to Pellham addresses have tripled. Clearly, Pellham residents read as much as ever; they just buy their books online.",
+   "stem": "The argument depends on which of the following assumptions?",
+   "choices": [
+    "How many books Pellham residents buy is a reasonable indicator of how much they read.",
+    "Online booksellers charge less than local bookstores.",
+    "No new bookstores have opened in Pellham since 2015.",
+    "Most Pellham residents own a computer.",
+    "Books bought online are read more often than books bought in stores."
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "cr-helps-not-needed",
+    "2": "cr-scope",
+    "3": "cr-helps-not-needed",
+    "4": "cr-extreme"
+   },
+   "explain": "The evidence is all about buying; the conclusion is about reading. The argument needs the two to track each other."
+  },
+  {
+   "id": "cr-113",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: inference",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Every member of the chess club also belongs to the math club. Some members of the math club belong to the robotics club. No member of the robotics club belongs to the drama club.",
+   "stem": "If the statements above are true, which of the following must also be true?",
+   "choices": [
+    "Some chess club members belong to the robotics club.",
+    "No math club member who belongs to the robotics club belongs to the drama club.",
+    "No chess club member belongs to the drama club.",
+    "Every math club member belongs to the chess club.",
+    "Some drama club members belong to the math club."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "cr-could-not-must",
+    "2": "cr-could-not-must",
+    "3": "cr-conditional",
+    "4": "cr-could-not-must"
+   },
+   "why": {
+    "2": "Chess members who aren't in robotics could be in drama."
+   },
+   "explain": "Anyone in robotics is out of drama, whatever other clubs they're in."
+  },
+  {
+   "id": "cr-114",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: inference",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Last year Vela Motors sold more electric cars than any other automaker in the country. Even so, electric cars made up less than 10% of Vela's total car sales.",
+   "stem": "If the statements above are true, which of the following must also be true?",
+   "choices": [
+    "Any automaker that sold more cars in total than Vela last year sold fewer electric cars than Vela.",
+    "Most electric cars sold in the country last year were made by Vela.",
+    "Vela sold more cars in total than any other automaker.",
+    "Electric cars made up less than 10% of all cars sold in the country.",
+    "Vela's electric car sales grew last year."
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "cr-extreme",
+    "2": "cr-could-not-must",
+    "3": "cr-could-not-must",
+    "4": "cr-scope"
+   },
+   "why": {
+    "1": "Selling the most isn't the same as selling more than half."
+   },
+   "explain": "Vela sold more electric cars than every other automaker, so any automaker, including one with bigger total sales, sold fewer."
+  },
+  {
+   "id": "cr-115",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: inference",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "In a certain songbird species, males that sing more complex songs attract mates earlier in the season. However, males that sing the most complex songs are also more likely to be noticed by predators.",
+   "stem": "Which of the following is most strongly supported by the information above?",
+   "choices": [
+    "Males that sing simple songs never find mates.",
+    "Females of this species prefer males that avoid predators.",
+    "Predators find these birds by sound more than by sight.",
+    "Songs in this species have grown more complex over time.",
+    "For males of this species, singing complex songs may involve a trade-off between earlier mating and greater danger."
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "cr-extreme",
+    "1": "cr-scope",
+    "2": "cr-extreme",
+    "3": "cr-scope"
+   },
+   "explain": "Complex songs bring a benefit (earlier mates) and a cost (predators)."
+  },
+  {
+   "id": "cr-116",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: explain a discrepancy",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Over the past year, the number of visits to Kestrel National Park rose 20%, yet the park's revenue from entrance fees fell.",
+   "stem": "Which of the following, if true, most helps to explain the situation described above?",
+   "choices": [
+    "The park raised its daily entrance fee last year.",
+    "Visits to other national parks also rose.",
+    "Last year the park began selling a low-cost annual pass, and many frequent visitors bought it instead of paying for each visit.",
+    "Most visitors arrive by car.",
+    "The park spent more on trail upkeep last year."
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "cr-reverse",
+    "1": "cr-scope",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "0": "A higher fee should raise revenue, deepening the puzzle.",
+    "4": "Spending affects costs, not fee revenue."
+   },
+   "explain": "If frequent visitors switched to a cheap pass, visits can rise while fee revenue falls."
+  },
+  {
+   "id": "cr-117",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: explain a discrepancy",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Corvale built 30 miles of protected bike lanes, which are designed to make cycling safer. Yet the number of reported bicycle accidents in Corvale went up after the lanes opened.",
+   "stem": "Which of the following, if true, most helps to explain the situation described above?",
+   "choices": [
+    "Protected lanes cost more to build than painted ones.",
+    "Many Corvale drivers dislike the new lanes.",
+    "Bicycle accidents fell in nearby cities that built no new lanes.",
+    "After the lanes opened, the number of people cycling in Corvale more than doubled.",
+    "Most reported accidents involved cyclists without helmets."
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "cr-scope",
+    "1": "cr-scope",
+    "2": "cr-reverse",
+    "4": "cr-scope"
+   },
+   "why": {
+    "4": "That says who gets hurt, not why the total went up."
+   },
+   "explain": "Twice as many riders can mean more accidents in total even if each trip is safer."
+  },
+  {
+   "id": "cr-118",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: explain a discrepancy",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "In a survey, 70% of shoppers said they prefer to buy from companies that use environmentally friendly packaging. Yet sales of products in such packaging have barely grown, even in stores that stock both kinds.",
+   "stem": "Which of the following, if true, most helps to explain the situation described above?",
+   "choices": [
+    "Environmentally friendly packaging is often made from recycled materials.",
+    "The survey included shoppers from many regions.",
+    "Shoppers who prefer such packaging shop more often than other shoppers.",
+    "Products in environmentally friendly packaging usually cost noticeably more than similar products in standard packaging.",
+    "Some companies use both kinds of packaging."
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "cr-scope",
+    "1": "cr-scope",
+    "2": "cr-reverse",
+    "4": "cr-scope"
+   },
+   "why": {
+    "2": "Then sales should have grown faster, not slower."
+   },
+   "explain": "A stated preference can lose out to price at the shelf."
+  },
+  {
+   "id": "cr-119",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: evaluate",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Councilmember: Our town's 'shop local' campaign has been a success. Sales tax revenue from businesses in town has risen 6% in the six months since the campaign began.",
+   "stem": "Which of the following would be most useful to know in evaluating the argument?",
+   "choices": [
+    "How sales tax revenue changed over the same six months in similar towns without such a campaign",
+    "How much the campaign cost the town",
+    "Whether local business owners support the campaign",
+    "How many residents have heard of the campaign",
+    "Whether the town's sales tax rate is above the state average"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "cr-scope",
+    "2": "cr-scope",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "1": "Cost bears on whether it was worth it, not on whether it caused the rise."
+   },
+   "explain": "If similar towns also rose about 6%, the campaign probably didn't cause the increase. If they didn't, it likely did."
+  },
+  {
+   "id": "cr-120",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: evaluate",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "A hospital found that patients cared for by nurses on 12-hour shifts had more medication errors than patients cared for by nurses on 8-hour shifts. The hospital plans to end 12-hour shifts to reduce medication errors.",
+   "stem": "Which of the following would be most useful to know in evaluating the hospital's plan?",
+   "choices": [
+    "Whether nurses on 12-hour shifts tend to work in units with sicker patients who receive more medications",
+    "Whether nurses prefer 12-hour shifts",
+    "How many nurses the hospital employs",
+    "Whether other hospitals use 12-hour shifts",
+    "How much the hospital spends on overtime"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "cr-scope",
+    "2": "cr-scope",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "explain": "If 12-hour nurses handle more medications, the extra errors may come from the patients, not the shift length."
+  },
+  {
+   "id": "cr-121",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: boldface",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "After Seaview banned plastic shopping bags, [B1]plastic bag litter on the city's beaches fell by half within a year.[/B1] Some say this proves the ban worked. That conclusion is premature, however, because [B2]litter of all kinds on the beaches fell nearly as much that year, after the city doubled its beach-cleaning crews.[/B2]",
+   "stem": "In the argument above, the two portions in boldface play which of the following roles?",
+   "choices": [
+    "The first is the argument's main conclusion; the second supports that conclusion.",
+    "The first is evidence the argument accepts as proof of its conclusion; the second is that conclusion.",
+    "Both are evidence the argument uses to support its main conclusion.",
+    "The first is a prediction the argument defends; the second is evidence against that prediction.",
+    "The first is evidence offered for a conclusion the argument questions; the second is evidence the argument uses to question it."
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "cr-role",
+    "1": "cr-role",
+    "2": "cr-role",
+    "3": "cr-role"
+   },
+   "explain": "The argument's conclusion is that it's premature to credit the ban. The drop in bag litter is what others cite; the drop in all litter is why the author doubts them."
+  },
+  {
+   "id": "cr-122",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: boldface",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "[B1]Some analysts expect the price of copper to fall next year[/B1], because several new mines are scheduled to open. But demand for copper is climbing fast as more electric vehicles are built, and each one uses far more copper than a gasoline car. [B2]Unless the new mines produce much more than expected, copper prices are likely to rise.[/B2]",
+   "stem": "In the argument above, the two portions in boldface play which of the following roles?",
+   "choices": [
+    "The first is the argument's main conclusion; the second is evidence for it.",
+    "The first is a prediction the argument opposes; the second is the argument's main conclusion.",
+    "The first is evidence for the argument's conclusion; the second is that conclusion.",
+    "The first is a prediction the argument opposes; the second is evidence against that prediction.",
+    "Both are predictions the argument opposes."
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "cr-role",
+    "2": "cr-role",
+    "3": "cr-role",
+    "4": "cr-role"
+   },
+   "why": {
+    "3": "The second is what the evidence about demand supports, so it's the conclusion."
+   },
+   "explain": "The analysts' forecast is set up to be rejected; the demand facts lead to the author's own forecast in the last sentence."
+  },
+  {
+   "id": "cr-123",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: flaw",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Sarah: Every winner of the city marathon in the past ten years wore Stride running shoes. So if I train in Stride shoes, I'll have a good chance of winning next year's marathon.",
+   "stem": "The reasoning above is most vulnerable to criticism on the grounds that it",
+   "choices": [
+    "assumes the marathon will be held next year",
+    "relies on results from too short a period",
+    "ignores that Stride shoes may be expensive",
+    "treats something the winners have in common as if it were enough to make someone a winner",
+    "confuses the number of runners with the number of winners"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "cr-scope",
+    "1": "cr-scope",
+    "2": "cr-scope",
+    "4": "cr-scope"
+   },
+   "explain": "Winners wearing Stride shows the shoes may be common among fast runners, not that the shoes make you fast."
+  },
+  {
+   "id": "cr-124",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: flaw",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "Of the Garden Monthly readers who answered an online survey, 80% said they support the new park plan. So most of the city's residents support the plan.",
+   "stem": "The reasoning above is most vulnerable to criticism on the grounds that it",
+   "choices": [
+    "assumes the park plan will be approved",
+    "relies on opinions from gardening experts",
+    "doesn't say how many readers answered the survey",
+    "draws a conclusion about a whole population from a group that may not be representative of it",
+    "confuses support for the plan with willingness to pay for it"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "cr-scope",
+    "1": "cr-scope",
+    "2": "cr-scope",
+    "4": "cr-scope"
+   },
+   "why": {
+    "2": "Even a big sample of self-selected gardening readers can be unrepresentative."
+   },
+   "explain": "Gardening magazine readers who choose to answer an online survey may care about parks far more than typical residents."
+  },
+  {
+   "id": "cr-125",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: complete the argument",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Many coastal cities are building seawalls against rising seas. Seawalls protect the buildings directly behind them, but they also tend to wash away the beaches in front of them. For cities whose economies depend on beach tourism, therefore, seawalls ______",
+   "stem": "Which of the following most logically completes the argument?",
+   "choices": [
+    "are the most effective protection against rising seas",
+    "should never be built",
+    "will attract more tourists than beaches do",
+    "will raise property values along the shore",
+    "could protect property while harming a major source of income"
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "cr-extreme",
+    "1": "cr-extreme",
+    "2": "cr-scope",
+    "3": "cr-scope"
+   },
+   "explain": "The two premises give a benefit (protected buildings) and a cost (lost beaches); for beach-tourism cities, the cost hits income."
+  },
+  {
+   "id": "cr-126",
+   "section": "verbal",
+   "format": "Critical Reasoning",
+   "skill": "CR: complete the argument",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Hospitals that publish their surgical success rates often see those rates improve. Some credit this to surgeons working more carefully when results are public. But publication may also lead some surgeons to turn away the riskiest patients. If so, a rise in published success rates ______",
+   "stem": "Which of the following most logically completes the argument?",
+   "choices": [
+    "proves that publishing results harms patients",
+    "shows that surgeons are working more carefully",
+    "might reflect a change in which patients get surgery rather than better surgical care",
+    "would make the hospitals less popular",
+    "means the riskiest patients are better off"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "cr-extreme",
+    "1": "cr-reverse",
+    "3": "cr-scope",
+    "4": "cr-scope"
+   },
+   "explain": "Turning away risky cases raises success rates without any improvement in care."
+  },
+  {
+   "id": "rc-101",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: main idea",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Reef-building corals depend on microscopic algae that live inside their tissues and supply most of their energy. When water temperatures rise even a degree or two above the usual summer maximum, the partnership breaks down: the algae are expelled, the coral loses its color, and unless conditions improve within weeks, it starves. Because ocean temperatures are expected to keep climbing, many marine biologists have predicted that most reefs will be lost by the end of the century.\n\nRecent work suggests that this forecast may be too simple. Corals do not host a single kind of alga; dozens of related strains exist, and some tolerate heat far better than others. On reefs in the Persian Gulf, where summer water regularly reaches temperatures that would bleach corals elsewhere, corals host mainly heat-tolerant strains. Laboratory experiments have shown that some corals, after surviving a bleaching episode, take up a larger share of tolerant algae.\n\nSuch findings have encouraged proposals to help reefs adapt, for example by seeding damaged reefs with heat-tolerant algae. Yet the benefits come at a cost. Tolerant strains typically supply their hosts with less energy, and corals that rely on them grow more slowly, a serious drawback on reefs that must also recover from storms and disease. Shuffling partners, then, may buy reefs time, but it is unlikely by itself to offset continued warming.",
+   "stem": "The primary purpose of the passage is to",
+   "choices": [
+    "argue that coral reefs are not threatened by rising ocean temperatures",
+    "describe the chemistry of coral bleaching in detail",
+    "propose a new method for measuring ocean temperatures",
+    "qualify a pessimistic forecast by describing a way corals might adapt and the limits of that adaptation",
+    "explain why corals in the Persian Gulf grow faster than corals elsewhere"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "rc-distortion",
+    "1": "rc-narrow",
+    "2": "rc-outside",
+    "4": "rc-distortion"
+   },
+   "explain": "Paragraph 1 gives the grim forecast, paragraph 2 complicates it, and paragraph 3 limits the hope."
+  },
+  {
+   "id": "rc-102",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: detail",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Reef-building corals depend on microscopic algae that live inside their tissues and supply most of their energy. When water temperatures rise even a degree or two above the usual summer maximum, the partnership breaks down: the algae are expelled, the coral loses its color, and unless conditions improve within weeks, it starves. Because ocean temperatures are expected to keep climbing, many marine biologists have predicted that most reefs will be lost by the end of the century.\n\nRecent work suggests that this forecast may be too simple. Corals do not host a single kind of alga; dozens of related strains exist, and some tolerate heat far better than others. On reefs in the Persian Gulf, where summer water regularly reaches temperatures that would bleach corals elsewhere, corals host mainly heat-tolerant strains. Laboratory experiments have shown that some corals, after surviving a bleaching episode, take up a larger share of tolerant algae.\n\nSuch findings have encouraged proposals to help reefs adapt, for example by seeding damaged reefs with heat-tolerant algae. Yet the benefits come at a cost. Tolerant strains typically supply their hosts with less energy, and corals that rely on them grow more slowly, a serious drawback on reefs that must also recover from storms and disease. Shuffling partners, then, may buy reefs time, but it is unlikely by itself to offset continued warming.",
+   "stem": "According to the passage, corals that rely on heat-tolerant algae",
+   "choices": [
+    "tend to grow more slowly than corals hosting other algae",
+    "are found only in the Persian Gulf",
+    "never bleach",
+    "receive more energy from their algae",
+    "recover from storms more quickly"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-extreme",
+    "2": "rc-extreme",
+    "3": "rc-distortion",
+    "4": "rc-distortion"
+   },
+   "why": {
+    "3": "The passage says tolerant strains supply less energy."
+   },
+   "explain": "Paragraph 3: tolerant strains supply less energy, and corals relying on them grow more slowly."
+  },
+  {
+   "id": "rc-103",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: purpose of a detail",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "Reef-building corals depend on microscopic algae that live inside their tissues and supply most of their energy. When water temperatures rise even a degree or two above the usual summer maximum, the partnership breaks down: the algae are expelled, the coral loses its color, and unless conditions improve within weeks, it starves. Because ocean temperatures are expected to keep climbing, many marine biologists have predicted that most reefs will be lost by the end of the century.\n\nRecent work suggests that this forecast may be too simple. Corals do not host a single kind of alga; dozens of related strains exist, and some tolerate heat far better than others. On reefs in the Persian Gulf, where summer water regularly reaches temperatures that would bleach corals elsewhere, corals host mainly heat-tolerant strains. Laboratory experiments have shown that some corals, after surviving a bleaching episode, take up a larger share of tolerant algae.\n\nSuch findings have encouraged proposals to help reefs adapt, for example by seeding damaged reefs with heat-tolerant algae. Yet the benefits come at a cost. Tolerant strains typically supply their hosts with less energy, and corals that rely on them grow more slowly, a serious drawback on reefs that must also recover from storms and disease. Shuffling partners, then, may buy reefs time, but it is unlikely by itself to offset continued warming.",
+   "stem": "The author mentions reefs in the Persian Gulf primarily in order to",
+   "choices": [
+    "give an example of corals whose algae let them survive unusually warm water",
+    "show that bleaching is more common in the Gulf than elsewhere",
+    "suggest that seeding reefs with algae has already succeeded",
+    "argue that the Gulf's reefs deserve special protection",
+    "illustrate how slowly heat-tolerant corals grow"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-distortion",
+    "2": "rc-distortion",
+    "3": "rc-outside",
+    "4": "rc-distortion"
+   },
+   "explain": "The Gulf example backs the claim that some algae strains tolerate heat far better than others."
+  },
+  {
+   "id": "rc-104",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Reef-building corals depend on microscopic algae that live inside their tissues and supply most of their energy. When water temperatures rise even a degree or two above the usual summer maximum, the partnership breaks down: the algae are expelled, the coral loses its color, and unless conditions improve within weeks, it starves. Because ocean temperatures are expected to keep climbing, many marine biologists have predicted that most reefs will be lost by the end of the century.\n\nRecent work suggests that this forecast may be too simple. Corals do not host a single kind of alga; dozens of related strains exist, and some tolerate heat far better than others. On reefs in the Persian Gulf, where summer water regularly reaches temperatures that would bleach corals elsewhere, corals host mainly heat-tolerant strains. Laboratory experiments have shown that some corals, after surviving a bleaching episode, take up a larger share of tolerant algae.\n\nSuch findings have encouraged proposals to help reefs adapt, for example by seeding damaged reefs with heat-tolerant algae. Yet the benefits come at a cost. Tolerant strains typically supply their hosts with less energy, and corals that rely on them grow more slowly, a serious drawback on reefs that must also recover from storms and disease. Shuffling partners, then, may buy reefs time, but it is unlikely by itself to offset continued warming.",
+   "stem": "The author would most likely agree with which of the following statements about seeding reefs with heat-tolerant algae?",
+   "choices": [
+    "It should be stopped because tolerant algae harm corals.",
+    "It would make reefs grow faster than before.",
+    "It is the most promising way to save reefs.",
+    "It has been tested successfully on most of the world's reefs.",
+    "It might help some reefs survive warming for a while but probably wouldn't protect them on its own."
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "rc-extreme",
+    "1": "rc-distortion",
+    "2": "rc-extreme",
+    "3": "rc-outside"
+   },
+   "explain": "The last sentence: shuffling partners 'may buy reefs time' but is 'unlikely by itself' to offset warming."
+  },
+  {
+   "id": "rc-105",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: main idea",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "When demand for rides spikes, after a concert or during a storm, ride-hailing companies raise prices, sometimes to several times the normal fare. Economists generally defend this practice, known as surge pricing. Higher prices, they argue, ration scarce rides to the customers who value them most and, just as important, draw more drivers onto the road, so that more people get rides than would at a fixed price.\n\nCustomers often see it differently. Surveys find that many riders regard surge pricing as unfair, particularly during emergencies. Behavioral researchers trace this reaction to a widely shared sense of a reference price: people judge a price against what they are used to paying, and an increase that seems to exploit a temporary shortage, rather than reflect higher costs, strikes them as gouging. Firms ignore such perceptions at their peril; riders who feel exploited may switch to a competitor or support rules that cap fares.\n\nSome companies have responded not by abandoning surge pricing but by changing how it is presented, showing riders an upfront total rather than a multiplier such as \"2.5x,\" or capping increases during declared emergencies. Whether such changes address riders' underlying objection, or merely make it less visible, remains an open question.",
+   "stem": "The passage is primarily concerned with",
+   "choices": [
+    "explaining how ride-hailing companies calculate surge prices",
+    "arguing that surge pricing should be banned during emergencies",
+    "contrasting the economic case for surge pricing with customers' objections to it, and noting how companies have responded",
+    "showing that riders' sense of fairness is irrational",
+    "describing the history of the ride-hailing industry"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "rc-outside",
+    "1": "rc-distortion",
+    "3": "rc-extreme",
+    "4": "rc-outside"
+   },
+   "explain": "Paragraph 1 is the economists' case, paragraph 2 the riders' view, paragraph 3 the companies' response."
+  },
+  {
+   "id": "rc-106",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: detail",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "When demand for rides spikes, after a concert or during a storm, ride-hailing companies raise prices, sometimes to several times the normal fare. Economists generally defend this practice, known as surge pricing. Higher prices, they argue, ration scarce rides to the customers who value them most and, just as important, draw more drivers onto the road, so that more people get rides than would at a fixed price.\n\nCustomers often see it differently. Surveys find that many riders regard surge pricing as unfair, particularly during emergencies. Behavioral researchers trace this reaction to a widely shared sense of a reference price: people judge a price against what they are used to paying, and an increase that seems to exploit a temporary shortage, rather than reflect higher costs, strikes them as gouging. Firms ignore such perceptions at their peril; riders who feel exploited may switch to a competitor or support rules that cap fares.\n\nSome companies have responded not by abandoning surge pricing but by changing how it is presented, showing riders an upfront total rather than a multiplier such as \"2.5x,\" or capping increases during declared emergencies. Whether such changes address riders' underlying objection, or merely make it less visible, remains an open question.",
+   "stem": "According to the passage, economists defend surge pricing partly because it",
+   "choices": [
+    "makes rides cheaper on average",
+    "is preferred by most riders",
+    "brings more drivers onto the road when demand is high",
+    "reflects drivers' higher costs during storms",
+    "prevents rules that cap fares"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "rc-outside",
+    "1": "rc-distortion",
+    "3": "rc-distortion",
+    "4": "rc-distortion"
+   },
+   "explain": "Paragraph 1: higher prices 'draw more drivers onto the road.'"
+  },
+  {
+   "id": "rc-107",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "When demand for rides spikes, after a concert or during a storm, ride-hailing companies raise prices, sometimes to several times the normal fare. Economists generally defend this practice, known as surge pricing. Higher prices, they argue, ration scarce rides to the customers who value them most and, just as important, draw more drivers onto the road, so that more people get rides than would at a fixed price.\n\nCustomers often see it differently. Surveys find that many riders regard surge pricing as unfair, particularly during emergencies. Behavioral researchers trace this reaction to a widely shared sense of a reference price: people judge a price against what they are used to paying, and an increase that seems to exploit a temporary shortage, rather than reflect higher costs, strikes them as gouging. Firms ignore such perceptions at their peril; riders who feel exploited may switch to a competitor or support rules that cap fares.\n\nSome companies have responded not by abandoning surge pricing but by changing how it is presented, showing riders an upfront total rather than a multiplier such as \"2.5x,\" or capping increases during declared emergencies. Whether such changes address riders' underlying objection, or merely make it less visible, remains an open question.",
+   "stem": "Based on the passage, riders would be most likely to accept a fare increase as fair if it",
+   "choices": [
+    "happened during a declared emergency",
+    "resulted from a rise in the company's costs, such as higher fuel prices",
+    "was shown as a multiplier rather than a total",
+    "applied only to the customers who value rides most",
+    "was larger than competitors' increases"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "rc-distortion",
+    "2": "rc-distortion",
+    "3": "rc-outside",
+    "4": "rc-outside"
+   },
+   "explain": "Riders object to increases that exploit a shortage 'rather than reflect higher costs,' so a cost-driven increase should seem fairer."
+  },
+  {
+   "id": "rc-108",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: structure",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "When demand for rides spikes, after a concert or during a storm, ride-hailing companies raise prices, sometimes to several times the normal fare. Economists generally defend this practice, known as surge pricing. Higher prices, they argue, ration scarce rides to the customers who value them most and, just as important, draw more drivers onto the road, so that more people get rides than would at a fixed price.\n\nCustomers often see it differently. Surveys find that many riders regard surge pricing as unfair, particularly during emergencies. Behavioral researchers trace this reaction to a widely shared sense of a reference price: people judge a price against what they are used to paying, and an increase that seems to exploit a temporary shortage, rather than reflect higher costs, strikes them as gouging. Firms ignore such perceptions at their peril; riders who feel exploited may switch to a competitor or support rules that cap fares.\n\nSome companies have responded not by abandoning surge pricing but by changing how it is presented, showing riders an upfront total rather than a multiplier such as \"2.5x,\" or capping increases during declared emergencies. Whether such changes address riders' underlying objection, or merely make it less visible, remains an open question.",
+   "stem": "The final sentence of the passage serves mainly to",
+   "choices": [
+    "raise doubt about whether the companies' changes resolve the concern that prompted them",
+    "endorse the companies' changes as an effective solution",
+    "dismiss riders' objections as unimportant",
+    "summarize the economists' argument",
+    "predict that surge pricing will soon be abandoned"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-distortion",
+    "2": "rc-distortion",
+    "3": "rc-narrow",
+    "4": "rc-extreme"
+   },
+   "explain": "It asks whether the changes fix the objection or only hide it, and leaves the question open."
+  },
+  {
+   "id": "rc-109",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: main idea",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "When photography appeared in the 1840s, many critics refused to treat it as art. A painting, they reasoned, records an artist's choices at every stroke, whereas a camera simply registers whatever is in front of it. The charge stuck for decades, and early photographers who wished to be taken seriously often imitated painting, blurring their images or staging elaborate scenes drawn from literature.\n\nHistorians once read this imitation as a sign of insecurity: a young medium borrowing prestige from an older one. More recent scholarship offers a different account. Many of these photographers, it points out, had trained as painters and moved freely between the two media; for them, borrowing painterly effects was less a bid for status than a continuation of habits and interests they already had. Moreover, the critics' premise was mistaken. Even the plainest photograph reflects decisions about framing, lighting, exposure and printing, and those who worked in the darkroom knew this well.\n\nBy the early twentieth century, a new generation rejected imitation altogether, arguing that photography should embrace sharp focus and the qualities unique to the camera. Ironically, in doing so they adopted the critics' assumption that what a medium does best defines what it ought to do.",
+   "stem": "The passage is primarily concerned with",
+   "choices": [
+    "reconsidering why early photographers imitated painting and challenging the critics' view of photography",
+    "arguing that photography is superior to painting",
+    "tracing the technical development of the camera",
+    "describing a generation of photographers who embraced sharp focus",
+    "explaining why critics admired early photographs"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-extreme",
+    "2": "rc-outside",
+    "3": "rc-narrow",
+    "4": "rc-distortion"
+   },
+   "explain": "The passage revisits the 'insecurity' reading and rejects the critics' premise; the last paragraph is a coda."
+  },
+  {
+   "id": "rc-110",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: detail",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "When photography appeared in the 1840s, many critics refused to treat it as art. A painting, they reasoned, records an artist's choices at every stroke, whereas a camera simply registers whatever is in front of it. The charge stuck for decades, and early photographers who wished to be taken seriously often imitated painting, blurring their images or staging elaborate scenes drawn from literature.\n\nHistorians once read this imitation as a sign of insecurity: a young medium borrowing prestige from an older one. More recent scholarship offers a different account. Many of these photographers, it points out, had trained as painters and moved freely between the two media; for them, borrowing painterly effects was less a bid for status than a continuation of habits and interests they already had. Moreover, the critics' premise was mistaken. Even the plainest photograph reflects decisions about framing, lighting, exposure and printing, and those who worked in the darkroom knew this well.\n\nBy the early twentieth century, a new generation rejected imitation altogether, arguing that photography should embrace sharp focus and the qualities unique to the camera. Ironically, in doing so they adopted the critics' assumption that what a medium does best defines what it ought to do.",
+   "stem": "According to the passage, recent scholarship holds that many early photographers who imitated painting",
+   "choices": [
+    "were mainly trying to win the critics' approval",
+    "had trained as painters and were continuing interests they already had",
+    "never worked in the darkroom",
+    "rejected sharp focus as unartistic",
+    "gave up painting once they took up photography"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "rc-distortion",
+    "2": "rc-outside",
+    "3": "rc-distortion",
+    "4": "rc-distortion"
+   },
+   "why": {
+    "0": "That's the older reading the scholarship replaces."
+   },
+   "explain": "Paragraph 2: they 'had trained as painters and moved freely between the two media.'"
+  },
+  {
+   "id": "rc-111",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "When photography appeared in the 1840s, many critics refused to treat it as art. A painting, they reasoned, records an artist's choices at every stroke, whereas a camera simply registers whatever is in front of it. The charge stuck for decades, and early photographers who wished to be taken seriously often imitated painting, blurring their images or staging elaborate scenes drawn from literature.\n\nHistorians once read this imitation as a sign of insecurity: a young medium borrowing prestige from an older one. More recent scholarship offers a different account. Many of these photographers, it points out, had trained as painters and moved freely between the two media; for them, borrowing painterly effects was less a bid for status than a continuation of habits and interests they already had. Moreover, the critics' premise was mistaken. Even the plainest photograph reflects decisions about framing, lighting, exposure and printing, and those who worked in the darkroom knew this well.\n\nBy the early twentieth century, a new generation rejected imitation altogether, arguing that photography should embrace sharp focus and the qualities unique to the camera. Ironically, in doing so they adopted the critics' assumption that what a medium does best defines what it ought to do.",
+   "stem": "The author would most likely say that the critics who dismissed photography in the 1840s",
+   "choices": [
+    "overlooked the choices that go into making a photograph",
+    "were right that a photograph involves no human choices",
+    "were mostly painters themselves",
+    "later changed their minds about photography",
+    "admired photographers who imitated painting"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-distortion",
+    "2": "rc-outside",
+    "3": "rc-outside",
+    "4": "rc-outside"
+   },
+   "explain": "The author calls their premise mistaken: every photo reflects decisions about framing, lighting, exposure and printing."
+  },
+  {
+   "id": "rc-112",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "When photography appeared in the 1840s, many critics refused to treat it as art. A painting, they reasoned, records an artist's choices at every stroke, whereas a camera simply registers whatever is in front of it. The charge stuck for decades, and early photographers who wished to be taken seriously often imitated painting, blurring their images or staging elaborate scenes drawn from literature.\n\nHistorians once read this imitation as a sign of insecurity: a young medium borrowing prestige from an older one. More recent scholarship offers a different account. Many of these photographers, it points out, had trained as painters and moved freely between the two media; for them, borrowing painterly effects was less a bid for status than a continuation of habits and interests they already had. Moreover, the critics' premise was mistaken. Even the plainest photograph reflects decisions about framing, lighting, exposure and printing, and those who worked in the darkroom knew this well.\n\nBy the early twentieth century, a new generation rejected imitation altogether, arguing that photography should embrace sharp focus and the qualities unique to the camera. Ironically, in doing so they adopted the critics' assumption that what a medium does best defines what it ought to do.",
+   "stem": "The author calls the early-twentieth-century photographers' position ironic because those photographers",
+   "choices": [
+    "imitated painting while claiming to reject it",
+    "had trained as painters",
+    "used blurred images to show the value of sharp focus",
+    "shared an assumption with the critics who had refused to treat photography as art",
+    "were praised by the critics who had dismissed photography"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "rc-distortion",
+    "1": "rc-distortion",
+    "2": "rc-distortion",
+    "4": "rc-outside"
+   },
+   "why": {
+    "1": "That describes the earlier photographers."
+   },
+   "explain": "They adopted 'the critics' assumption that what a medium does best defines what it ought to do.'"
+  },
+  {
+   "id": "rc-113",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: main idea",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "At many companies, employees must sign up to join the retirement savings plan; those who do nothing are not enrolled. When some firms reversed this rule, enrolling new employees automatically unless they opted out, participation jumped, in some cases from under half of new hires to more than 90 percent. Because nothing about the plan's benefits changed, the result is widely cited as evidence that defaults, not careful calculation, drive many financial decisions.\n\nSupporters see automatic enrollment as a rare win: it preserves employees' freedom to choose while steering them toward saving. Critics note, however, that defaults steer in more than one direction. Employees enrolled automatically tended to stay at the default contribution rate, often a modest 3 percent of pay, even when they would have chosen a higher rate had they signed up on their own. Some studies found that, a few years in, total savings among automatically enrolled workers were not much greater than they would have been under the old rule, since higher participation was partly offset by lower contribution rates.\n\nThe lesson, these critics argue, is not that defaults are ineffective but that they are powerful in ways their designers may not intend. Setting a higher default rate, or one that rises automatically each year, appears to keep the participation gains without the offsetting drop.",
+   "stem": "The primary purpose of the passage is to",
+   "choices": [
+    "argue that automatic enrollment should be abolished",
+    "explain how retirement plans invest employees' money",
+    "show that employees calculate their savings needs carefully",
+    "describe the history of employer retirement plans",
+    "assess a policy built on defaults, pointing out an unintended effect and a possible remedy"
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "rc-distortion",
+    "1": "rc-outside",
+    "2": "rc-distortion",
+    "3": "rc-outside"
+   },
+   "explain": "The passage presents the policy's success, the critics' caveat, and a fix."
+  },
+  {
+   "id": "rc-114",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: detail",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "At many companies, employees must sign up to join the retirement savings plan; those who do nothing are not enrolled. When some firms reversed this rule, enrolling new employees automatically unless they opted out, participation jumped, in some cases from under half of new hires to more than 90 percent. Because nothing about the plan's benefits changed, the result is widely cited as evidence that defaults, not careful calculation, drive many financial decisions.\n\nSupporters see automatic enrollment as a rare win: it preserves employees' freedom to choose while steering them toward saving. Critics note, however, that defaults steer in more than one direction. Employees enrolled automatically tended to stay at the default contribution rate, often a modest 3 percent of pay, even when they would have chosen a higher rate had they signed up on their own. Some studies found that, a few years in, total savings among automatically enrolled workers were not much greater than they would have been under the old rule, since higher participation was partly offset by lower contribution rates.\n\nThe lesson, these critics argue, is not that defaults are ineffective but that they are powerful in ways their designers may not intend. Setting a higher default rate, or one that rises automatically each year, appears to keep the participation gains without the offsetting drop.",
+   "stem": "According to the passage, employees who were enrolled automatically tended to",
+   "choices": [
+    "opt out more often than employees did before",
+    "keep contributing at the default rate",
+    "save much more in total than under the old rule",
+    "choose higher contribution rates than other employees",
+    "leave the company sooner"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "rc-distortion",
+    "2": "rc-distortion",
+    "3": "rc-distortion",
+    "4": "rc-outside"
+   },
+   "explain": "Paragraph 2: they 'tended to stay at the default contribution rate.'"
+  },
+  {
+   "id": "rc-115",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "At many companies, employees must sign up to join the retirement savings plan; those who do nothing are not enrolled. When some firms reversed this rule, enrolling new employees automatically unless they opted out, participation jumped, in some cases from under half of new hires to more than 90 percent. Because nothing about the plan's benefits changed, the result is widely cited as evidence that defaults, not careful calculation, drive many financial decisions.\n\nSupporters see automatic enrollment as a rare win: it preserves employees' freedom to choose while steering them toward saving. Critics note, however, that defaults steer in more than one direction. Employees enrolled automatically tended to stay at the default contribution rate, often a modest 3 percent of pay, even when they would have chosen a higher rate had they signed up on their own. Some studies found that, a few years in, total savings among automatically enrolled workers were not much greater than they would have been under the old rule, since higher participation was partly offset by lower contribution rates.\n\nThe lesson, these critics argue, is not that defaults are ineffective but that they are powerful in ways their designers may not intend. Setting a higher default rate, or one that rises automatically each year, appears to keep the participation gains without the offsetting drop.",
+   "stem": "The passage suggests that under the old sign-up rule, employees who did enroll",
+   "choices": [
+    "made up more than 90 percent of new hires",
+    "knew less about the plan than automatically enrolled workers",
+    "saved less in total than automatically enrolled workers",
+    "couldn't change their contribution rate",
+    "often chose contribution rates above the later default of 3 percent"
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "rc-distortion",
+    "1": "rc-outside",
+    "2": "rc-distortion",
+    "3": "rc-outside"
+   },
+   "explain": "Lower contribution rates under automatic enrollment 'offset' higher participation, so self-enrollees must have chosen higher rates."
+  },
+  {
+   "id": "rc-116",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: application",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "At many companies, employees must sign up to join the retirement savings plan; those who do nothing are not enrolled. When some firms reversed this rule, enrolling new employees automatically unless they opted out, participation jumped, in some cases from under half of new hires to more than 90 percent. Because nothing about the plan's benefits changed, the result is widely cited as evidence that defaults, not careful calculation, drive many financial decisions.\n\nSupporters see automatic enrollment as a rare win: it preserves employees' freedom to choose while steering them toward saving. Critics note, however, that defaults steer in more than one direction. Employees enrolled automatically tended to stay at the default contribution rate, often a modest 3 percent of pay, even when they would have chosen a higher rate had they signed up on their own. Some studies found that, a few years in, total savings among automatically enrolled workers were not much greater than they would have been under the old rule, since higher participation was partly offset by lower contribution rates.\n\nThe lesson, these critics argue, is not that defaults are ineffective but that they are powerful in ways their designers may not intend. Setting a higher default rate, or one that rises automatically each year, appears to keep the participation gains without the offsetting drop.",
+   "stem": "Which of the following policies would the critics described in the passage most likely favor?",
+   "choices": [
+    "Require every employee to enroll and contribute 3 percent of pay",
+    "Enroll new employees automatically at a contribution rate that rises one percentage point each year unless they opt out",
+    "Go back to requiring employees to sign up themselves",
+    "Enroll employees automatically at 3 percent and send yearly reminders",
+    "Let employees pick their default rate before they're hired"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "rc-outside",
+    "2": "rc-distortion",
+    "3": "rc-narrow",
+    "4": "rc-outside"
+   },
+   "why": {
+    "0": "This removes the choice and keeps the low rate the critics worry about.",
+    "2": "The critics don't say defaults are bad, only that the rate matters."
+   },
+   "explain": "The critics recommend a default that rises automatically each year."
+  },
+  {
+   "id": "rc-117",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: main idea",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Many migratory birds can sense Earth's magnetic field, but how they do so has long puzzled biologists. One hypothesis holds that birds carry tiny particles of magnetite, an iron mineral, that act like compass needles. Another proposes that the sense depends on light: when certain proteins in the eye, called cryptochromes, absorb blue light, they form short-lived molecular pairs whose behavior is affected by the direction of the magnetic field, which may let a bird literally see that direction.\n\nSeveral observations favor the light-based account. Caged robins orient correctly under blue or green light but become disoriented under red light, which cryptochromes absorb poorly. Weak radio-frequency noise, which should disrupt the molecular pairs but would barely affect magnetite, also disorients them. Still, the magnetite hypothesis has not been abandoned: some birds appear to detect changes in the field's strength, which the light-based mechanism explains less well, and birds may use both systems for different purposes.",
+   "stem": "The passage is primarily concerned with",
+   "choices": [
+    "showing that magnetite plays no role in bird navigation",
+    "describing the migration routes of robins",
+    "explaining why red light harms birds",
+    "comparing two explanations of how birds sense magnetic fields and weighing evidence for one of them",
+    "arguing that birds navigate mainly by the stars"
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "rc-extreme",
+    "1": "rc-outside",
+    "2": "rc-distortion",
+    "4": "rc-outside"
+   },
+   "explain": "Two hypotheses are introduced; evidence favors the light-based one, but magnetite isn't ruled out."
+  },
+  {
+   "id": "rc-118",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: purpose of a detail",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "Many migratory birds can sense Earth's magnetic field, but how they do so has long puzzled biologists. One hypothesis holds that birds carry tiny particles of magnetite, an iron mineral, that act like compass needles. Another proposes that the sense depends on light: when certain proteins in the eye, called cryptochromes, absorb blue light, they form short-lived molecular pairs whose behavior is affected by the direction of the magnetic field, which may let a bird literally see that direction.\n\nSeveral observations favor the light-based account. Caged robins orient correctly under blue or green light but become disoriented under red light, which cryptochromes absorb poorly. Weak radio-frequency noise, which should disrupt the molecular pairs but would barely affect magnetite, also disorients them. Still, the magnetite hypothesis has not been abandoned: some birds appear to detect changes in the field's strength, which the light-based mechanism explains less well, and birds may use both systems for different purposes.",
+   "stem": "The author mentions radio-frequency noise in order to",
+   "choices": [
+    "show that birds can hear radio signals",
+    "explain how cryptochromes absorb light",
+    "suggest that magnetite particles are easily disrupted",
+    "describe a hazard facing migrating birds",
+    "present a finding that fits the light-based hypothesis better than the magnetite hypothesis"
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "rc-outside",
+    "1": "rc-distortion",
+    "2": "rc-distortion",
+    "3": "rc-outside"
+   },
+   "why": {
+    "2": "The passage says the noise would barely affect magnetite."
+   },
+   "explain": "Noise disrupts the molecular pairs but not magnetite, and it disorients the birds, which points to the pairs."
+  },
+  {
+   "id": "rc-119",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: detail",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Many migratory birds can sense Earth's magnetic field, but how they do so has long puzzled biologists. One hypothesis holds that birds carry tiny particles of magnetite, an iron mineral, that act like compass needles. Another proposes that the sense depends on light: when certain proteins in the eye, called cryptochromes, absorb blue light, they form short-lived molecular pairs whose behavior is affected by the direction of the magnetic field, which may let a bird literally see that direction.\n\nSeveral observations favor the light-based account. Caged robins orient correctly under blue or green light but become disoriented under red light, which cryptochromes absorb poorly. Weak radio-frequency noise, which should disrupt the molecular pairs but would barely affect magnetite, also disorients them. Still, the magnetite hypothesis has not been abandoned: some birds appear to detect changes in the field's strength, which the light-based mechanism explains less well, and birds may use both systems for different purposes.",
+   "stem": "According to the passage, robins tested under red light",
+   "choices": [
+    "oriented correctly as long as there was no radio noise",
+    "oriented better than under blue light",
+    "had trouble orienting correctly",
+    "relied on magnetite instead",
+    "could detect the field's strength but not its direction"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "rc-distortion",
+    "1": "rc-distortion",
+    "3": "rc-outside",
+    "4": "rc-outside"
+   },
+   "explain": "Paragraph 2: robins 'become disoriented under red light.'"
+  },
+  {
+   "id": "rc-120",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Many migratory birds can sense Earth's magnetic field, but how they do so has long puzzled biologists. One hypothesis holds that birds carry tiny particles of magnetite, an iron mineral, that act like compass needles. Another proposes that the sense depends on light: when certain proteins in the eye, called cryptochromes, absorb blue light, they form short-lived molecular pairs whose behavior is affected by the direction of the magnetic field, which may let a bird literally see that direction.\n\nSeveral observations favor the light-based account. Caged robins orient correctly under blue or green light but become disoriented under red light, which cryptochromes absorb poorly. Weak radio-frequency noise, which should disrupt the molecular pairs but would barely affect magnetite, also disorients them. Still, the magnetite hypothesis has not been abandoned: some birds appear to detect changes in the field's strength, which the light-based mechanism explains less well, and birds may use both systems for different purposes.",
+   "stem": "Which of the following findings, if true, would most weaken the hypothesis that birds' magnetic sense depends on cryptochromes?",
+   "choices": [
+    "Some birds can detect changes in the field's strength.",
+    "Cryptochromes are also found in plants.",
+    "Robins orient poorly when the magnetic field is very weak.",
+    "Birds whose cryptochromes could no longer absorb light still oriented normally in the magnetic field.",
+    "Magnetite particles have been found in the beaks of some birds."
+   ],
+   "answer": 3,
+   "traps": {
+    "0": "rc-distortion",
+    "1": "rc-outside",
+    "2": "rc-outside",
+    "4": "rc-distortion"
+   },
+   "why": {
+    "0": "The passage already allows for this; it doesn't touch the direction sense.",
+    "4": "Finding magnetite doesn't show cryptochromes play no role; birds may use both."
+   },
+   "explain": "If disabling cryptochromes leaves orientation intact, they can't be what the sense depends on."
+  },
+  {
+   "id": "rc-121",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: main idea",
+   "difficulty": 3,
+   "kind": "mc",
+   "passage": "Before the 1960s, loading a cargo ship was slow, costly work. Goods arrived at the docks in sacks, barrels and crates of every size, and teams of longshoremen moved them piece by piece into the hold; a ship might spend as long in port as at sea. The standardized steel container changed this. Packed at the factory and sealed, a container could be lifted by crane from truck to ship to train without its contents being handled, cutting loading costs by more than 90 percent.\n\nThe container is often described as a simple invention that transformed world trade. Yet its effects arrived slowly. Ports had to build new cranes and storage yards; railroads and trucking firms had to agree on common sizes and fittings; unions resisted changes that eliminated thousands of dock jobs. For much of the 1960s, shipping lines that adopted containers struggled to fill them, since many ports could not yet handle them.\n\nOnly when these supporting changes were in place, roughly two decades after the first container voyages, did trade volumes surge. Economists who study the period argue that the container's real contribution was not the box itself but the system that grew up around it.",
+   "stem": "The author's main point is that",
+   "choices": [
+    "containers had little effect on world trade",
+    "unions were the main obstacle to container shipping",
+    "the container's large effect on trade depended on slower changes in the system around it",
+    "containers cut loading costs by more than 90 percent",
+    "ships spent as long in port as at sea after containers arrived"
+   ],
+   "answer": 2,
+   "traps": {
+    "0": "rc-distortion",
+    "1": "rc-narrow",
+    "3": "rc-narrow",
+    "4": "rc-distortion"
+   },
+   "why": {
+    "3": "True, but it's a supporting detail, not the main point."
+   },
+   "explain": "The passage stresses that the payoff came only after ports, railroads, trucking and labor adjusted."
+  },
+  {
+   "id": "rc-122",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: detail",
+   "difficulty": 2,
+   "kind": "mc",
+   "passage": "Before the 1960s, loading a cargo ship was slow, costly work. Goods arrived at the docks in sacks, barrels and crates of every size, and teams of longshoremen moved them piece by piece into the hold; a ship might spend as long in port as at sea. The standardized steel container changed this. Packed at the factory and sealed, a container could be lifted by crane from truck to ship to train without its contents being handled, cutting loading costs by more than 90 percent.\n\nThe container is often described as a simple invention that transformed world trade. Yet its effects arrived slowly. Ports had to build new cranes and storage yards; railroads and trucking firms had to agree on common sizes and fittings; unions resisted changes that eliminated thousands of dock jobs. For much of the 1960s, shipping lines that adopted containers struggled to fill them, since many ports could not yet handle them.\n\nOnly when these supporting changes were in place, roughly two decades after the first container voyages, did trade volumes surge. Economists who study the period argue that the container's real contribution was not the box itself but the system that grew up around it.",
+   "stem": "According to the passage, shipping lines that adopted containers in the 1960s struggled partly because",
+   "choices": [
+    "containers were too expensive to build",
+    "factories refused to pack goods in containers",
+    "longshoremen still moved containers piece by piece",
+    "trade volumes were already falling",
+    "many ports couldn't yet handle containers"
+   ],
+   "answer": 4,
+   "traps": {
+    "0": "rc-outside",
+    "1": "rc-outside",
+    "2": "rc-distortion",
+    "3": "rc-outside"
+   },
+   "explain": "Paragraph 2: they struggled to fill containers 'since many ports could not yet handle them.'"
+  },
+  {
+   "id": "rc-123",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: purpose of a detail",
+   "difficulty": 4,
+   "kind": "mc",
+   "passage": "Before the 1960s, loading a cargo ship was slow, costly work. Goods arrived at the docks in sacks, barrels and crates of every size, and teams of longshoremen moved them piece by piece into the hold; a ship might spend as long in port as at sea. The standardized steel container changed this. Packed at the factory and sealed, a container could be lifted by crane from truck to ship to train without its contents being handled, cutting loading costs by more than 90 percent.\n\nThe container is often described as a simple invention that transformed world trade. Yet its effects arrived slowly. Ports had to build new cranes and storage yards; railroads and trucking firms had to agree on common sizes and fittings; unions resisted changes that eliminated thousands of dock jobs. For much of the 1960s, shipping lines that adopted containers struggled to fill them, since many ports could not yet handle them.\n\nOnly when these supporting changes were in place, roughly two decades after the first container voyages, did trade volumes surge. Economists who study the period argue that the container's real contribution was not the box itself but the system that grew up around it.",
+   "stem": "The author mentions agreements on common sizes and fittings primarily as an example of",
+   "choices": [
+    "a supporting change needed before containers could deliver their full benefit",
+    "a reason containers cut loading costs",
+    "a demand made by dockworkers' unions",
+    "a change that shipping lines opposed",
+    "an innovation that replaced the container"
+   ],
+   "answer": 0,
+   "traps": {
+    "1": "rc-distortion",
+    "2": "rc-distortion",
+    "3": "rc-outside",
+    "4": "rc-outside"
+   },
+   "explain": "It's listed with new cranes and union resistance as reasons the container's effects 'arrived slowly.'"
+  },
+  {
+   "id": "rc-124",
+   "section": "verbal",
+   "format": "Reading Comprehension",
+   "skill": "RC: inference",
+   "difficulty": 5,
+   "kind": "mc",
+   "passage": "Before the 1960s, loading a cargo ship was slow, costly work. Goods arrived at the docks in sacks, barrels and crates of every size, and teams of longshoremen moved them piece by piece into the hold; a ship might spend as long in port as at sea. The standardized steel container changed this. Packed at the factory and sealed, a container could be lifted by crane from truck to ship to train without its contents being handled, cutting loading costs by more than 90 percent.\n\nThe container is often described as a simple invention that transformed world trade. Yet its effects arrived slowly. Ports had to build new cranes and storage yards; railroads and trucking firms had to agree on common sizes and fittings; unions resisted changes that eliminated thousands of dock jobs. For much of the 1960s, shipping lines that adopted containers struggled to fill them, since many ports could not yet handle them.\n\nOnly when these supporting changes were in place, roughly two decades after the first container voyages, did trade volumes surge. Economists who study the period argue that the container's real contribution was not the box itself but the system that grew up around it.",
+   "stem": "The economists mentioned in the final sentence would most likely agree that a new technology",
+   "choices": [
+    "always transforms its industry right away",
+    "may deliver its largest benefits only after related practices and infrastructure adapt to it",
+    "matters less than the workers who resist it",
+    "should be adopted only when unions support it",
+    "is most valuable when it is simple"
+   ],
+   "answer": 1,
+   "traps": {
+    "0": "rc-extreme",
+    "2": "rc-distortion",
+    "3": "rc-outside",
+    "4": "rc-distortion"
+   },
+   "explain": "They credit 'the system that grew up around' the container, not the box itself."
+  }
+ ]
+}
