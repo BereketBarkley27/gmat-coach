@@ -9,10 +9,10 @@
    "difficulty": 2,
    "kind": "mc",
    "statements": [
-    "(1) 3x + 2y = 12",
-    "(2) y = 3"
+    "(1) The perimeter of R is 20.",
+    "(2) The length of a diagonal of R is √52."
    ],
-   "stem": "What is the value of x?",
+   "stem": "What is the area of rectangle R?",
    "choices": [
     "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
     "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
@@ -22,12 +22,12 @@
    ],
    "answer": 2,
    "traps": {
-    "0": "ds-value"
+    "4": "ds-need-more"
    },
    "why": {
-    "0": "One equation with two unknowns allows many pairs, like x = 0, y = 6 or x = 2, y = 3."
+    "4": "You don't need the length and width separately. (l + w)² − (l² + w²) = 2lw, which is twice the area."
    },
-   "explain": "(1) has two unknowns. (2) says nothing about x. Together, 3x + 6 = 12, so x = 2. Answer C."
+   "explain": "(1) gives l + w = 10, which many rectangles share. (2) gives l² + w² = 52 alone. Together: 2lw = 10² − 52 = 48, so the area is 24. Answer C."
   },
   {
    "id": "ds-102",
@@ -65,10 +65,10 @@
    "difficulty": 3,
    "kind": "mc",
    "statements": [
-    "(1) n² + n is even.",
-    "(2) 3n is even."
+    "(1) n is divisible by 3.",
+    "(2) n² is divisible by 12."
    ],
-   "stem": "If n is an integer, is n even?",
+   "stem": "If n is a positive integer, is n divisible by 6?",
    "choices": [
     "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
     "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
@@ -82,9 +82,10 @@
     "2": "ds-together"
    },
    "why": {
-    "0": "n² + n = n(n + 1) is even for every integer, odd or even."
+    "0": "n = 3 is divisible by 3 but not by 6.",
+    "2": "(2) alone already forces n to be divisible by both 2 and 3."
    },
-   "explain": "(1) is true for every integer, so it tells you nothing. (2): 3n is even only if n is even. Answer B."
+   "explain": "(1): n = 3 says no, n = 6 says yes. Not sufficient. (2): if n² is divisible by 4, n is even; if n² is divisible by 3, n is divisible by 3. So n is divisible by 6. Answer B."
   },
   {
    "id": "ds-104",

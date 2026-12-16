@@ -260,24 +260,24 @@
    "skill": "Statistics",
    "difficulty": 3,
    "kind": "mc",
-   "stem": "The average of 5 numbers is 12. After one of the numbers is removed, the average of the remaining 4 numbers is 10. What number was removed?",
+   "stem": "Five different positive integers have an average (arithmetic mean) of 10. What is the greatest possible value of the largest of them?",
    "choices": [
-    "2",
     "10",
-    "12",
-    "18",
-    "20"
+    "26",
+    "36",
+    "39",
+    "40"
    ],
    "answer": 4,
    "traps": {
-    "0": "q-avg",
-    "2": "q-avg"
+    "2": "q-calc",
+    "3": "q-calc"
    },
    "why": {
-    "0": "2 is the change in the average, not the removed number.",
-    "2": "Removing a number equal to the average would leave the average at 12."
+    "2": "36 starts the other four at 2. The smallest four different positive integers are 1, 2, 3 and 4.",
+    "3": "39 leaves 11 for the other four, but 1 + 2 + 3 + 4 = 10, so one more is possible."
    },
-   "explain": "Sum before: 5 × 12 = 60. Sum after: 4 × 10 = 40. The removed number is 60 − 40 = 20."
+   "explain": "The sum is 5 × 10 = 50. Make the other four as small as possible while different: 1 + 2 + 3 + 4 = 10. The largest can be 50 − 10 = 40."
   },
   {
    "id": "ps-112",
@@ -360,22 +360,22 @@
    "skill": "Rates",
    "difficulty": 2,
    "kind": "mc",
-   "stem": "A driver travels 150 miles to a city at 50 miles per hour and returns along the same road at 75 miles per hour. What is the average speed for the round trip, in miles per hour?",
+   "stem": "A printer prints 240 pages in 8 minutes. At the same rate, how many minutes will 3 such printers working together take to print 450 pages?",
    "choices": [
-    "55",
-    "60",
-    "62.5",
-    "65",
-    "70"
+    "3",
+    "5",
+    "6",
+    "10",
+    "15"
    ],
    "answer": 1,
    "traps": {
-    "2": "q-avg"
+    "4": "q-calc"
    },
    "why": {
-    "2": "62.5 averages the two speeds, but the driver spends longer at the slower speed."
+    "4": "15 minutes is how long one printer would take. Three printers share the work."
    },
-   "explain": "Time: 150 ÷ 50 = 3 hours out and 150 ÷ 75 = 2 hours back. Average speed = 300 miles ÷ 5 hours = 60 mph."
+   "explain": "One printer prints 240 ÷ 8 = 30 pages a minute, so three print 90 a minute. 450 ÷ 90 = 5 minutes."
   },
   {
    "id": "ps-116",
@@ -508,22 +508,22 @@
    "skill": "Linear equations",
    "difficulty": 1,
    "kind": "mc",
-   "stem": "If 3x − 7 = 2x + 5, what is the value of x?",
+   "stem": "A phone plan costs $20 a month plus $0.10 for each text message. Last month's bill was $34. How many text messages were sent?",
    "choices": [
-    "−12",
-    "−2",
-    "2",
-    "5",
-    "12"
+    "14",
+    "34",
+    "70",
+    "120",
+    "140"
    ],
    "answer": 4,
    "traps": {
-    "1": "q-calc"
+    "0": "q-calc"
    },
    "why": {
-    "1": "Moving −7 to the other side makes it +7: x = 5 + 7."
+    "0": "$14 is the cost of the texts. Divide by $0.10 per text to get the number of texts."
    },
-   "explain": "Subtract 2x from both sides: x − 7 = 5, so x = 12."
+   "explain": "The texts cost $34 − $20 = $14. At $0.10 each, that is 14 ÷ 0.10 = 140 texts."
   },
   {
    "id": "ps-122",
@@ -902,22 +902,24 @@
    "skill": "Probability",
    "difficulty": 3,
    "kind": "mc",
-   "stem": "A bag holds 4 red and 6 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are red?",
+   "stem": "The probability of rain on Saturday is 0.4 and the probability of rain on Sunday is 0.5, and the two are independent. What is the probability that it rains on exactly one of the two days?",
    "choices": [
-    "2/15",
-    "4/25",
-    "1/5",
-    "6/25",
-    "2/5"
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9"
    ],
    "answer": 0,
    "traps": {
-    "1": "q-replace"
+    "2": "q-calc",
+    "4": "q-calc"
    },
    "why": {
-    "1": "4/25 = (4/10)² assumes the first marble goes back in."
+    "2": "0.7 is the probability of rain on at least one day; it includes rain on both days.",
+    "4": "Adding 0.4 + 0.5 counts the days as if they could not both have rain."
    },
-   "explain": "4/10 × 3/9 = 12/90 = 2/15."
+   "explain": "Rain only Saturday: 0.4 × 0.5 = 0.2. Rain only Sunday: 0.6 × 0.5 = 0.3. Exactly one day: 0.2 + 0.3 = 0.5."
   },
   {
    "id": "ps-138",
@@ -1050,22 +1052,22 @@
    "skill": "Remainders",
    "difficulty": 3,
    "kind": "mc",
-   "stem": "When the positive integer n is divided by 7, the remainder is 4. What is the remainder when 3n is divided by 7?",
+   "stem": "When the positive integer n is divided by 5, the remainder is 2. When n is divided by 4, the remainder is 3. What is the remainder when n is divided by 20?",
    "choices": [
-    "0",
-    "2",
+    "1",
     "3",
-    "4",
-    "5"
+    "5",
+    "6",
+    "7"
    ],
    "answer": 4,
    "traps": {
-    "3": "q-calc"
+    "2": "q-calc"
    },
    "why": {
-    "3": "Tripling n triples the remainder too: 3 × 4 = 12, and 12 leaves 5 when divided by 7."
+    "2": "Adding the two remainders doesn't give the remainder for 20. Test numbers that fit both conditions."
    },
-   "explain": "Try n = 4: 3n = 12 = 7 + 5. Remainder 5."
+   "explain": "Numbers leaving 2 after division by 5: 2, 7, 12, 17. Of these, only 7 leaves 3 after division by 4. So n is 7 more than a multiple of 20, and the remainder is 7."
   },
   {
    "id": "ps-144",

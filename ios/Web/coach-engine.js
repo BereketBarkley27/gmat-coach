@@ -16,8 +16,8 @@ const GATE_EXPIRE_ALARM = "gate-expire";
 const FUN_UNLOCK_MINUTES = 20;
 const OTHER_UNLOCK_MINUTES = 60;
 const GATE_COOLDOWN_MINUTES = 2;
-const REVIEW_STEPS_DAYS = [1, 3, 7, 21];
-const FIRST_REVIEW_MINUTES = 20;
+const REVIEW_STEPS_DAYS = [3, 7, 21];
+const FIRST_REVIEW_MINUTES = 24 * 60; // a miss comes back the next day, not while the answer is still fresh
 const MAX_ATTEMPTS = 5000;
 
 const DEFAULT_FUN_SITES = [
@@ -104,7 +104,7 @@ function publicQuestion(q) {
 
 async function loadCoach() {
   const { coach } = await chrome.storage.local.get("coach");
-  return { attempts: [], ratings: {}, reviews: {}, similar: [], ...(coach || {}) };
+  return { attempts: [], ratings: {}, reviews: {}, similar: [], shown: {}, ...(coach || {}) };
 }
 
 async function saveCoach(c) {
@@ -262,9 +262,29 @@ function rating(c, skill) {
 }
 
 function lastSeen(c) {
-  const seen = {};
-  for (const a of c.attempts) seen[a.qid] = a.at;
+  // A question counts as seen when it was answered or just shown (a gate closed without answering).
+  const seen = { ...(c.shown || {}) };
+  for (const a of c.attempts) seen[a.qid] = Math.max(seen[a.qid] || 0, a.at);
   return seen;
+}
+
+// Reading passages and multi-source tabs are shared by several questions; those count as one group.
+function groupKey(q) {
+  if (q.sources) return JSON.stringify(q.sources);
+  if (q.passage && q.format !== "Critical Reasoning") return q.passage;
+  return null;
+}
+
+const MINUTE = 60000;
+const DAY = 24 * 60 * MINUTE;
+
+// How strongly a question you've already seen is held back, by how long ago you saw it.
+function seenPenalty(ago) {
+  if (ago < 10 * MINUTE) return 14;
+  if (ago < DAY) return 9;
+  if (ago < 7 * DAY) return 6;
+  if (ago < 30 * DAY) return 4;
+  return 2.5;
 }
 
 function pickQuestions(bank, c, now, { count, load, minD = 1, maxD = 5, adaptive = false, rand = Math.random }) {
@@ -275,30 +295,52 @@ function pickQuestions(bank, c, now, { count, load, minD = 1, maxD = 5, adaptive
   const weight = (d) => (d >= 4 ? 3 : d === 3 ? 1.5 : 1);
   const all = Object.values(bank);
 
+  // What you've done lately, newest last, so the next pick moves on to something else.
+  const recent = c.attempts.slice(-8).map((a) => bank[a.qid]).filter(Boolean);
+  const recentGroups = new Set(c.attempts.slice(-12).map((a) => bank[a.qid] && groupKey(bank[a.qid])).filter(Boolean));
+  // At most one review of an old miss in every 4 questions, so reviews don't crowd out new ones.
+  const shownSinceReview = c.reviewShownAt ? Object.values(c.shown || {}).filter((t) => t > c.reviewShownAt).length : Infinity;
+  let reviewTurn = shownSinceReview >= 3;
+
   while (picked.length < (count || 3) && (!load || total < load)) {
     let pool = all.filter((q) => q.difficulty >= minD && q.difficulty <= maxD && !picked.includes(q));
     if (!pool.length) pool = all.filter((q) => !picked.includes(q));
     if (!pool.length) break;
+    const history = [...recent, ...picked];
+    const lastTwoFormats = history.slice(-2).map((q) => q.format);
     let best = null;
     let bestScore = -Infinity;
     let bestSimilar = -1;
     for (const q of pool) {
       const r = rating(c, q.skill);
-      let score = rand() * 0.5;
+      let score = rand() * 1.5;
       const review = c.reviews[q.id];
-      const due = review && review.due <= now;
+      const due = reviewTurn && review && review.due <= now;
+      const ago = seen[q.id] == null ? Infinity : now - seen[q.id];
       if (due) score += 5;
+      else if (ago < Infinity) score -= seenPenalty(ago);
+      else score += 0.8;
+
+      // After a miss, bring a new question on the same skill, not one you've done in the last week.
       const qTraps = new Set([...Object.values(q.traps || {}), q.trap].filter(Boolean));
-      const simIndex = similar.findIndex((s) => s.skill === q.skill && s.from !== q.id);
+      const simIndex = ago > 7 * DAY ? similar.findIndex((s) => s.skill === q.skill && s.from !== q.id) : -1;
       if (simIndex >= 0) {
         score += 3;
         if (qTraps.has(similar[simIndex].trap)) score += 1;
       }
       score += (5 - r) * 0.6;
-      if (seen[q.id] == null) score += 0.8;
-      else if (!due && now - seen[q.id] < 10 * 60000) score -= 10;
-      else if (!due && now - seen[q.id] < 24 * 3600000) score -= 4;
       if (adaptive) score -= Math.abs(q.difficulty - (r + 0.5)) * 0.7;
+
+      // Mix it up: hold back skills, formats and passages you've just had. A review that's due keeps its turn.
+      const g = groupKey(q);
+      if (!due) {
+        score -= history.filter((h) => h.skill === q.skill).length * 1.2;
+        if (picked.some((h) => h.skill === q.skill)) score -= 3;
+        score -= lastTwoFormats.filter((f) => f === q.format).length * 0.6;
+        if (g && recentGroups.has(g)) score -= 4;
+      }
+      if (g && picked.some((h) => groupKey(h) === g)) score -= 4;
+
       if (score > bestScore) {
         bestScore = score;
         best = q;
@@ -307,9 +349,21 @@ function pickQuestions(bank, c, now, { count, load, minD = 1, maxD = 5, adaptive
     }
     picked.push(best);
     total += weight(best.difficulty);
+    if (c.reviews[best.id] && c.reviews[best.id].due <= now) reviewTurn = false;
     if (bestSimilar >= 0) similar.splice(bestSimilar, 1);
   }
   return { picked, similar };
+}
+
+// Remember what was shown, so a gate you close without answering doesn't show the same question again.
+function markShown(c, questions, now) {
+  const shown = { ...(c.shown || {}) };
+  for (const q of questions) {
+    shown[q.id] = now;
+    if (c.reviews[q.id] && c.reviews[q.id].due <= now) c.reviewShownAt = now;
+  }
+  const keep = Object.entries(shown).sort((a, b) => b[1] - a[1]).slice(0, 400);
+  c.shown = Object.fromEntries(keep);
 }
 
 // ---- grading -------------------------------------------------------------------------------
@@ -362,7 +416,7 @@ function recordAttempt(c, q, response, ms, meta, now) {
   const expected = 1 / (1 + Math.exp(q.difficulty - r));
   c.ratings[q.skill] = Math.min(5, Math.max(1, r + 0.5 * ((correct ? 1 : 0) - expected)));
 
-  // Spaced review of misses: back in 20 minutes, then 1, 3, 7 and 21 days; cleared after that.
+  // Spaced review of misses: back in 1 day, then 3, 7 and 21 days; cleared after that.
   const review = c.reviews[q.id];
   if (!correct) {
     c.reviews[q.id] = { due: now + FIRST_REVIEW_MINUTES * 60000, step: -1, misses: (review?.misses || 0) + 1 };
@@ -416,6 +470,7 @@ async function examStart(message) {
     const { picked, similar } = pickQuestions(bank, c, now, opts);
     if (!picked.length) return { ok: false, error: "No questions found. Check the questions folder." };
     c.similar = similar;
+    markShown(c, picked, now);
     await saveCoach(c);
     const session = {
       id: `s${now.toString(36)}${Math.random().toString(36).slice(2, 6)}`,
